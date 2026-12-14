@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EMP_Edit Profile Negative_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a41b6265-625e-4d25-a97e-b09492805886</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f98e9a54-46a0-49aa-8df5-2d754d844a6f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>97de8432-5c4b-463b-8bc0-4f505e58cab4</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RaymondoPurba28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>f98e9a54-46a0-49aa-8df5-2d754d844a6f</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.'</defaultValue>
+      <description></description>
+      <id>97de8432-5c4b-463b-8bc0-4f505e58cab4</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Dashboard FRM Positive_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10071ec8-ae4f-4281-a092-9c2fb3b9cee1</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c4b657ba-a018-48cc-b744-9af968016261</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>169fec9b-53f5-4d8a-b205-364c638cfd58</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RaymondoPurba28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>c4b657ba-a018-48cc-b744-9af968016261</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.'</defaultValue>
+      <description></description>
+      <id>169fec9b-53f5-4d8a-b205-364c638cfd58</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_ABR_Clock-Out Negative_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>51eb6f8c-ed32-42e0-b528-4ceab1e762c6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ef9dfa54-6218-4e16-bcfa-dc9c0cb6a24d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1a443e3e-1f94-4c7c-84e4-14f8a34f7814</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RaymondoPurba28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>ef9dfa54-6218-4e16-bcfa-dc9c0cb6a24d</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.\r\n'</defaultValue>
+      <description></description>
+      <id>1a443e3e-1f94-4c7c-84e4-14f8a34f7814</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

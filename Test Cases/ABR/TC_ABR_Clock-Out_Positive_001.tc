@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_ABR_Clock-Out_Positive_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6907cf39-12c3-4ccc-8d60-5430bc702f71</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>48d0d7fe-4311-4094-97b0-66e8717846ba</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>70718c5f-79ae-400a-8e03-229b05a2ffec</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'davacaturangga98@andima.co.id'</defaultValue>
+      <description></description>
+      <id>48d0d7fe-4311-4094-97b0-66e8717846ba</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Dava12345.'</defaultValue>
+      <description></description>
+      <id>70718c5f-79ae-400a-8e03-229b05a2ffec</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

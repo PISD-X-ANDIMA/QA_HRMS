@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Dashboard Redward Positive_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>90866801-750a-4daa-9ac4-0d5c1ad6c2ff</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>944d1187-e710-4040-a9b4-c35a4a962076</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4efc2bde-4073-47c2-8888-4fb8d50289b8</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RaymondoPurba28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>944d1187-e710-4040-a9b4-c35a4a962076</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.'</defaultValue>
+      <description></description>
+      <id>4efc2bde-4073-47c2-8888-4fb8d50289b8</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AHC_Correction Positive_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>998f5a9f-fb5b-43d8-9203-061683279936</testCaseGuid>
+   <variable>
+      <defaultValue>'deltaogaputra@andima.co.id'</defaultValue>
+      <description></description>
+      <id>08c2c36b-bf11-4140-ae41-3a67b28ffaa7</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Deltaoga2219.'</defaultValue>
+      <description></description>
+      <id>094eac8f-4467-4856-93f3-8d14a8286451</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'05:45'</defaultValue>
+      <description></description>
+      <id>cd3ef2ba-247b-4cbe-8c97-141868629380</id>
+      <masked>false</masked>
+      <name>correctionTime</name>
+   </variable>
+   <variable>
+      <defaultValue>'test'</defaultValue>
+      <description></description>
+      <id>88fe06b3-8bdc-424e-bace-1d57c6e4529a</id>
+      <masked>false</masked>
+      <name>note</name>
+   </variable>
+   <variable>
+      <defaultValue>'mau sukses'</defaultValue>
+      <description></description>
+      <id>a2a94471-d21e-4421-940d-d9a1c1889891</id>
+      <masked>false</masked>
+      <name>reason</name>
+   </variable>
+</TestCaseEntity>

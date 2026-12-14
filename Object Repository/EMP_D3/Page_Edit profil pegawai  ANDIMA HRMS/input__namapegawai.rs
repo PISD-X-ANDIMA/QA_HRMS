@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input__namapegawai</name>
+   <tag></tag>
+   <elementGuidId>233a57e1-374a-4a0e-8441-74562b7e919a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@value='']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>11514fd0-c7a6-4ffa-bd89-9149bfd17b7b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-2 h-11 w-full rounded-xl border bg-white px-3.5 text-sm font-medium text-[#172033] outline-none transition focus:ring-4 disabled:cursor-not-allowed disabled:border-slate-200 disabled:bg-slate-100 disabled:text-slate-500 border-[#BCD4EE] focus:border-[#0C68D5] focus:ring-[#0C68D5]/10</value>
+      <webElementGuid>d40b4830-b44d-47bf-af15-467ad181ff26</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-full lg:pl-[260px]&quot;]/div[@class=&quot;min-h-screen bg-[#EAF2FC] font-sans text-[#121B2E]&quot;]/main[@class=&quot;px-5 py-7 lg:px-8 lg:py-8&quot;]/section[@class=&quot;mx-auto max-w-6xl space-y-7&quot;]/form[@class=&quot;space-y-6&quot;]/fieldset[1]/section[@class=&quot;rounded-2xl border border-[#BCD4EE] bg-white p-5 shadow-[0_8px_24px_rgba(31,77,130,0.08)] sm:p-7&quot;]/div[@class=&quot;mt-6 grid gap-x-6 gap-y-5 md:grid-cols-2&quot;]/label[@class=&quot;text-sm font-semibold text-[#121B2E]&quot;]/input[@class=&quot;mt-2 h-11 w-full rounded-xl border bg-white px-3.5 text-sm font-medium text-[#172033] outline-none transition focus:ring-4 disabled:cursor-not-allowed disabled:border-slate-200 disabled:bg-slate-100 disabled:text-slate-500 border-[#BCD4EE] focus:border-[#0C68D5] focus:ring-[#0C68D5]/10&quot;]</value>
+      <webElementGuid>c490f941-8f60-4e9d-a2f3-2e4219d7f7fc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@value='']</value>
+      <webElementGuid>dcf62b7e-ffbf-44a1-b369-8b745453ab4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>32daff4d-c25c-4cec-a3c6-0e08afb29049</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_EMP_Edit Profile Positive_002</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8ef4b347-7a6f-4508-bd57-91400adfc79d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d01ea33a-540b-4e93-8d9c-46337e05ba5e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cfec87d7-7086-440b-9e51-0cd3618a9ba2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c6b4a690-b574-4204-8464-62742ec3ea8e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RaymondoPurba28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>d01ea33a-540b-4e93-8d9c-46337e05ba5e</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.'</defaultValue>
+      <description></description>
+      <id>cfec87d7-7086-440b-9e51-0cd3618a9ba2</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'COM-FA-004'</defaultValue>
+      <description></description>
+      <id>c6b4a690-b574-4204-8464-62742ec3ea8e</id>
+      <masked>false</masked>
+      <name>employeeId</name>
+   </variable>
+</TestCaseEntity>

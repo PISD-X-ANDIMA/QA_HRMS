@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Simpan perubahan</name>
+   <tag></tag>
+   <elementGuidId>5db09be5-3570-47eb-a3c7-32cb063b7667</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='submit']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cf87a31f-fcc4-4e0d-84ef-701ba761c4f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>min-h-10 px-4 rounded-lg font-bold text-sm tracking-wide transition-all duration-150 flex items-center justify-center select-none focus-visible:outline-none w-auto border border-transparent bg-[#0C68D5] text-white shadow-md shadow-[#0C68D5]/20 hover:bg-[#0753AD] active:bg-[#0753AD] active:scale-[0.98] </value>
+      <webElementGuid>c0c40696-1efc-4477-ad1e-eaa03102c17c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>988af221-6cc8-4cd3-86a2-8c024e8237cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Simpan perubahan</value>
+      <webElementGuid>4dcef8e4-cb27-4402-a7b7-eb4ddfc7411a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-full lg:pl-[260px]&quot;]/div[@class=&quot;min-h-screen bg-[#EAF2FC] font-sans text-[#121B2E]&quot;]/main[@class=&quot;px-5 py-7 lg:px-8 lg:py-8&quot;]/section[@class=&quot;mx-auto max-w-6xl space-y-7&quot;]/form[@class=&quot;space-y-6&quot;]/div[@class=&quot;sticky bottom-0 z-10 flex flex-col-reverse gap-3 border-t border-[#D9E2FC] bg-[#F7F9FC]/95 py-4 backdrop-blur sm:flex-row sm:justify-end&quot;]/button[@class=&quot;min-h-10 px-4 rounded-lg font-bold text-sm tracking-wide transition-all duration-150 flex items-center justify-center select-none focus-visible:outline-none w-auto border border-transparent bg-[#0C68D5] text-white shadow-md shadow-[#0C68D5]/20 hover:bg-[#0753AD] active:bg-[#0753AD] active:scale-[0.98]&quot;]</value>
+      <webElementGuid>96f9b454-4cc9-40ba-b437-db48903355d4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='submit']</value>
+      <webElementGuid>4d883361-09c4-40f3-b891-90da8930b94d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[1]/following::button[1]</value>
+      <webElementGuid>217d3bd8-d610-4204-a247-4e56904a14e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[5]/following::button[1]</value>
+      <webElementGuid>66f383c0-7db9-445c-91f7-c7f99e44ff70</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Simpan perubahan']/parent::*</value>
+      <webElementGuid>2ecde869-8b8f-4ceb-9795-c43efb8e8826</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div/button</value>
+      <webElementGuid>45affaab-f756-4f19-807f-eb6230ef56a1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = 'Simpan perubahan' or . = 'Simpan perubahan')]</value>
+      <webElementGuid>ceb3340b-498c-421d-b8a0-02998384ed55</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

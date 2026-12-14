@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Cari pegawai_h-11 w-full rounded-xl b_3bc823</name>
+   <tag></tag>
+   <elementGuidId>1bdf3bc2-f57f-4d1f-8daa-4352e4a8879c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@value='CCR-008']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>3c0b8829-a2dd-4f57-b3ae-51d7dfe2b358</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-11 w-full rounded-xl border border-[#BCD4EE] bg-white py-2 pl-10 pr-3 text-sm text-[#172033] outline-none transition placeholder:text-slate-400 focus:border-[#0C68D5] focus:ring-4 focus:ring-[#0C68D5]/10</value>
+      <webElementGuid>db888aa6-a140-4214-833b-afcf35963a73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Cari nama, ID pegawai, departemen, atau posisi</value>
+      <webElementGuid>e8a272bc-db82-4f2e-995f-d2f2b84a5491</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>search</value>
+      <webElementGuid>b9038826-3072-4688-87cb-df068fac2be4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>CCR-008</value>
+      <webElementGuid>36bf5a51-aacf-4ed4-aab0-771610ed46ab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-full lg:pl-[260px]&quot;]/div[@class=&quot;min-h-screen bg-[#EAF2FC] font-sans text-[#121B2E]&quot;]/main[@class=&quot;px-5 py-7 lg:px-8 lg:py-8&quot;]/section[@class=&quot;mx-auto w-full max-w-[1240px]&quot;]/div[@class=&quot;mt-5 space-y-5&quot;]/label[@class=&quot;relative block&quot;]/input[@class=&quot;h-11 w-full rounded-xl border border-[#BCD4EE] bg-white py-2 pl-10 pr-3 text-sm text-[#172033] outline-none transition placeholder:text-slate-400 focus:border-[#0C68D5] focus:ring-4 focus:ring-[#0C68D5]/10&quot;]</value>
+      <webElementGuid>88c43b56-8edc-401c-b744-ac8b8b035b6e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@value='CCR-008']</value>
+      <webElementGuid>6a4d9cbf-3f27-404a-a488-fab6de2e488d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>606e60f6-e168-4cbf-849d-a51e739eadaf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Cari nama, ID pegawai, departemen, atau posisi' and @type = 'search']</value>
+      <webElementGuid>87a07dff-4706-4007-8af1-2219b6a9f7ea</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

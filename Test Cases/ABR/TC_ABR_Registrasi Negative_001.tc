@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_ABR_Registrasi Negative_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>40ea7d36-a825-45d8-8072-3245a0edcba1</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a4746301-8107-435d-89e7-3853db48e611</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>59ddf9f0-5a1b-4aef-9a7b-7d0a3e678762</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'reynardalbert28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>a4746301-8107-435d-89e7-3853db48e611</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Reynard12345.'</defaultValue>
+      <description></description>
+      <id>59ddf9f0-5a1b-4aef-9a7b-7d0a3e678762</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

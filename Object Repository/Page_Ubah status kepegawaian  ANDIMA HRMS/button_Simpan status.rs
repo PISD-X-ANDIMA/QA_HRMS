@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Simpan status</name>
+   <tag></tag>
+   <elementGuidId>f1c4c388-98c5-4372-a342-822dde657c5c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='submit']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>4ec208ce-67b0-46f2-b290-933f056bc1e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>min-h-10 px-4 rounded-lg font-bold text-sm tracking-wide transition-all duration-150 flex items-center justify-center select-none focus-visible:outline-none w-auto border border-transparent bg-[#0C68D5] text-white shadow-md shadow-[#0C68D5]/20 hover:bg-[#0753AD] active:bg-[#0753AD] active:scale-[0.98] </value>
+      <webElementGuid>b37c628c-7405-4dd1-8a7e-c4018910c164</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>a1ac76a8-8a15-46ed-83cc-3514f5676ba4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Simpan status</value>
+      <webElementGuid>6ddd46c7-bde9-4b68-824e-48488ab08e5d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-full lg:pl-[260px]&quot;]/div[@class=&quot;min-h-screen bg-[#EAF2FC] font-sans text-[#121B2E]&quot;]/main[@class=&quot;px-5 py-7 lg:px-8 lg:py-8&quot;]/section[@class=&quot;mx-auto max-w-4xl space-y-7&quot;]/form[@class=&quot;space-y-6&quot;]/div[@class=&quot;flex flex-col-reverse gap-3 border-t border-[#D9E2FC] pt-6 sm:flex-row sm:justify-end&quot;]/button[@class=&quot;min-h-10 px-4 rounded-lg font-bold text-sm tracking-wide transition-all duration-150 flex items-center justify-center select-none focus-visible:outline-none w-auto border border-transparent bg-[#0C68D5] text-white shadow-md shadow-[#0C68D5]/20 hover:bg-[#0753AD] active:bg-[#0753AD] active:scale-[0.98]&quot;]</value>
+      <webElementGuid>e8dbce66-437a-4542-9e70-90115026a4fb</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='submit']</value>
+      <webElementGuid>d4f5dd6b-ac7d-4824-ba5d-65afb57bb925</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[1]/following::button[1]</value>
+      <webElementGuid>6c126291-b912-4914-8135-2c67ef3fe4de</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[1]/following::button[1]</value>
+      <webElementGuid>10ec77ac-eddb-465e-8ab9-f2e51dcf5d1d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Simpan status']/parent::*</value>
+      <webElementGuid>c3b670db-bcf4-4ab4-aa44-9fd00c504f80</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div/button</value>
+      <webElementGuid>3748d48c-206f-4570-9c19-6447c1394287</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = 'Simpan status' or . = 'Simpan status')]</value>
+      <webElementGuid>0303b4ed-5b28-41c7-9d8e-e52d8ac600de</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

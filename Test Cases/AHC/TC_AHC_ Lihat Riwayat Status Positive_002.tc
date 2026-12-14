@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AHC_ Lihat Riwayat Status Positive_002</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ecbdf9ab-5e11-456e-bc45-7d802725d4e5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>dc09d9e7-ba90-4ea8-98ae-e67e29f7ffa9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>52c0cf71-9216-4d54-90d4-f34adda3b0d8</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'raymondopurba28@andima.co.id\r\n'</defaultValue>
+      <description></description>
+      <id>dc09d9e7-ba90-4ea8-98ae-e67e29f7ffa9</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.'</defaultValue>
+      <description></description>
+      <id>52c0cf71-9216-4d54-90d4-f34adda3b0d8</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>

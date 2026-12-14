@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_AHC_Correction Positive_002</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e665a834-7fff-4472-93fb-bd991958b56a</testCaseGuid>
+   <variable>
+      <defaultValue>'satyase@andima.co.id'</defaultValue>
+      <description></description>
+      <id>d263e05b-6cf0-41c6-ab95-2e8dfe2e74c3</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'satya123!!'</defaultValue>
+      <description></description>
+      <id>064a4530-3914-4f2d-9e84-942cc371bd0c</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'17:45'</defaultValue>
+      <description></description>
+      <id>9c841932-bafc-4026-9656-b165c060f457</id>
+      <masked>false</masked>
+      <name>correctionTime</name>
+   </variable>
+   <variable>
+      <defaultValue>'test'</defaultValue>
+      <description></description>
+      <id>287ee26a-6f66-433a-89f4-7a582944e47f</id>
+      <masked>false</masked>
+      <name>note</name>
+   </variable>
+   <variable>
+      <defaultValue>'itulah dunia ini bulat\r\n'</defaultValue>
+      <description></description>
+      <id>e2cf9339-3c6a-408b-8cb9-4f125250affb</id>
+      <masked>false</masked>
+      <name>reason</name>
+   </variable>
+</TestCaseEntity>
