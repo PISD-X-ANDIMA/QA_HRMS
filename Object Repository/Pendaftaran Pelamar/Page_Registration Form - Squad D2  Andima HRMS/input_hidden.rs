@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_hidden</name>
+   <tag></tag>
+   <elementGuidId>10c3c3a3-5ecf-404d-b55b-7631a978983a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'field-cvFile']//*[@type = 'file']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#field-cvFile [type=&quot;file&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>4837f24b-e6be-4629-a9c0-f39c148cb225</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>accept</name>
+      <type>Main</type>
+      <value>application/pdf,.pdf</value>
+      <webElementGuid>921ba601-b468-4a20-b7bb-856cf0f3d754</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>hidden</value>
+      <webElementGuid>27e4926e-74d9-4b8f-9534-606dd5ff7634</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>file</value>
+      <webElementGuid>555744db-300f-4b90-82cf-00ea3f2f5275</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f2c961337985718cef93ddca69ca710f</value>
+      <webElementGuid>448f4d87-9a67-4f06-8d2d-b4c6a217a93f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'field-cvFile']//*[@type = 'file']</value>
+      <webElementGuid>d3e53f21-2d26-423c-afb8-612d817f1f68</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'field-cvFile']//*[@type = 'file']</value>
+      <webElementGuid>28e490c9-07ac-4d87-82c7-5b241850bd7d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'file']</value>
+      <webElementGuid>a93869b3-73a8-4d9c-86f6-58990b3eca50</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

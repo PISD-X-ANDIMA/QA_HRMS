@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Instagram</name>
+   <tag></tag>
+   <elementGuidId>a82d7685-c8e3-48ac-8b7f-d2e04ce2ce3b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-lg ') and (position() = 7)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.md\:text-lg:nth-child(7)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>44072e08-3dde-4ec2-bbe8-2a880141bd58</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>4b065f81-0104-4edc-a419-112822446adb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full text-left px-5 py-3.5 text-base md:text-lg font-bold border-b border-slate-100 last:border-b-0 transition-colors cursor-pointer bg-white hover:bg-slate-50 text-[#334155]</value>
+      <webElementGuid>06d64587-448e-4e57-bd1c-1d804e6a18fc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Instagram</value>
+      <webElementGuid>4dbd2653-103c-45ab-bdf0-7cfd51dee077</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3e4c89a56981096f9f3122949a63d4a8</value>
+      <webElementGuid>fbe73427-39d5-4b2a-ad19-c5cc341f62a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-lg ') and (position() = 7)]</value>
+      <webElementGuid>a6290a5a-6116-4b05-96ef-625a0c0bad44</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-lg ') and (position() = 7)]</value>
+      <webElementGuid>a5f01a50-e8b5-4fce-823f-85e369a9aaa7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Instagram' or . = 'Instagram')]</value>
+      <webElementGuid>6cef42a1-6e45-41cd-82fd-44ace82d48b7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

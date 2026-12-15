@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC12 Positive 3 (Alternative) - Pelamar Berulang</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6de01820-0ea4-4d81-a2ca-1a05de06f07d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4ca114b1-bf0c-4bf3-8d1d-db0477082ccf</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b96edd53-3f9b-4811-8320-61ab9c43621b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>abfdd285-da5c-46a4-afc6-491fd7105f6a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1a0510e8-755a-4a41-a066-6c31e8ce53c9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9af135b7-b1e3-4fa8-9258-d89697bd772a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8893933b-4f6a-4268-b9e0-0f4d225eba68</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e455296c-5d91-4fbe-8402-cc000a0141dc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>117b4c27-2304-4ad0-af2b-2620b71d176c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6bdfdad4-d146-4f34-9ed7-0ba916158585</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Michael De Santa'</defaultValue>
+      <description>Nama lengkap pelamar (huruf &amp; spasi)</description>
+      <id>4ca114b1-bf0c-4bf3-8d1d-db0477082ccf</id>
+      <masked>false</masked>
+      <name>namaPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'laurensdap@gmail.com\r\n'</defaultValue>
+      <description>Alamat email aktif format valid</description>
+      <id>b96edd53-3f9b-4811-8320-61ab9c43621b</id>
+      <masked>false</masked>
+      <name>emailPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'3171234567810327\r\n'</defaultValue>
+      <description>Nomor Induk Kependudukan (16 digit angka)</description>
+      <id>abfdd285-da5c-46a4-afc6-491fd7105f6a</id>
+      <masked>false</masked>
+      <name>nikPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'081234567890'</defaultValue>
+      <description>Nomor HP aktif pelamar</description>
+      <id>1a0510e8-755a-4a41-a066-6c31e8ce53c9</id>
+      <masked>false</masked>
+      <name>noHpPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'@michael'</defaultValue>
+      <description>Username akun Instagram</description>
+      <id>9af135b7-b1e3-4fa8-9258-d89697bd772a</id>
+      <masked>false</masked>
+      <name>usernameSosmed</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://portfolio.michael.id'</defaultValue>
+      <description>Tautan portofolio online</description>
+      <id>8893933b-4f6a-4268-b9e0-0f4d225eba68</id>
+      <masked>false</masked>
+      <name>linkPortfolio</name>
+   </variable>
+   <variable>
+      <defaultValue>'Menguasai akuntansi keuangan, rekonsiliasi bank, dan pelaporan pajak.'</defaultValue>
+      <description>Ringkasan keahlian (maksimal 20 kata)</description>
+      <id>e455296c-5d91-4fbe-8402-cc000a0141dc</id>
+      <masked>false</masked>
+      <name>deskripsiSkill</name>
+   </variable>
+   <variable>
+      <defaultValue>'Male'</defaultValue>
+      <description>Pilihan jenis kelamin laki-laki</description>
+      <id>117b4c27-2304-4ad0-af2b-2620b71d176c</id>
+      <masked>false</masked>
+      <name>genderMale</name>
+   </variable>
+   <variable>
+      <defaultValue>'Female'</defaultValue>
+      <description>Pilihan jenis kelamin perempuan</description>
+      <id>6bdfdad4-d146-4f34-9ed7-0ba916158585</id>
+      <masked>false</masked>
+      <name>genderFemale</name>
+   </variable>
+</TestCaseEntity>

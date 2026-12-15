@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_hidden_1</name>
+   <tag></tag>
+   <elementGuidId>256d9a4e-9a84-4b7a-b463-1d5c86edb584</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'field-certificateFile']//*[@type = 'file']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#field-certificateFile [type=&quot;file&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>255e6945-3ef0-441b-b965-92b5f01a5cf0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>accept</name>
+      <type>Main</type>
+      <value>application/pdf,.pdf</value>
+      <webElementGuid>f1b0c86e-cd84-49d6-9600-12a8cdd30b1f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>hidden</value>
+      <webElementGuid>375e210e-9100-48fa-9396-2e0783d88cad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>file</value>
+      <webElementGuid>55c523e4-4bd1-4cdc-806d-227ee506edf1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2512fc8fce9061aa3e4d4145dc4a2a7d</value>
+      <webElementGuid>3570c9d0-9c66-4fa9-8564-a92c1f47d6fc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'field-certificateFile']//*[@type = 'file']</value>
+      <webElementGuid>9086e4fb-b270-4828-8242-0111401aedf7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'field-certificateFile']//*[@type = 'file']</value>
+      <webElementGuid>3dcc6982-9ccf-4754-95ac-d78438e131ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'file']</value>
+      <webElementGuid>4b1f2f9c-396d-402c-a23a-a3961455aaf0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

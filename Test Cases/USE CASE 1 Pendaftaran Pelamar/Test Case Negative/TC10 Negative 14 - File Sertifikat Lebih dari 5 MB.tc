@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC10 Negative 14 - File Sertifikat Lebih dari 5 MB</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5014c8ff-4669-48cc-8b17-4a0d083e5f98</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ed79d77c-e0f6-44a1-8d1b-66f8206845ca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cfbb65e8-8c92-401c-aa97-3c411e6e8c28</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>812d2502-5df1-4102-bb76-018c62f6c26a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6f298b69-218c-4329-beb4-f914aa7b0c0f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8e7e9137-5faa-4bf8-85a0-d84c97aff3f0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cedf50ba-ea31-4d54-8ebd-3788f1076dae</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>eebe982f-6890-4aed-ae3b-d117da979841</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c4351bf5-56db-481b-ab15-8de37bb997c7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c5762a95-71de-4a96-8626-9205337a3b7e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Michael De Santa'</defaultValue>
+      <description>Nama lengkap pelamar (huruf &amp; spasi)</description>
+      <id>ed79d77c-e0f6-44a1-8d1b-66f8206845ca</id>
+      <masked>false</masked>
+      <name>namaPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'laurensdap@gmail.com'</defaultValue>
+      <description>Alamat email aktif format valid</description>
+      <id>cfbb65e8-8c92-401c-aa97-3c411e6e8c28</id>
+      <masked>false</masked>
+      <name>emailPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'3171234567810327\r\n'</defaultValue>
+      <description>Nomor Induk Kependudukan (16 digit angka)</description>
+      <id>812d2502-5df1-4102-bb76-018c62f6c26a</id>
+      <masked>false</masked>
+      <name>nikPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'081234567890'</defaultValue>
+      <description>Nomor HP aktif pelamar</description>
+      <id>6f298b69-218c-4329-beb4-f914aa7b0c0f</id>
+      <masked>false</masked>
+      <name>noHpPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'@michael'</defaultValue>
+      <description>Username akun Instagram</description>
+      <id>8e7e9137-5faa-4bf8-85a0-d84c97aff3f0</id>
+      <masked>false</masked>
+      <name>usernameSosmed</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://portfolio.michael.id'</defaultValue>
+      <description>Tautan portofolio online</description>
+      <id>cedf50ba-ea31-4d54-8ebd-3788f1076dae</id>
+      <masked>false</masked>
+      <name>linkPortfolio</name>
+   </variable>
+   <variable>
+      <defaultValue>'Berpengalaman tiga tahun sebagai staf akuntansi'</defaultValue>
+      <description>Ringkasan keahlian (maksimal 20 kata)</description>
+      <id>eebe982f-6890-4aed-ae3b-d117da979841</id>
+      <masked>false</masked>
+      <name>deskripsiSkill</name>
+   </variable>
+   <variable>
+      <defaultValue>'Male'</defaultValue>
+      <description>Pilihan jenis kelamin laki-laki</description>
+      <id>c4351bf5-56db-481b-ab15-8de37bb997c7</id>
+      <masked>false</masked>
+      <name>genderMale</name>
+   </variable>
+   <variable>
+      <defaultValue>'Female'</defaultValue>
+      <description>Pilihan jenis kelamin perempuan</description>
+      <id>c5762a95-71de-4a96-8626-9205337a3b7e</id>
+      <masked>false</masked>
+      <name>genderFemale</name>
+   </variable>
+</TestCaseEntity>

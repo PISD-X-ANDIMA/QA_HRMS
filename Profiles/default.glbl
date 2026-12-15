@@ -4,18 +4,4 @@
    <name>default</name>
    <tag></tag>
    <defaultProfile>true</defaultProfile>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>''</initValue>
-      <name>D3</name>
-      <protected>true</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
-   <GlobalVariableEntity>
-      <description></description>
-      <initValue>''</initValue>
-      <name>D3 (merge)</name>
-      <protected>true</protected>
-      <valueType>STRING</valueType>
-   </GlobalVariableEntity>
 </GlobalVariableEntities>

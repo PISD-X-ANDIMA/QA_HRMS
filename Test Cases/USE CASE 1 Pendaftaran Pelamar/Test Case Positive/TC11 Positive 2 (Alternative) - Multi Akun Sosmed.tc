@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC11 Positive 2 (Alternative) - Multi Akun Sosmed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8311acc6-4c30-40f9-8bab-f6cbfe6e1cd8</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8011f82f-c5a2-49b3-a781-47c885957e16</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2b430840-23e8-4987-8ec1-256aa65c676b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>59ef2077-99c7-411d-8e09-070cae5f60fb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1096887d-e5ea-4452-ba24-13270b76fffa</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>12de6c67-973c-4023-99b4-957d14d9268d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c0443065-d1ef-4ff3-9f78-26fa4cc41264</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4f49aa65-e520-4785-9fe2-f39178fd37c6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c34b3793-e090-45c5-8bfd-f88e88b2e30e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c5c58b22-9af4-41c9-bccd-fa65a67ee592</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d94d1208-9cd1-48bf-93f5-d8b96e98b715</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Clara Wijaya'</defaultValue>
+      <description>Nama lengkap pelamar (huruf &amp; spasi)</description>
+      <id>8011f82f-c5a2-49b3-a781-47c885957e16</id>
+      <masked>false</masked>
+      <name>namaPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'lawrencepratama5@gmail.com'</defaultValue>
+      <description>Alamat email aktif format valid</description>
+      <id>2b430840-23e8-4987-8ec1-256aa65c676b</id>
+      <masked>false</masked>
+      <name>emailPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'3174095208980004'</defaultValue>
+      <description>Nomor Induk Kependudukan (16 digit angka)</description>
+      <id>59ef2077-99c7-411d-8e09-070cae5f60fb</id>
+      <masked>false</masked>
+      <name>nikPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'081298765432'</defaultValue>
+      <description>Nomor HP aktif pelamar</description>
+      <id>1096887d-e5ea-4452-ba24-13270b76fffa</id>
+      <masked>false</masked>
+      <name>noHpPelamar</name>
+   </variable>
+   <variable>
+      <defaultValue>'@clarawijaya'</defaultValue>
+      <description>Username akun Instagram</description>
+      <id>12de6c67-973c-4023-99b4-957d14d9268d</id>
+      <masked>false</masked>
+      <name>usernameSosmed</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://portfolio.clarawijaya.id'</defaultValue>
+      <description>Tautan portofolio online</description>
+      <id>c0443065-d1ef-4ff3-9f78-26fa4cc41264</id>
+      <masked>false</masked>
+      <name>linkPortfolio</name>
+   </variable>
+   <variable>
+      <defaultValue>'Menguasai audit internal, penyusunan laporan keuangan, dan analisis anggaran perusahaan.'</defaultValue>
+      <description>Ringkasan keahlian (maksimal 20 kata)</description>
+      <id>4f49aa65-e520-4785-9fe2-f39178fd37c6</id>
+      <masked>false</masked>
+      <name>deskripsiSkill</name>
+   </variable>
+   <variable>
+      <defaultValue>'Male'</defaultValue>
+      <description>Pilihan jenis kelamin laki-laki</description>
+      <id>c34b3793-e090-45c5-8bfd-f88e88b2e30e</id>
+      <masked>false</masked>
+      <name>genderMale</name>
+   </variable>
+   <variable>
+      <defaultValue>'Female'</defaultValue>
+      <description>Pilihan jenis kelamin perempuan</description>
+      <id>c5c58b22-9af4-41c9-bccd-fa65a67ee592</id>
+      <masked>false</masked>
+      <name>genderFemale</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://linkedin.com/in/clarawijaya'</defaultValue>
+      <description>Medsos kedua </description>
+      <id>d94d1208-9cd1-48bf-93f5-d8b96e98b715</id>
+      <masked>false</masked>
+      <name>usernameSosmed2</name>
+   </variable>
+</TestCaseEntity>

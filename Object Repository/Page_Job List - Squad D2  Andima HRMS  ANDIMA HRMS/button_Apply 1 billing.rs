@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Apply 1 billing</name>
+   <tag></tag>
+   <elementGuidId>c952122f-af75-4918-b403-7a42d2acc382</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='button']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cc5ace9b-0386-418b-be60-c0654550f853</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>d8860c4b-2280-4440-8956-099031fd80c3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>bg-[#1d63ed] hover:bg-blue-700 active:bg-blue-800 text-white font-bold px-6 py-2 rounded-xl text-sm transition-all duration-150 shadow-sm hover:shadow active:scale-[0.98] select-none</value>
+      <webElementGuid>00edfc06-9565-4b0f-9055-607a22d52a6c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Apply</value>
+      <webElementGuid>a788a2a8-eac2-4a28-ba88-973b4fba9c2d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-screen bg-[#f8fafc] flex flex-col text-slate-800 font-sans antialiased w-full&quot;]/main[@class=&quot;flex-1 px-3.5 sm:px-6 md:px-10 lg:px-12 py-5 sm:py-8 max-w-7xl w-full mx-auto&quot;]/div[@class=&quot;grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 items-stretch&quot;]/div[@class=&quot;bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-200 p-6 flex flex-col justify-between h-full group&quot;]/div[@class=&quot;pt-4 border-t border-slate-100 flex items-center justify-between mt-auto&quot;]/button[@class=&quot;bg-[#1d63ed] hover:bg-blue-700 active:bg-blue-800 text-white font-bold px-6 py-2 rounded-xl text-sm transition-all duration-150 shadow-sm hover:shadow active:scale-[0.98] select-none&quot;]</value>
+      <webElementGuid>ff2dcc89-2d23-4eb5-84b3-96d433bcfa0f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='button']</value>
+      <webElementGuid>215bc700-5036-4181-a97d-80c2cfb05a1e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='HQ - Menara MTH'])[2]/following::button[1]</value>
+      <webElementGuid>e24fa3c2-2ee6-4769-8008-785ed5e1ed2a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='On-site'])[1]/following::button[1]</value>
+      <webElementGuid>ebbfae37-c47e-40f6-94ef-9d5e1bfd442a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Finance, Accounting &amp; Tax'])[3]/preceding::button[1]</value>
+      <webElementGuid>3524e32d-cdf7-464b-b8f7-f168406a421c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Accounting Associate 2 (Billing)'])[1]/preceding::button[1]</value>
+      <webElementGuid>d65aac44-e99e-46c9-8670-5b4f6c41bbd7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Apply']/parent::*</value>
+      <webElementGuid>f3966375-aab4-41dc-a1cc-6a6b8e95d2ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button</value>
+      <webElementGuid>16a61c77-7962-4e3a-9fa5-6595c115d80a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Apply' or . = 'Apply')]</value>
+      <webElementGuid>81380075-43cd-4979-b0f2-e690e11af957</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

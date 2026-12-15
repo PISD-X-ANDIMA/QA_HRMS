@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Screening</name>
+   <tag></tag>
+   <elementGuidId>d2d296fd-c630-41a6-b9b6-cf12cf2dff01</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.text-xs.text-left.font-medium.justify-between:nth-child(6)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-xs ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-between ') and (position() = 6)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>dcb2a98f-3a73-4626-bb0f-9e8175de33a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c0891126-f961-4249-bea0-26bb47d9fb32</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3 py-1.5 text-left text-xs font-medium flex items-center justify-between transition-colors text-slate-700 hover:bg-blue-50 hover:text-blue-700</value>
+      <webElementGuid>240fb3a9-6230-46c0-a98d-acef72b96448</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Screening</value>
+      <webElementGuid>578ac1de-1155-4b22-996a-a4f74d584ab5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7082c27ff09e3a5d218e6d86647baa1e</value>
+      <webElementGuid>80785f1c-51e4-4cb3-a8ac-e665ddf7d687</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-xs ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-between ') and (position() = 6)]</value>
+      <webElementGuid>02309df1-0e17-42d7-97ba-ded75f9da4da</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-xs ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ') and contains(concat(' ', normalize-space(@class), ' '), ' font-medium ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-between ') and (position() = 6)]</value>
+      <webElementGuid>837ff616-8b6e-4940-b8cf-3834b59d8137</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Screening' or . = 'Screening')]</value>
+      <webElementGuid>afc1af96-1a9c-4930-9b9a-a10d72a8eaf2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

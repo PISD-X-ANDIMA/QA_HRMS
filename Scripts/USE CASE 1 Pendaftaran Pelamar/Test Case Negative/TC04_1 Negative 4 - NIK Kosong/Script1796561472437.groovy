@@ -1,0 +1,67 @@
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.llm.keyword.LlmKeywords as LLM
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('https://pisdhrms.vercel.app/jobs')
+
+WebUI.click(findTestObject('Pendaftaran Pelamar/button_Apply_Accounting2'))
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Enter Name'), namaPelamar)
+
+WebUI.click(findTestObject('Page_Registration Form - Squad D2  Andima HRMS  ANDIMA HRMS/button_Select Gender'))
+
+WebUI.click(findTestObject('Page_Registration Form - Squad D2  Andima HRMS  ANDIMA HRMS/button_Male', [('gender') : genderMale]), 
+    FailureHandling.STOP_ON_FAILURE)
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_/input_Enter Email'), emailPelamar)
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_/input_Enter NIK'), '')
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Enter Phone Number'), 
+    noHpPelamar)
+
+WebUI.click(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/svg_lucide lucide-chevron-down w-5 h-5 text-slat'))
+
+WebUI.click(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/button_Instagram'))
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Enter Instagram username or URL (e.g. use'), 
+    usernameSosmed)
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Enter Link'), linkPortfolio)
+
+WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Input Skill'), deskripsiSkill)
+
+WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden'), 'C:\\Users\\LENOVO\\Katalon Studio\\HRMS_Andima_D2\\Data Files\\Dummy_PDF\\cv_valid.pdf')
+
+WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden_1'), 'C:\\Users\\LENOVO\\Katalon Studio\\HRMS_Andima_D2\\Data Files\\Dummy_PDF\\cert_valid.pdf')
+
+WebUI.click(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/span_Scouting'))
+
+WebUI.click(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/span_Submit'), FailureHandling.STOP_ON_FAILURE)
+
+WebUI.verifyTextPresent('NIK must be filled', false)
+
+WebUI.scrollToElement(findTestObject('Pendaftaran Pelamar/Page_/input_Enter NIK'), 5)
+
+WebUI.delay(5)
+
+WebUI.closeBrowser()
+

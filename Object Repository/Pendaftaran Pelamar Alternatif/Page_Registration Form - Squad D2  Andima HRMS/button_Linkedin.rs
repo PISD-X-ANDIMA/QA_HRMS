@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Linkedin</name>
+   <tag></tag>
+   <elementGuidId>10fa74b7-e44c-4ef0-b40a-dafc1ed24c6c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-lg ') and (position() = 2)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.md\:text-lg:nth-child(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>7ddaadd4-31c6-4e19-aaa0-c57f161ef877</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>84b459d7-aff2-48df-a996-e64324eeeb3c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full text-left px-5 py-3.5 text-base md:text-lg font-bold border-b border-slate-100 last:border-b-0 transition-colors cursor-pointer bg-white hover:bg-slate-50 text-[#334155]</value>
+      <webElementGuid>ae94d42a-5ecb-4c41-bb2b-dfa45b572d12</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Linkedin</value>
+      <webElementGuid>83ea7111-aef7-44ec-9ec7-dc9d16955256</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6444a8c4feab487d9ba8bc554063bd1e</value>
+      <webElementGuid>7f77307b-6061-4eb3-81a1-5514ad47e161</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-lg ') and (position() = 2)]</value>
+      <webElementGuid>82fc728d-cf9d-406e-b8de-df45609fb804</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' md:text-lg ') and (position() = 2)]</value>
+      <webElementGuid>0b758024-756c-4677-8060-53a9a0de88db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Linkedin' or . = 'Linkedin')]</value>
+      <webElementGuid>b2033c3e-4005-4dc4-a945-170b9a20f47d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

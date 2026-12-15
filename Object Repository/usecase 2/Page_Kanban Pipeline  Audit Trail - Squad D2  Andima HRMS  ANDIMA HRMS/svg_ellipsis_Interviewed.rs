@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_ellipsis_Interviewed</name>
+   <tag></tag>
+   <elementGuidId>92711a00-c2a3-4be7-a088-3bfb6a4aef69</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//*[normalize-space()='Interviewed']/ancestor::div[.//*[contains(@class,'lucide-ellipsis-vertical')]][1]//*[contains(@class,'lucide-ellipsis-vertical')])[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+</WebElementEntity>

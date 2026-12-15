@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Enter Link</name>
+   <tag></tag>
+   <elementGuidId>b6cad1dd-5544-4120-ba34-6469ea23c374</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'portfolioUrl']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;portfolioUrl&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>7d017610-2616-4b90-8f92-3a486097f07e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_4_</value>
+      <webElementGuid>85e2fcd7-5729-4e96-8d51-e4e20af7d704</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Enter Link</value>
+      <webElementGuid>2e448a7c-f0c1-436e-bafa-cb5bfc2f3462</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full h-14 md:h-16 px-5 bg-transparent text-sm md:text-base font-normal text-slate-800 placeholder:text-neutral-400 focus:outline-none rounded-2xl</value>
+      <webElementGuid>55492744-0445-4db5-a0d9-7ee0c1fd90c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>b4e475ca-586a-4f0b-8ab2-98430cf9e2e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>portfolioUrl</value>
+      <webElementGuid>b6edb9b6-3d20-4e73-83f2-d4a63a361aea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c3607851701d5147b4ec0d7b3a2cbc8d</value>
+      <webElementGuid>1a093b5c-3010-41d2-8003-5e25750efa66</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'portfolioUrl']</value>
+      <webElementGuid>8e2f25ad-54b4-4b2c-9d25-b7dd6ca8fc9a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'portfolioUrl']</value>
+      <webElementGuid>c87bc864-2f5a-4ba1-a9c2-3739953396f9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = '_r_4_' and @placeholder = 'Enter Link' and @type = 'text' and @name = 'portfolioUrl']</value>
+      <webElementGuid>9d3be4a6-5ff4-40bc-ae34-0b4b835d9725</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

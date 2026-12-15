@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Github username</name>
+   <tag></tag>
+   <elementGuidId>5977b9cf-cfc4-4678-a573-a351657bde09</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@value=''])[5]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>0969e2c0-ca13-4319-8b83-2f8d1be85d34</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Enter Github username or URL (e.g. @username)</value>
+      <webElementGuid>079152f9-4052-4a18-95f9-17c0e1f13d4f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full h-14 md:h-16 px-5 bg-transparent text-sm md:text-base font-normal text-slate-800 placeholder:text-neutral-400 focus:outline-none rounded-2xl</value>
+      <webElementGuid>63192830-0f85-414d-aa64-1e606b071e36</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>3c02a4e5-8696-4673-8c6e-6325dec0315a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;field-socialMedia&quot;)/div[@class=&quot;space-y-3&quot;]/div[@class=&quot;flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 relative z-10&quot;]/div[@class=&quot;relative flex-1 rounded-2xl border border-neutral-700 bg-[#F6F7FF] transition-all duration-150 shadow-[1px_2px_0px_rgba(0,0,0,0.35)] hover:border-[#3b82f6] hover:bg-[#EEF2FF]/60 focus-within:shadow-[1px_3px_0px_rgba(59,130,246,0.6)] focus-within:border-[#3b82f6] focus-within:ring-2 focus-within:ring-[#3b82f6]/20&quot;]/input[@class=&quot;w-full h-14 md:h-16 px-5 bg-transparent text-sm md:text-base font-normal text-slate-800 placeholder:text-neutral-400 focus:outline-none rounded-2xl&quot;]</value>
+      <webElementGuid>1276e01e-b188-42ee-9cc6-28be8f6b49d2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//input[@value=''])[5]</value>
+      <webElementGuid>f2d877fb-673f-4684-ae1c-283206f3bbd9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='field-socialMedia']/div[2]/div/div[2]/input</value>
+      <webElementGuid>c4580c47-fdfd-4bc6-bc89-e6527ec478dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/input</value>
+      <webElementGuid>f893f4ef-2577-4d3d-8605-7993979cbfa8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Enter Github username or URL (e.g. @username)' and @type = 'text']</value>
+      <webElementGuid>6f86a7cd-7836-4793-b61f-fa574cef1d75</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

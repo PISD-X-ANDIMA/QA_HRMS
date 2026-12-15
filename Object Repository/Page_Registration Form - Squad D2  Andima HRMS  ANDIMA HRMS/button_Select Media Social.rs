@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Select Media Social</name>
+   <tag></tag>
+   <elementGuidId>68559454-4256-49aa-ae5d-f73ab161e8db</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[4]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>13b2e9f0-c4a0-4779-a7cf-514e15161061</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>dd10827e-caaa-43fc-99de-e86656d8b552</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full h-14 md:h-16 px-4 sm:px-5 bg-[#F6F7FF] border border-neutral-700 rounded-2xl flex items-center justify-between shadow-[1px_2px_0px_rgba(0,0,0,0.35)] hover:border-[#3b82f6] hover:bg-[#EEF2FF]/60 focus:outline-none focus:border-[#3b82f6] focus:shadow-[1px_3px_0px_rgba(59,130,246,0.6)] focus:ring-2 focus:ring-[#3b82f6]/20 transition-all duration-150 cursor-pointer select-none text-left </value>
+      <webElementGuid>4790f1f9-954c-4ad8-87d5-cae04112dc73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Select Media Social</value>
+      <webElementGuid>59b5c073-ce7f-4e4e-8943-d57a7537e65d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;field-socialMedia&quot;)/div[@class=&quot;space-y-3&quot;]/div[@class=&quot;flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 relative z-10&quot;]/div[@class=&quot;relative w-full sm:w-56 shrink-0&quot;]/button[@class=&quot;w-full h-14 md:h-16 px-4 sm:px-5 bg-[#F6F7FF] border border-neutral-700 rounded-2xl flex items-center justify-between shadow-[1px_2px_0px_rgba(0,0,0,0.35)] hover:border-[#3b82f6] hover:bg-[#EEF2FF]/60 focus:outline-none focus:border-[#3b82f6] focus:shadow-[1px_3px_0px_rgba(59,130,246,0.6)] focus:ring-2 focus:ring-[#3b82f6]/20 transition-all duration-150 cursor-pointer select-none text-left&quot;]</value>
+      <webElementGuid>5ab4fbd2-4dfd-4674-a5a6-1d6a2c16cb29</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[4]</value>
+      <webElementGuid>b505427c-8f3b-4c75-9bd4-1a53fb11bdbc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='field-socialMedia']/div[2]/div/div/button</value>
+      <webElementGuid>33711ee9-4b24-41f9-8261-1d14665f8eae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SOCIAL MEDIA ACCOUNTS*'])[1]/following::button[1]</value>
+      <webElementGuid>0205fee8-7af8-47d7-bd5c-04562a4ad7bf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add Sosial Media Account'])[1]/preceding::button[1]</value>
+      <webElementGuid>d217bd1c-d279-44a6-b3cc-8b723c254fe9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/button</value>
+      <webElementGuid>8ca1501d-5854-4031-b523-302c2338caee</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Select Media Social' or . = 'Select Media Social')]</value>
+      <webElementGuid>e5f1e8fa-40a2-4467-bba5-31d43de58e79</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

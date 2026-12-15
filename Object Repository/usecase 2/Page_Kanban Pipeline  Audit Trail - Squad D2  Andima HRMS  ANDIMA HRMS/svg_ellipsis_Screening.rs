@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>svg_ellipsis_Screening</name>
+   <tag></tag>
+   <elementGuidId>835e514e-380b-47e2-ac9e-3adf5cfd6d93</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//*[normalize-space()='Screening']/ancestor::div[.//*[contains(@class,'lucide-ellipsis-vertical')]][1]//*[contains(@class,'lucide-ellipsis-vertical')])[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+</WebElementEntity>
