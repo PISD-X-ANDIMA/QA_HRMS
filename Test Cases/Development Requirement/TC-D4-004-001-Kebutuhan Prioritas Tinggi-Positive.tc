@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-001-Kebutuhan Prioritas Tinggi-Positive</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d441e8b6-2e3a-4859-8a48-ec8e7bcf6319</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ed703a54-475c-4a53-b46f-09d4296f6b28</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ba0a3907-1e25-49ca-965d-e87980000b81</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b7f2c55b-10c1-4807-8347-eee888eb4ed2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>70211471-3086-4876-8970-ec27272975f6</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Deltaogaputra@andima.co.id'</defaultValue>
+      <description></description>
+      <id>ed703a54-475c-4a53-b46f-09d4296f6b28</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>'Deltaoga2219.'</defaultValue>
+      <description></description>
+      <id>ba0a3907-1e25-49ca-965d-e87980000b81</id>
+      <masked>false</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'Penguatan kemampuan Collection'</defaultValue>
+      <description></description>
+      <id>b7f2c55b-10c1-4807-8347-eee888eb4ed2</id>
+      <masked>false</masked>
+      <name>tujuan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Pengembangan kemampuan collection'</defaultValue>
+      <description></description>
+      <id>70211471-3086-4876-8970-ec27272975f6</id>
+      <masked>false</masked>
+      <name>catatan</name>
+   </variable>
+</TestCaseEntity>
