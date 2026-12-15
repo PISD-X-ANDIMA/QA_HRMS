@@ -49,9 +49,9 @@ WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad
 
 WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Input Skill'), deskripsiSkill)
 
-WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden'), 'C:\\Users\\LENOVO\\Katalon Studio\\HRMS_Andima_D2\\Data Files\\Dummy_PDF\\cv_oversize.pdf')
+WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden'), new File(com.kms.katalon.core.configuration.RunConfiguration.getProjectDir(), 'Data Files/Dummy_PDF/cv_oversize.pdf').getAbsolutePath())
 
-WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden_1'), 'C:\\Users\\LENOVO\\Katalon Studio\\HRMS_Andima_D2\\Data Files\\Dummy_PDF\\cert_valid.pdf')
+WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden_1'), new File(com.kms.katalon.core.configuration.RunConfiguration.getProjectDir(), 'Data Files/Dummy_PDF/cert_valid.pdf').getAbsolutePath())
 
 WebUI.scrollToElement(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/span_Submit'), 
     5)
