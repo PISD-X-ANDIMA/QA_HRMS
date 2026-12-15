@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 002-03 (Bobot KPI di luar rentang 1 sampai 100)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>72dfd0f6-6bcb-4571-bf29-272a724d7b57</testCaseGuid>
+</TestCaseEntity>

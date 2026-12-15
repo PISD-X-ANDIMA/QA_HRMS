@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_swal2-x-mark-line-left</name>
+   <tag></tag>
+   <elementGuidId>e579428a-029c-4455-8153-1892bf98f9c2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-child(4) > span span:nth-child(1)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(name() = 'div') and (position() = 4)]/span//*[(name() = 'span') and (position() = 1)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>07a6b17d-f64a-4a3b-bf30-28efe6e3dedf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>swal2-x-mark-line-left</value>
+      <webElementGuid>e0bf6baf-5480-4b25-af96-f70338ecc823</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-86b82f4305062cd3a3616c221d7ebd08</value>
+      <webElementGuid>bc1f3f26-74ff-4de9-8e87-2b44145aa548</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(name() = 'div') and (position() = 4)]/span//*[(name() = 'span') and (position() = 1)]</value>
+      <webElementGuid>c772d096-8300-4136-9210-98acb5eae3a4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(name() = 'div') and (position() = 4)]/span//*[(name() = 'span') and (position() = 1)]</value>
+      <webElementGuid>a368e8bf-5582-433e-aedb-5176e2594c27</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

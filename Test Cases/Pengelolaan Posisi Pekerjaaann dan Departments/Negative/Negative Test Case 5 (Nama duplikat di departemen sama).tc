@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 5 (Nama duplikat di departemen sama)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1cfa487-2278-4d7a-a054-0f3ebed810b3</testCaseGuid>
+</TestCaseEntity>

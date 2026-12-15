@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Save Position</name>
+   <tag></tag>
+   <elementGuidId>9f5ce174-bd09-4f12-ac27-4da9a367cdb6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@form = 'position-form']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[form=&quot;position-form&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>8dbc06c3-cfc8-46c2-8fc4-d9e0d29ae1f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>285aeb7b-1ee7-4763-a041-2f9d5199b79e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>form</name>
+      <type>Main</type>
+      <value>position-form</value>
+      <webElementGuid>deb6776a-ecd4-4cd3-89e8-ca8347d630f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#1d4ed8] disabled:opacity-50 sm:w-auto sm:py-2</value>
+      <webElementGuid>e9684c9b-8a7e-44f3-832f-1ddc547be2ae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Save Position</value>
+      <webElementGuid>1ccb4ba6-d6db-4ba7-8698-b25a7f1cdd71</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-853ea69daee8602b25a054be1dff0789</value>
+      <webElementGuid>c9eb2487-9749-455c-82ba-93d9394b0e94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@form = 'position-form']</value>
+      <webElementGuid>d100b157-a4fd-4bca-b271-44ecc3628df9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@form = 'position-form']</value>
+      <webElementGuid>2d9c65cd-bafe-4f9a-b9b0-f9a652273b35</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and @form = 'position-form' and (text() = 'Save Position' or . = 'Save Position')]</value>
+      <webElementGuid>a8f150fd-dc0f-4308-b73d-b95b13973018</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

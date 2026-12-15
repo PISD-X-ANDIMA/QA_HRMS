@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</name>
+   <tag></tag>
+   <elementGuidId>eb390e5e-593e-47ab-bded-e2b8fdb85472</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and contains(concat(' ', normalize-space(@class), ' '), ' max-w-full ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and (@title = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>select.truncate.font-semibold.max-w-full.outline-none[title=&quot;aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>75fab2a9-eefe-4998-a6fa-327a946d412d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</value>
+      <webElementGuid>dd96605b-1fc0-4308-ad36-bf6a9ad7026f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>min-w-0 max-w-full flex-1 truncate bg-transparent font-semibold text-[#1e3765] outline-none cursor-pointer</value>
+      <webElementGuid>c9f55374-9d85-462c-a527-2b75a803c92a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu</value>
+      <webElementGuid>6835d914-09a5-408f-99b7-e113b74bf2e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-46103bf3141fe34eda2193242e8177a5</value>
+      <webElementGuid>f63bae90-1352-4a9b-87bb-21b479cfba0e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and contains(concat(' ', normalize-space(@class), ' '), ' max-w-full ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and (@title = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')]</value>
+      <webElementGuid>5cc70b76-bc34-449c-a8fc-5e35f0c60e07</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and contains(concat(' ', normalize-space(@class), ' '), ' max-w-full ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and (@title = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')]</value>
+      <webElementGuid>ccc58b0f-ba6c-43a2-a09e-e61ee50f3e3c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@title = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' and (text() = 'All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu' or . = 'All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu')]</value>
+      <webElementGuid>c21b72ef-2068-4c23-8141-2bca537f0684</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

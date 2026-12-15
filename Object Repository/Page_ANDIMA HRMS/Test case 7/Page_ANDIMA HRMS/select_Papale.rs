@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Papale</name>
+   <tag></tag>
+   <elementGuidId>2317cea6-ddb5-495c-bff1-a03930b655a9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and contains(concat(' ', normalize-space(@class), ' '), ' max-w-full ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and (@title = 'Papale')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>select.truncate.font-semibold.max-w-full.outline-none[title=&quot;Papale&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>1b0ad5be-8aac-4ab7-bd5d-ee3f5b6fa97b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Papale</value>
+      <webElementGuid>fb08e234-6fc1-44ae-a258-c64ec3f9ecdf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>min-w-0 max-w-full flex-1 truncate bg-transparent font-semibold text-[#1e3765] outline-none cursor-pointer</value>
+      <webElementGuid>8a0a7147-1328-46bf-aedd-09c4722438dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu</value>
+      <webElementGuid>ca1460ae-857b-48db-8044-8c3bff4715ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0f52a6ae4ac203775bae695dc8726e33</value>
+      <webElementGuid>b65fe8b8-8ad4-4fb0-967f-e74fc56cce97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//select[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and contains(concat(' ', normalize-space(@class), ' '), ' max-w-full ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and (@title = 'Papale')]</value>
+      <webElementGuid>faee33ef-30b3-423d-a22f-e2fcd64fd03b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and contains(concat(' ', normalize-space(@class), ' '), ' max-w-full ') and contains(concat(' ', normalize-space(@class), ' '), ' outline-none ') and (@title = 'Papale')]</value>
+      <webElementGuid>77a53717-24f4-4a6f-8e14-45dfd1cd8e04</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@title = 'Papale' and (text() = 'All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu' or . = 'All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu')]</value>
+      <webElementGuid>d1b96e68-0f96-434d-9afb-b8d9f3196f9a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

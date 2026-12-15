@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_d1-select-_r_4</name>
+   <tag></tag>
+   <elementGuidId>696347ab-f075-4ce8-b4f2-31da275def1c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' grid ')]/*[(name() = 'div') and (position() = 2)]//*[@aria-haspopup = 'listbox']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.grid > div:nth-child(2) [aria-haspopup=&quot;listbox&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>4f645e85-9d8d-4d43-9b49-505d0fb6f1f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>d1-select-_r_4_</value>
+      <webElementGuid>41161d92-c825-4368-9e28-ff37b16851d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>17452aba-c820-4994-b532-535a9b7ad7a0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-haspopup</name>
+      <type>Main</type>
+      <value>listbox</value>
+      <webElementGuid>d1e45a18-641f-491e-afdc-c642b67a0f3b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-expanded</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>71b9dbe3-c42e-4436-a52f-c16f8d817a93</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200/90 bg-white px-3.5 py-2 text-left text-xs font-semibold text-[#1e3765] shadow-2xs transition-all hover:border-slate-300 focus:border-[#069494] focus:outline-none disabled:cursor-not-allowed disabled:bg-[#f7f8ff] disabled:opacity-70 py-2.5</value>
+      <webElementGuid>de19a8ca-0528-4fc9-bf99-fff625261f02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>— None / top of hierarchy —</value>
+      <webElementGuid>25415ecf-ffc5-4248-9227-68e3f0bc94ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3b1c20474f69088a9b3f0e88202fb21b</value>
+      <webElementGuid>3d84136e-f809-4ee1-8131-6237b16948c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' grid ')]/*[(name() = 'div') and (position() = 2)]//*[@aria-haspopup = 'listbox']</value>
+      <webElementGuid>1ea41dea-b2aa-4c44-bedb-0cd0329f1728</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' grid ')]/*[(name() = 'div') and (position() = 2)]//*[@aria-haspopup = 'listbox']</value>
+      <webElementGuid>8419a7d9-8b35-4828-a832-48d10dec9ae9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'd1-select-_r_4_' and @type = 'button' and (text() = '— None / top of hierarchy —' or . = '— None / top of hierarchy —')]</value>
+      <webElementGuid>cdcd2dbb-4074-43fc-80fb-68f0f5429c61</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

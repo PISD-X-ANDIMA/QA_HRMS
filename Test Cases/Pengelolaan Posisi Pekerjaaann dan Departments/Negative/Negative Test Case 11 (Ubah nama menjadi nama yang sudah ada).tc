@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 11 (Ubah nama menjadi nama yang sudah ada)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>80bd2e85-1120-4267-b4c4-ef5d337c4880</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Positive Test Case 002-08 (Lihat Daftar KPI lalu View)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>facf88c0-99c6-4629-a7a7-ce155db77bf8</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>circle_circle</name>
+   <tag></tag>
+   <elementGuidId>d6352e20-62af-44bb-aa40-4cfdfea40d9b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition ') and (name() = 'tr') and (position() = 1)]//circle</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>tr.transition:nth-child(1) circle</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>circle</value>
+      <webElementGuid>b4d488af-2b5a-499f-a8c9-f2e6b3d9bd41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>cx</name>
+      <type>Main</type>
+      <value>12</value>
+      <webElementGuid>c0cb31c3-ab88-4ceb-936a-7fb97fd9cc02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>cy</name>
+      <type>Main</type>
+      <value>12</value>
+      <webElementGuid>66c656e8-87c2-42e5-8631-91e5c0d98507</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>r</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>f5a22e37-b764-47b5-bc6b-5958e65de93f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-57ac23d50f4aeb2d335a904e18739dc1</value>
+      <webElementGuid>39462c95-d7cf-4ac0-8932-25db15ba9b47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition ') and (name() = 'tr') and (position() = 1)]//circle</value>
+      <webElementGuid>af8a3c9e-6c65-4c1d-9018-79f70a1c6c95</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' transition ') and (name() = 'tr') and (position() = 1)]//circle</value>
+      <webElementGuid>c1324b6a-2c57-48f0-8328-c43d63508491</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

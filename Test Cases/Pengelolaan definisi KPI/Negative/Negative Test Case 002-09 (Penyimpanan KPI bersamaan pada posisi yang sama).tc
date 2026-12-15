@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 002-09 (Penyimpanan KPI bersamaan pada posisi yang sama)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f3637ae9-4a6f-4bed-b37d-8816893338e0</testCaseGuid>
+</TestCaseEntity>

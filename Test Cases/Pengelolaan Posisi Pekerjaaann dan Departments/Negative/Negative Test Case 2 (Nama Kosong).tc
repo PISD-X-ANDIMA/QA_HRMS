@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 2 (Nama Kosong)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>85ab075e-a965-4861-a76c-2765753f4100</testCaseGuid>
+</TestCaseEntity>

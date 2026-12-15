@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 3 (Departemen belum dipilih)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8b91c9df-803f-4548-bb89-f1c14958b98f</testCaseGuid>
+</TestCaseEntity>

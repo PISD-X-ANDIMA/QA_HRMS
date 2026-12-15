@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Positive Test Case 6 (Cari dan filter ada hasil)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10dd44e4-2a29-4c53-be14-2a44c107a205</testCaseGuid>
+</TestCaseEntity>

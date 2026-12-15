@@ -3,15 +3,19 @@
    <description></description>
    <name>input_</name>
    <tag></tag>
-   <elementGuidId>b9f5dcf3-bfce-4749-a432-a6cfb71f839f</elementGuidId>
+   <elementGuidId>376d96a3-0734-4e4a-8a01-a72a35832728</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>[value=&quot;&quot;]</value>
+         <key>BASIC</key>
+         <value>//*[@type = 'password' and @placeholder = '••••••••••••']</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//*[@value = '']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[value=&quot;&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,23 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>6aedca50-0a88-44b2-8501-a1cd6e603809</webElementGuid>
-   </webElementProperties>
-   <webElementProperties>
-      <isSelected>true</isSelected>
-      <matchCondition>equals</matchCondition>
-      <name>placeholder</name>
-      <type>Main</type>
-      <value>••••••••••••</value>
-      <webElementGuid>fa198917-e305-4da4-b094-b4bbd2950267</webElementGuid>
-   </webElementProperties>
-   <webElementProperties>
-      <isSelected>false</isSelected>
-      <matchCondition>equals</matchCondition>
-      <name>class</name>
-      <type>Main</type>
-      <value>w-full pl-4.5 pr-12 py-3.5 rounded-xl bg-white/70 backdrop-blur-md text-[#0D1B2A] placeholder-[#64748B] text-sm focus:outline-none transition-all disabled:opacity-50 border border-white/90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.04)] focus:bg-white focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/30 font-medium</value>
-      <webElementGuid>ca4e192e-a603-42a0-b00d-7c01e847ad60</webElementGuid>
+      <webElementGuid>00a8a7ec-fdcb-4fab-b058-bf9fb6c77777</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +35,23 @@
       <name>type</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>80140eec-3ce6-4b1d-a745-2d5255bb1dc0</webElementGuid>
+      <webElementGuid>a4c4f81f-4edf-4157-92d2-9ff990c22936</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>••••••••••••</value>
+      <webElementGuid>ac6f620c-933f-4e06-9317-7a0b995735b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full pl-4.5 pr-12 py-3.5 rounded-xl bg-white/70 backdrop-blur-md text-[#0D1B2A] placeholder-[#64748B] text-sm focus:outline-none transition-all disabled:opacity-50 border border-white/90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.04)] focus:bg-white focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/30 font-medium</value>
+      <webElementGuid>22fdc26d-ff20-4c88-8584-3557d2c41a45</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-5b7fb5260e2ff98428091c903cd3efee</value>
-      <webElementGuid>7a7c65ee-5d81-45fc-8374-d60b9d505539</webElementGuid>
+      <webElementGuid>d5810c9b-b61c-43e9-98ca-75bed2518005</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@value = '']</value>
-      <webElementGuid>ad213654-6a62-42b6-ad04-81e0b0753bbb</webElementGuid>
+      <webElementGuid>809f8f5f-14e5-451c-bc2e-dbd9ad8a57f9</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,14 +75,14 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@value = '']</value>
-      <webElementGuid>5f6f0305-f984-4604-ac2e-b90e40841a3c</webElementGuid>
+      <webElementGuid>ac6462fc-c7b2-4541-bd41-f28974081c75</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:customAttributes</name>
       <type>Main</type>
-      <value>//input[@placeholder = '••••••••••••' and @type = 'password']</value>
-      <webElementGuid>123f9918-0f71-4af1-b968-cf03b6292b6e</webElementGuid>
+      <value>//input[@type = 'password' and @placeholder = '••••••••••••']</value>
+      <webElementGuid>c7db3038-ac70-492c-9eee-b4d478f45572</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

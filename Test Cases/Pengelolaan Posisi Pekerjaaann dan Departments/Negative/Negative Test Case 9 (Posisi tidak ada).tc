@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 9 (Posisi tidak ada)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f399379b-dc59-414f-984d-fdcb192826c0</testCaseGuid>
+</TestCaseEntity>

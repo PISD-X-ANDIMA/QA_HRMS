@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_e.g. Financial Analyst_1</name>
+   <tag></tag>
+   <elementGuidId>4b66b90b-6eda-4e9f-89de-11cc3b21b424</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@value = 'Supervisor']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[value=&quot;Supervisor&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>78eee03f-9aab-45f6-a519-3724b293c4a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>e.g. Financial Analyst</value>
+      <webElementGuid>6bcbb7f1-1040-48b6-8a91-9e487c27e04a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full rounded-lg border bg-white px-3 py-2.5 outline-none focus:border-[#069494] border-[#becabd]/60</value>
+      <webElementGuid>4f3e64ed-3ca5-4ffc-b854-9783c272b9e0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>30e847d0-2c32-4c40-b2bf-5c4ddaf6909b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>Supervisor</value>
+      <webElementGuid>a30bef90-3783-4d5e-92e4-efa43812b034</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9f1bf5d5bb1dc5bce390b7af3e18392b</value>
+      <webElementGuid>bb46237c-fa03-474b-94c8-95ed90339b38</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@value = 'Supervisor']</value>
+      <webElementGuid>ef8e75aa-1c28-4d67-87f5-3e7d6d9c6507</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@value = 'Supervisor']</value>
+      <webElementGuid>f91427af-9eed-4992-bf0d-3cfaf039979d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'e.g. Financial Analyst' and @type = 'text']</value>
+      <webElementGuid>3ecdfdbc-6261-4cc6-a16a-7ef3c47bbe9a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

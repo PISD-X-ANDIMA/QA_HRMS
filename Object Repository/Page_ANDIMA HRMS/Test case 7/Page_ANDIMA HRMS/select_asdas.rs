@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_asdas</name>
+   <tag></tag>
+   <elementGuidId>84f6763a-a57c-4dcc-867b-66e377e3c6c2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@title = 'asdas']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[title=&quot;asdas&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>7070a349-0090-422f-bb55-bd94850133c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>asdas</value>
+      <webElementGuid>1a26daed-6b9f-47ef-b878-0592a238c49a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>min-w-0 max-w-full flex-1 truncate bg-transparent font-semibold text-[#1e3765] outline-none cursor-pointer</value>
+      <webElementGuid>60ae0fef-5c3c-4dbb-9af5-8b5ab184a538</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu</value>
+      <webElementGuid>d0ca2042-1e0f-4c3d-b1f7-bc9a17630222</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-df8dfe7b65db430daa797a4070f77692</value>
+      <webElementGuid>54a92704-b65f-4c28-b42b-99dd67e41e72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@title = 'asdas']</value>
+      <webElementGuid>6db93a54-0839-45f8-9f28-aae4231effd0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@title = 'asdas']</value>
+      <webElementGuid>fe5728d5-1c3b-4236-b5a4-c40653e99d9b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@title = 'asdas' and (text() = 'All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu' or . = 'All DepartmentsFinance, Accounting &amp; TaxFinancial, Accounting &amp; TaxFinancial, Accounting, &amp; TaxHead DivisionHuman Capital &amp; CultureHuman Capital and CultureHuman Capital and RepublicInformation TechnologyPapaleaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasdasfinance and acountinghihu')]</value>
+      <webElementGuid>f6476339-b5bf-4c5a-b6ac-307fa73a6ce4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

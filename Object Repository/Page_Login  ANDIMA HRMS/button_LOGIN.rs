@@ -3,15 +3,19 @@
    <description></description>
    <name>button_LOGIN</name>
    <tag></tag>
-   <elementGuidId>f3f0478a-9726-4c1c-9bc2-9cd00a35d216</elementGuidId>
+   <elementGuidId>9b38c875-9072-4361-a093-9b9dafb319b9</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>button.rounded-xl</value>
+         <key>BASIC</key>
+         <value>//*[@type = 'submit' and (text() = 'LOGIN' or . = 'LOGIN')]</value>
       </entry>
       <entry>
          <key>XPATH</key>
          <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.rounded-xl</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>3cbc9d61-6a19-4aee-bec4-b58eb0c74c12</webElementGuid>
+      <webElementGuid>c1cddbcd-353c-413d-9ea3-64f70b06edfb</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>52ba2c04-d5d1-4308-8dcd-24c6d094bcb0</webElementGuid>
+      <webElementGuid>c2f1bbea-f6e7-4076-b8da-38890b94d72b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full py-4 px-5 text-white font-extrabold rounded-xl text-sm tracking-wider uppercase transition-all mt-2 disabled:opacity-50 bg-[#3B6FF5] hover:bg-[#2B5CE5] shadow-[0_8px_25px_rgba(59,111,245,0.4)] active:scale-[0.99] cursor-pointer disabled:cursor-not-allowed font-[family-name:var(--font-montserrat)]</value>
-      <webElementGuid>a375cb9d-77b6-40b2-8be5-16002dff7a55</webElementGuid>
+      <webElementGuid>5df3caa7-2cf0-4e7e-afa3-5566f9488297</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +51,7 @@
       <name>text</name>
       <type>Main</type>
       <value>LOGIN</value>
-      <webElementGuid>73bfab71-3cb9-439e-a241-f39bbbe79bd1</webElementGuid>
+      <webElementGuid>a15dbe38-4cae-47b9-bc1c-6c0adf297e8a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-4239e0f679a3c8c222c53ebc30134b3d</value>
-      <webElementGuid>5b383bc6-15ea-44d8-99de-4a196d6ebeb8</webElementGuid>
+      <webElementGuid>062999fc-1b02-4758-b656-870fa9e085a4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
-      <webElementGuid>b5818708-bb39-4261-b374-a85fb89ae48e</webElementGuid>
+      <webElementGuid>781c9ff3-8463-4250-831f-690954e08eb6</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
-      <webElementGuid>502e4e76-2181-433d-b40a-fec3bd0df44f</webElementGuid>
+      <webElementGuid>ca84d41c-01f0-4487-9437-7c511545c1e2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'LOGIN' or . = 'LOGIN')]</value>
-      <webElementGuid>f036deef-8a71-426c-980b-33f7ac370ea6</webElementGuid>
+      <webElementGuid>a7b94495-45d0-4df7-b8e5-717a25b53cfb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

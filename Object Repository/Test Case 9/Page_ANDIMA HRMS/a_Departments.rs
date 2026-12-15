@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Departments</name>
+   <tag></tag>
+   <elementGuidId>3b08057f-ab00-4760-95ae-2f24b6bb3398</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' h-full ') and contains(concat(' ', normalize-space(@class), ' '), ' ease-in-out ')]//*[@href = '/manajemen-posisi-dan-kompetensi/departemen']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.h-full.ease-in-out [href=&quot;\/manajemen-posisi-dan-kompetensi\/departemen&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>253cbe1f-6daf-4fdb-93ef-41619c845e5a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex min-h-[36px] items-center rounded-[8px] px-3 py-1.5 text-[14px] leading-snug transition-colors bg-transparent font-normal text-white hover:bg-white/10</value>
+      <webElementGuid>85e43069-8237-405b-b2f5-a4f617d730bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/manajemen-posisi-dan-kompetensi/departemen</value>
+      <webElementGuid>de7ec7e2-f83a-48cb-8d8d-18e9b67118bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Departments</value>
+      <webElementGuid>d632d161-a553-43c8-9379-9dd945a6f41b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3922d629b351078c71df80a3f1356f39</value>
+      <webElementGuid>c0a2768b-5d7b-4899-bac5-a160dfbf777e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' h-full ') and contains(concat(' ', normalize-space(@class), ' '), ' ease-in-out ')]//*[@href = '/manajemen-posisi-dan-kompetensi/departemen']</value>
+      <webElementGuid>63856e6b-9e89-4fb8-bdb0-37920ddda240</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' h-full ') and contains(concat(' ', normalize-space(@class), ' '), ' ease-in-out ')]//*[@href = '/manajemen-posisi-dan-kompetensi/departemen']</value>
+      <webElementGuid>d6380352-3a0c-493c-bec0-b903ab4df2e8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/manajemen-posisi-dan-kompetensi/departemen' and (text() = 'Departments' or . = 'Departments')]</value>
+      <webElementGuid>e5e88af4-0b07-4596-aaf5-817e396cf795</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

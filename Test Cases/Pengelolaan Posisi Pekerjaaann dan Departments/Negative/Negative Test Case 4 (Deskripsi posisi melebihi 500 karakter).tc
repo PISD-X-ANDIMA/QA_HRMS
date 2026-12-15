@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Negative Test Case 4 (Deskripsi posisi melebihi 500 karakter)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8d1bba83-92f4-42e5-be7a-13928930593f</testCaseGuid>
+</TestCaseEntity>

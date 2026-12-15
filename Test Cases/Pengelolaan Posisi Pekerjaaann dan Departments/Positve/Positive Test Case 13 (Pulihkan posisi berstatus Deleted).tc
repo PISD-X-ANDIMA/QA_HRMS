@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Positive Test Case 13 (Pulihkan posisi berstatus Deleted)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5ac325fd-a8d7-4ecb-85ca-74f483fb4bec</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Positive Test Case 1 (Tambah posisi dengan seluruh field wajib valid)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4b7dfbf5-806e-4f68-9222-f80808fcc1a8</testCaseGuid>
+</TestCaseEntity>
