@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01 Positive 1 - HR Manager membuka analisis Fit and Proper dengan menekan kartu pelamar</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ca78c3cf-5cc5-4996-9906-418943ef78ce</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>37fa5722-12ff-46be-8c12-8319118b13a8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5e314342-ecba-4c77-89d0-cb79d692a19a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Akun HR Manager yang digunakan untuk login</description>
+      <id>37fa5722-12ff-46be-8c12-8319118b13a8</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Password akun HR Manager yang digunakan untuk login</description>
+      <id>5e314342-ecba-4c77-89d0-cb79d692a19a</id>
+      <masked>true</masked>
+      <name>passwordHR</name>
+   </variable>
+</TestCaseEntity>

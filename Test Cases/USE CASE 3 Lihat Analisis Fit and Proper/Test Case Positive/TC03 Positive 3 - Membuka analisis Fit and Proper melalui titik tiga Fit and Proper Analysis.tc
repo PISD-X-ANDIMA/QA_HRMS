@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 Positive 3 - Membuka analisis Fit and Proper melalui titik tiga Fit and Proper Analysis</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>61e5c87d-24c3-4a1b-ae33-34639e6f0fec</testCaseGuid>
+</TestCaseEntity>

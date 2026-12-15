@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC07 Positive 6 - Mengatur batas persentase pada Capability Fit Setting</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1f8ad198-9c19-4b2c-9900-7f57ba64ba23</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC04 Positive 3 - Menghapus requirement melalui jendela Change Requirement Percentage</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7f10fc6b-144a-469e-b793-ea2cd57cf7f0</testCaseGuid>
+</TestCaseEntity>

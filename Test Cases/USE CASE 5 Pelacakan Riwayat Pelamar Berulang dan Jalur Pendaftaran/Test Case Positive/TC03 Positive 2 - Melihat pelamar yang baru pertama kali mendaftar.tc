@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 Positive 2 - Melihat pelamar yang baru pertama kali mendaftar</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>365cc8dd-f38c-4351-84cb-4b519ef9af35</testCaseGuid>
+</TestCaseEntity>

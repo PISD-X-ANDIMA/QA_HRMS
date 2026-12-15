@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC05 Positive 4 - Mengubah persentase requirement melalui jendela Change Requirement Percentage</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dc4e9d1b-0fb7-4237-ad6e-3f39a742fb56</testCaseGuid>
+</TestCaseEntity>

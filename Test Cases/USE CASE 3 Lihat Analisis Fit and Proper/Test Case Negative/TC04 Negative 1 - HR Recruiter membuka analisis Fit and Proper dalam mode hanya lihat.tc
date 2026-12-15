@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC04 Negative 1 - HR Recruiter membuka analisis Fit and Proper dalam mode hanya lihat</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2fa21b0d-3f09-46f5-bf61-4808fbd0a3ed</testCaseGuid>
+</TestCaseEntity>

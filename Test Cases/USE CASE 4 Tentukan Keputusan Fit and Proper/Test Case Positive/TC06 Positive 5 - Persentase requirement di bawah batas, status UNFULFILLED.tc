@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC06 Positive 5 - Persentase requirement di bawah batas, status UNFULFILLED</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3935086d-d40d-4127-bf16-8b275111dcea</testCaseGuid>
+</TestCaseEntity>

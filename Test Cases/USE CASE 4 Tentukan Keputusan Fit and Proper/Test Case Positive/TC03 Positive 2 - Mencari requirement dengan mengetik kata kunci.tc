@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 Positive 2 - Mencari requirement dengan mengetik kata kunci</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dd383905-4ddc-43a4-a82c-7ef9c458dca5</testCaseGuid>
+</TestCaseEntity>

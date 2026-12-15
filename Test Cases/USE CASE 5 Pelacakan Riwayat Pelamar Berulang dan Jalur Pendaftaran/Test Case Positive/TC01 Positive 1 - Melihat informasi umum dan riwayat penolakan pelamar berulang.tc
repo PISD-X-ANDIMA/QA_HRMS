@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01 Positive 1 - Melihat informasi umum dan riwayat penolakan pelamar berulang</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>07768523-ff5e-4a1e-bc76-da979e7c0965</testCaseGuid>
+</TestCaseEntity>

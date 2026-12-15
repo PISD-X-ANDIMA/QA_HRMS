@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Click to change percentage or remove this</name>
+   <tag></tag>
+   <elementGuidId>5e2c672a-c96b-4e0a-9aa0-850f7484b5c7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.rounded-xl.shadow-xs.sm\:text-sm.font-semibold:nth-child(1)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' shadow-xs ') and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (position() = 1)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3a53ea8f-c9be-46a5-ae22-5837301edf75</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>a66e46f8-ec8d-4a25-af18-a16f31b633a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center justify-between gap-3 sm:gap-5 bg-[#1d64f2] hover:bg-blue-700 active:scale-95 text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl shadow-xs transition-all cursor-pointer group min-w-[120px] sm:min-w-[145px]</value>
+      <webElementGuid>46ec42c4-9ac0-4572-9324-8716a09b6bc8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Click to change percentage or remove this requirement</value>
+      <webElementGuid>6001b7f6-faaa-4590-acb0-281da29d3a24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Leadership80%</value>
+      <webElementGuid>405e4c46-3456-4484-93d0-815123b204c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-5a990a24f0cd407197dc86a323118180</value>
+      <webElementGuid>4f97e933-48d5-4069-8d26-b92dc67e940d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' shadow-xs ') and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (position() = 1)]</value>
+      <webElementGuid>f438c2e6-668d-4854-947d-740d2a8f1dca</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' shadow-xs ') and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ') and contains(concat(' ', normalize-space(@class), ' '), ' font-semibold ') and (position() = 1)]</value>
+      <webElementGuid>6255a61a-9164-4726-a113-f5efeaf5a8c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @title = 'Click to change percentage or remove this requirement' and (text() = 'Leadership80%' or . = 'Leadership80%')]</value>
+      <webElementGuid>d375a61e-5071-450b-b738-60d270af1dab</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

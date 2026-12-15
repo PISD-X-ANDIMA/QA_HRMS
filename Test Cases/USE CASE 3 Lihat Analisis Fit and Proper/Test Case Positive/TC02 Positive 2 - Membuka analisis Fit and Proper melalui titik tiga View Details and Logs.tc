@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02 Positive 2 - Membuka analisis Fit and Proper melalui titik tiga View Details and Logs</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>838ba067-1383-4381-b09f-e763c2e160fd</testCaseGuid>
+</TestCaseEntity>

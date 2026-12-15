@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01 Positive 1 - Menandai requirement hingga status FULFILLED, lalu menekan Pass Fit and Proper</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f4c84e23-bfec-40e1-a0c6-29c4007b1486</testCaseGuid>
+</TestCaseEntity>

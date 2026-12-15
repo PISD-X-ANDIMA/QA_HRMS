@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02 Negative 1 - HR Recruiter membuka tab Fit and Proper Calculation</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>71e1c987-b8fc-48fe-9407-dfa4701528eb</testCaseGuid>
+</TestCaseEntity>

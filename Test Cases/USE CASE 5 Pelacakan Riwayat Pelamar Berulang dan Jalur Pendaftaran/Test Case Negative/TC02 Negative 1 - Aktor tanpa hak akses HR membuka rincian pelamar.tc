@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02 Negative 1 - Aktor tanpa hak akses HR membuka rincian pelamar</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>99b66366-ee51-488d-952b-0f986216d0c1</testCaseGuid>
+</TestCaseEntity>

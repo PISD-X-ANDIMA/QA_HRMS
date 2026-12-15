@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC08 Positive 7 - Menekan tombol Reject pada Recruitment Decision</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a74c68bf-c599-44e7-92d7-b2b5852882ae</testCaseGuid>
+</TestCaseEntity>
