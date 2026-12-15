@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Reward</name>
+   <tag></tag>
+   <elementGuidId>2e91aabb-e358-479c-a217-0fc3ca9dbae3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.rounded-md[href=&quot;\/feedback-reward\/reward&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (@href = '/feedback-reward/reward')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>bddf4f31-4370-4521-990b-d169d23ade80</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md px-3 py-1.5 text-xs transition cursor-pointer font-semibold text-slate-500 hover:text-slate-800</value>
+      <webElementGuid>9bcbad89-b968-4c14-9af0-550e0a8f2edc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/feedback-reward/reward</value>
+      <webElementGuid>c13ae63a-3f17-4745-a187-d6e9b17633c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Reward</value>
+      <webElementGuid>c58dc8df-23e4-4e3b-87e0-4906f7083f84</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b29b1789d3cb6f076c8957471fcd9581</value>
+      <webElementGuid>6b71fff9-c519-4abd-ba43-f9641469bf1d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (@href = '/feedback-reward/reward')]</value>
+      <webElementGuid>9adb5c94-3c7e-4fe8-a441-4f34e431505d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-md ') and (@href = '/feedback-reward/reward')]</value>
+      <webElementGuid>23dac588-a665-4850-b1b6-7239311f5326</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/feedback-reward/reward' and (text() = 'Reward' or . = 'Reward')]</value>
+      <webElementGuid>d92677a3-3f45-41ac-830a-9dfd42ffc99b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

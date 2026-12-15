@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Informasi Feedback Positive_001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>839c7bd6-29a5-4498-b428-f1d29f2f1edb</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>25547b9e-a4ee-445b-b01e-c2f3310d00c9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c71e0ef9-a2c9-4d78-98c3-b51edab27aa4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4444ba8b-4b0a-45e5-895a-4e35177acfc9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'RaymondoPurba28@andima.co.id'</defaultValue>
+      <description></description>
+      <id>25547b9e-a4ee-445b-b01e-c2f3310d00c9</id>
+      <masked>false</masked>
+      <name>email</name>
+   </variable>
+   <variable>
+      <defaultValue>'Raymondo12345.'</defaultValue>
+      <description></description>
+      <id>c71e0ef9-a2c9-4d78-98c3-b51edab27aa4</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'DIR-COM-001'</defaultValue>
+      <description></description>
+      <id>4444ba8b-4b0a-45e5-895a-4e35177acfc9</id>
+      <masked>false</masked>
+      <name>employee</name>
+   </variable>
+</TestCaseEntity>

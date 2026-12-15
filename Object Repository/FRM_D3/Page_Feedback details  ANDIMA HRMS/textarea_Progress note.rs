@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Progress note</name>
+   <tag></tag>
+   <elementGuidId>6f2015e0-ddee-4f1e-a2ea-1f2150674b2f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;progress_note&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'progress_note']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>d0bcf297-0c92-4383-a387-a64d171a544d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>progress_note</value>
+      <webElementGuid>d00cb668-3835-48ba-9ee3-30495664183e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>1000</value>
+      <webElementGuid>e1e0552b-0525-473b-922b-5fe8d407addd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>079a8c74-9111-40d9-ab31-60dc26580845</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Progress note</value>
+      <webElementGuid>99030875-e07a-4d42-b426-7ebe96b03137</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full rounded-xl border border-slate-200 py-2.5 text-slate-800 placeholder:text-slate-400 outline-none transition focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/20 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:text-slate-500 bg-white px-3 text-sm min-h-24 resize-y [overflow-wrap:anywhere]</value>
+      <webElementGuid>cb7c998c-0d31-490a-b43a-b3cd8a524ecf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-834abecaf4f32243716f334c0d89e882</value>
+      <webElementGuid>ae1f9e86-da74-4e44-bf5a-bff2a4d0315d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'progress_note']</value>
+      <webElementGuid>80c92aeb-406b-440e-9f67-0c38ffe766af</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'progress_note']</value>
+      <webElementGuid>21ec7e22-93a0-48d8-bfbe-5dd4fb3d00c1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@name = 'progress_note' and @placeholder = 'Progress note']</value>
+      <webElementGuid>92033906-0432-4cda-97e3-813a68959c0e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

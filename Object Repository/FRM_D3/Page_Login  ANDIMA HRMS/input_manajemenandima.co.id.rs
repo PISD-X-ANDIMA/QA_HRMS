@@ -10,6 +10,10 @@
          <value>[placeholder=&quot;manajemen\@andima\.co\.id&quot;]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'email' and @placeholder = 'manajemen@andima.co.id']</value>
+      </entry>
+      <entry>
          <key>XPATH</key>
          <value>//*[@placeholder = 'manajemen@andima.co.id']</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>de225bce-d4fe-4021-8dff-4536bc926e4b</webElementGuid>
+      <webElementGuid>c14fe19f-d1d1-4db1-af99-2a85ac2d6c75</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>email</value>
-      <webElementGuid>b400da6e-0ebb-4a8c-a7f9-a398d8523adc</webElementGuid>
+      <webElementGuid>e8e57d41-263c-4f19-ab78-f98aacd8c2f6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>manajemen@andima.co.id</value>
-      <webElementGuid>74c4d835-9e3d-432b-abd0-40f618bc2986</webElementGuid>
+      <webElementGuid>2719b73d-d28d-4e2d-bf9e-d4b41ddbc771</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full px-4.5 py-3.5 rounded-xl bg-white/70 backdrop-blur-md text-[#0D1B2A] placeholder-[#64748B] text-sm focus:outline-none transition-all disabled:opacity-50 border border-white/90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.04)] focus:bg-white focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/30 font-medium</value>
-      <webElementGuid>a1959c2c-cfa7-48ff-8f38-27a78854ef80</webElementGuid>
+      <webElementGuid>8f2d6002-ec50-4b24-afe0-269af60caa45</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-792950c77e18e89ec70142454e9bfe80</value>
-      <webElementGuid>04a66d50-6b7b-42f3-935c-958ed9a44f85</webElementGuid>
+      <webElementGuid>0609f881-9771-41cc-8870-351016ab378f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@placeholder = 'manajemen@andima.co.id']</value>
-      <webElementGuid>dc7e1afc-6283-4d36-b5a4-5623de2c11d5</webElementGuid>
+      <webElementGuid>d510d541-b7a1-417f-b068-72b9906c5ec9</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@placeholder = 'manajemen@andima.co.id']</value>
-      <webElementGuid>442ae5f1-890b-4d3e-987a-d221c01b75a4</webElementGuid>
+      <webElementGuid>8cd9451c-3624-41fd-9f0f-5a87d1c127a6</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'email' and @placeholder = 'manajemen@andima.co.id']</value>
-      <webElementGuid>debb3df5-e258-4083-9fc5-e6886f97a64e</webElementGuid>
+      <webElementGuid>56932003-3835-4736-bb1e-9f0bf4b38db0</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

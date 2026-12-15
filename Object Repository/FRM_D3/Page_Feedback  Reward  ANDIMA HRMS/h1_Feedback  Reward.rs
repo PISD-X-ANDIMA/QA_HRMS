@@ -10,6 +10,10 @@
          <value>h1</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Feedback &amp; Reward' or . = 'Feedback &amp; Reward')]</value>
+      </entry>
+      <entry>
          <key>XPATH</key>
          <value>//h1</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>h1</value>
-      <webElementGuid>7b18f625-a7bb-4dd6-9377-ebbfc5954cc6</webElementGuid>
+      <webElementGuid>a46e43aa-9b99-41ff-8251-2ac4833e31f1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>text-2xl font-bold tracking-tight text-slate-900</value>
-      <webElementGuid>924499ca-6eaf-42a8-bcc1-e0f80df6ccd2</webElementGuid>
+      <webElementGuid>76961359-2b93-426b-bb60-d4af8f9777de</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Feedback &amp; Reward</value>
-      <webElementGuid>8b5402f1-6a02-43df-8fc7-1993ba5f9315</webElementGuid>
+      <webElementGuid>3465f30c-cb2a-4fe5-8c25-96f42e26d2a6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-fb3552d99c58948e2bb074c2caec7792</value>
-      <webElementGuid>c1561571-42b2-44ea-af09-0e653c8f74ba</webElementGuid>
+      <webElementGuid>de5b780e-0c8d-4f6a-a21e-90dcd38a18be</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//h1</value>
-      <webElementGuid>3ce5256a-cb7e-48ed-9aa2-2f8d972f85c5</webElementGuid>
+      <webElementGuid>b9f3d18d-656b-461b-979c-b1132fff7889</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//h1</value>
-      <webElementGuid>917ae266-52e7-448e-9cad-138d4808e952</webElementGuid>
+      <webElementGuid>a986d9c6-aa4f-422d-bab8-fb741aeec4e0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,6 +75,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//h1[(text() = 'Feedback &amp; Reward' or . = 'Feedback &amp; Reward')]</value>
-      <webElementGuid>ffade7ea-5d94-4034-8fcd-eab9c9367ddc</webElementGuid>
+      <webElementGuid>9b075d60-9c81-4b44-bfcb-87c7ff3a14af</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Decision reason</name>
+   <tag></tag>
+   <elementGuidId>ba5cc88f-981d-455f-84b2-0f8973b56462</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[action=&quot;javascript\:throw\ new\ Error\(\'A\ React\ form\ was\ unexpectedly\ submitted\.\ If\ you\ called\ form\.submit\(\)\ manually\,\ consider\ using\ form\.requestSubmit\(\)\ instead\.\ If\ you\\\'re\ trying\ to\ use\ event\.stopPropagation\(\)\ in\ a\ submit\ event\ handler\,\ consider\ also\ calling\ event\.preventDefault\(\)\.\'\)&quot;]:nth-child(2) [name=&quot;approval_reason&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(@action = 'javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')') and (position() = 2)]//*[@name = 'approval_reason']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>db78ef32-3872-48b3-a473-444bd951609a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>minlength</name>
+      <type>Main</type>
+      <value>5</value>
+      <webElementGuid>f1bdf391-7ab9-4f66-ab45-8430601059f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>500</value>
+      <webElementGuid>1d31ff7c-c115-48c6-bab8-6a4d34f8df16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full rounded-xl border border-slate-200 py-2.5 text-slate-800 placeholder:text-slate-400 outline-none transition focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/20 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:text-slate-500 bg-white px-3 text-sm</value>
+      <webElementGuid>3f582c23-8b37-4009-8d02-cbe538fe560f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Decision reason</value>
+      <webElementGuid>6874e94f-c775-479b-b01d-89a22749a273</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>approval_reason</value>
+      <webElementGuid>0d3e5278-b72a-4c2f-b8dc-7347f9e1026c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a8ac9b301db019a089cf914948c31653</value>
+      <webElementGuid>d1683d46-face-4c32-a25f-c99abb211e0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(@action = 'javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')') and (position() = 2)]//*[@name = 'approval_reason']</value>
+      <webElementGuid>d31cdc81-c34d-4bba-a4c0-e2f13e27ab39</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(@action = 'javascript:throw new Error('A React form was unexpectedly submitted. If you called form.submit() manually, consider using form.requestSubmit() instead. If you\'re trying to use event.stopPropagation() in a submit event handler, consider also calling event.preventDefault().')') and (position() = 2)]//*[@name = 'approval_reason']</value>
+      <webElementGuid>ddc8b951-9bab-4a5a-9857-de1eca5c11a5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Decision reason' and @name = 'approval_reason']</value>
+      <webElementGuid>49b00683-0875-4795-b498-163e44b7bde9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -10,6 +10,10 @@
          <value>.rounded-xl.backdrop-blur-md.sm\:text-sm</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Login berhasil. Mengarahkan ke halaman utama...' or . = 'Login berhasil. Mengarahkan ke halaman utama...')]</value>
+      </entry>
+      <entry>
          <key>XPATH</key>
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' backdrop-blur-md ') and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ')]</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>93dcb533-eec6-48e0-9cd4-e8d8abaff1d0</webElementGuid>
+      <webElementGuid>b94bb79a-ad74-48d9-bbad-b6e843b585dc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>p-4 rounded-xl bg-[#059669]/10 border border-[#059669]/30 text-[#059669] text-xs sm:text-sm flex items-center gap-2.5 font-semibold backdrop-blur-md</value>
-      <webElementGuid>9cff5e35-78ed-426f-9e93-9264d328326e</webElementGuid>
+      <webElementGuid>e37cf871-6da8-4cf5-b45b-9ea57425e8b2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Login berhasil. Mengarahkan ke halaman utama...</value>
-      <webElementGuid>12900483-9dd2-4c5b-aac8-9562c4b68a57</webElementGuid>
+      <webElementGuid>e9ecbc6d-bc6a-4f09-89ef-65d3de8a4866</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-4c0c80909f8ff3addea9e3b0201e750f</value>
-      <webElementGuid>119d0957-b95b-42ed-939d-35db2449979b</webElementGuid>
+      <webElementGuid>feb1fd4a-9fcb-4670-a568-3eb948e9991b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' backdrop-blur-md ') and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ')]</value>
-      <webElementGuid>d9e4971a-c2f8-409f-92a4-e50f9aaf02c5</webElementGuid>
+      <webElementGuid>a4be1a9d-58d2-4991-b0d1-ce7f9f4af9c6</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' backdrop-blur-md ') and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ')]</value>
-      <webElementGuid>7390483b-ad3a-422b-a9bb-52bfc2723be4</webElementGuid>
+      <webElementGuid>173ad6b2-8205-4d1d-96bb-bb20d5b19934</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,6 +75,14 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'Login berhasil. Mengarahkan ke halaman utama...' or . = 'Login berhasil. Mengarahkan ke halaman utama...')]</value>
-      <webElementGuid>338898c4-21a0-4ba1-93b7-3a241cbe3566</webElementGuid>
+      <webElementGuid>c4fc8876-03c0-4692-b044-24ddf89a906b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Email and Password are required.' or . = 'Email and Password are required.')]</value>
+      <webElementGuid>bfa3f753-fcf6-4541-9080-bfb008543ca6</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

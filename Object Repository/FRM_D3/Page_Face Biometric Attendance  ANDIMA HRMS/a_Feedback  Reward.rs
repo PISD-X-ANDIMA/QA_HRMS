@@ -10,6 +10,10 @@
          <value>[href=&quot;\/feedback-reward&quot;]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/feedback-reward' and (text() = 'Feedback &amp; Reward' or . = 'Feedback &amp; Reward')]</value>
+      </entry>
+      <entry>
          <key>XPATH</key>
          <value>//*[@href = '/feedback-reward']</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>b5364377-080c-4ad9-bb04-54f1cea43fd1</webElementGuid>
+      <webElementGuid>8c4ba607-bde6-4922-b471-2094d4c38b23</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex w-full items-center gap-2.5 rounded-[8px] px-3 py-2 text-left transition-colors text-[#d9e2fc]/80 hover:bg-[#1e3765] hover:text-white</value>
-      <webElementGuid>367eb541-3397-4ebe-bd0a-7ff9f4a7bafa</webElementGuid>
+      <webElementGuid>6d387ff4-fbcc-463e-94fb-4b99ce663fe6</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/feedback-reward</value>
-      <webElementGuid>5eb14f50-4feb-4abc-938f-7b93efee9975</webElementGuid>
+      <webElementGuid>f4b7d271-53ae-407c-956a-50122a278d5b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +51,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Feedback &amp; Reward</value>
-      <webElementGuid>1a5a62ea-bdad-46a7-ace7-9aa3ae443dfd</webElementGuid>
+      <webElementGuid>3cbdfa09-effd-4731-a69d-a9ae49fed3f3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-f816f7d9f32d718e09c7da608e2e6a26</value>
-      <webElementGuid>4eab1f5e-497c-4f3b-93c2-37d0cbb2daaf</webElementGuid>
+      <webElementGuid>2c23b0a4-65be-4721-823f-2ce0f70d808a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@href = '/feedback-reward']</value>
-      <webElementGuid>817461b3-e032-438a-8718-2554b2cb4f93</webElementGuid>
+      <webElementGuid>9f5c14f0-d03d-486e-aef9-37f020cdb5bf</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@href = '/feedback-reward']</value>
-      <webElementGuid>8c1333f0-a657-4321-838b-7b955a948139</webElementGuid>
+      <webElementGuid>9759e508-1ab2-4019-9a69-57f9c3261fc5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/feedback-reward' and (text() = 'Feedback &amp; Reward' or . = 'Feedback &amp; Reward')]</value>
-      <webElementGuid>41add6da-c2ef-4f94-aaf2-e558f7b400e5</webElementGuid>
+      <webElementGuid>44b3dc8b-4068-429f-a0f4-46d885e5a9a5</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
