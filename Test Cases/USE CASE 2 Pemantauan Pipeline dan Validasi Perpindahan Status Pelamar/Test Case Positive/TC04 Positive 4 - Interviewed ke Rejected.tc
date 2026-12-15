@@ -62,64 +62,64 @@
       <variableId>cb26020c-04d8-46ed-9ff5-6d8fb5344683</variableId>
    </variableLinks>
    <variable>
-      <defaultValue>'davacaturangga98@andima.co.id\r\n'</defaultValue>
-      <description></description>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>250e3e2d-650f-42e9-b2dd-386579725ab6</id>
       <masked>false</masked>
       <name>usernameHR</name>
    </variable>
    <variable>
-      <defaultValue>'Dava12345.'</defaultValue>
-      <description></description>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
       <id>ed846299-25f0-438c-9216-bdf1cf5a3286</id>
       <masked>false</masked>
       <name>passwordHR</name>
    </variable>
    <variable>
       <defaultValue>'Rejected'</defaultValue>
-      <description></description>
+      <description>Nama tahap atau kolom tujuan perpindahan kartu kandidat pada papan Kanban.</description>
       <id>224a27e4-1dbe-43fe-ab48-88d7e53d4b49</id>
       <masked>false</masked>
       <name>kolomTujuan</name>
    </variable>
    <variable>
       <defaultValue>'1/1 Lengkap'</defaultValue>
-      <description></description>
+      <description>Kondisi kelengkapan syarat checklist Stage Gate yang harus dipenuhi sebelum kartu kandidat dipindahkan.</description>
       <id>da278cbc-4508-4b2b-b870-c30f30be0c73</id>
       <masked>false</masked>
       <name>checklistStageGate</name>
    </variable>
    <variable>
       <defaultValue>10</defaultValue>
-      <description></description>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau notifikasi muncul di halaman.</description>
       <id>81a0141a-f1a6-486b-946b-0a400853340e</id>
       <masked>false</masked>
       <name>batasTimeoutDetik</name>
    </variable>
    <variable>
       <defaultValue>'Berhasil'</defaultValue>
-      <description></description>
+      <description>Status ekspektasi hasil pembaruan perpindahan kartu dikonfirmasi.</description>
       <id>74ba0f9d-b6bc-40b0-a102-9597bb40c9ae</id>
       <masked>false</masked>
       <name>statusPembaruan</name>
    </variable>
    <variable>
       <defaultValue>'Moved to Rejected'</defaultValue>
-      <description></description>
+      <description>Teks pesan atau notifikasi yang diverifikasi keberadaannya di layar untuk memastikan perpindahan</description>
       <id>9f8e6108-9382-4ba4-a07d-4d3f0f22b082</id>
       <masked>false</masked>
       <name>pesanVerifikasi</name>
    </variable>
    <variable>
       <defaultValue>'Kualifikasi belum sesuai kebutuhan posisi.'</defaultValue>
-      <description></description>
+      <description>Alasan penolakan kandidat</description>
       <id>661681e3-d1b7-49f2-aa6f-c730b2d9268c</id>
       <masked>false</masked>
       <name>retentionReason</name>
    </variable>
    <variable>
       <defaultValue>true</defaultValue>
-      <description></description>
+      <description>Checkbox penolakan permanen tidak dicentang</description>
       <id>cb26020c-04d8-46ed-9ff5-6d8fb5344683</id>
       <masked>false</masked>
       <name>flagNotEligible</name>

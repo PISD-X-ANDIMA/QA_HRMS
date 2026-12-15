@@ -62,64 +62,64 @@
       <variableId>64d25fb7-6863-4ea7-844a-2f6bd020f53e</variableId>
    </variableLinks>
    <variable>
-      <defaultValue>'davacaturangga98@andima.co.id\r\n'</defaultValue>
-      <description></description>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>e43ce433-e649-43f2-8b15-7e5ff5c0505b</id>
       <masked>false</masked>
       <name>usernameHR</name>
    </variable>
    <variable>
-      <defaultValue>'Dava12345.'</defaultValue>
-      <description></description>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>6a1d7bb0-091b-4754-9a3e-2e33a65da812</id>
       <masked>false</masked>
       <name>passwordHR</name>
    </variable>
    <variable>
       <defaultValue>'Rejected'</defaultValue>
-      <description></description>
+      <description>Nama tahap atau kolom tujuan perpindahan kartu kandidat pada papan Kanban.</description>
       <id>9feb75d5-5923-461b-83b9-c5bd96c5d347</id>
       <masked>false</masked>
       <name>kolomTujuan</name>
    </variable>
    <variable>
       <defaultValue>'1/1 Lengkap'</defaultValue>
-      <description></description>
+      <description>Kondisi kelengkapan syarat checklist Stage Gate yang dipenuhi.</description>
       <id>ba565674-4733-4eca-a409-2dade538fb0d</id>
       <masked>false</masked>
       <name>checklistStageGate</name>
    </variable>
    <variable>
       <defaultValue>10</defaultValue>
-      <description></description>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau modal tetap tampil di halaman.</description>
       <id>c2372063-b53e-486c-b047-db05c980ef8f</id>
       <masked>false</masked>
       <name>batasTimeoutDetik</name>
    </variable>
    <variable>
       <defaultValue>'Gagal'</defaultValue>
-      <description></description>
+      <description>Status ekspektasi hasil pembaruan tahap kandidat yang gagal diproses.</description>
       <id>45bd2680-aaa3-4982-bef2-1785257e20a4</id>
       <masked>false</masked>
       <name>statusPembaruan</name>
    </variable>
    <variable>
       <defaultValue>'Reject Candidate'</defaultValue>
-      <description></description>
+      <description>Teks judul modal yang diverifikasi tetap bertahan di layar sebagai bukti ditolak.</description>
       <id>3715c8a6-5494-4f82-aee4-e05e7b84d8a1</id>
       <masked>false</masked>
       <name>pesanVerifikasi</name>
    </variable>
    <variable>
       <defaultValue>''</defaultValue>
-      <description></description>
+      <description>Alasan penolakan pelamar, sengaja dikosongi</description>
       <id>df4335d6-3de7-49a6-a0b8-b2a6364654d7</id>
       <masked>false</masked>
       <name>retentionReason</name>
    </variable>
    <variable>
       <defaultValue>false</defaultValue>
-      <description></description>
+      <description>Penanda bahwa opsi Mark as Permanently 'Not Eligible' tidak dicentang pada modal Reject Candidate.</description>
       <id>64d25fb7-6863-4ea7-844a-2f6bd020f53e</id>
       <masked>false</masked>
       <name>flagNotEligible</name>

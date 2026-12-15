@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC10 Positive 6 (Alternative) - Penolakan Permanen Not Eligible</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dab19351-a317-469b-9cfc-903dcf597202</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>711f3e04-7d6d-48d1-9f3c-9fce3d502ba1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>91f51f5f-defa-4512-a1f0-d2e3428b6c3a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bddeb269-adcc-4a00-b5c6-d0da114229ee</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>586784e8-a847-49ef-98b5-aff6884933e3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1aea44bc-2f1c-45f0-8216-dc39a3dc0c00</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>269cd6c7-dbff-429f-903b-60ee1f66172f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d2297a48-89f1-4cfb-af8c-51532d5d3157</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e4f4cafc-52e6-475f-8574-4a103c0ed973</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4d589910-198f-4103-b4ed-faa35e4450d1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
+      <id>711f3e04-7d6d-48d1-9f3c-9fce3d502ba1</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
+      <id>91f51f5f-defa-4512-a1f0-d2e3428b6c3a</id>
+      <masked>false</masked>
+      <name>passwordHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Rejected'</defaultValue>
+      <description>Nama tahap atau kolom tujuan perpindahan kartu kandidat pada papan Kanban.</description>
+      <id>bddeb269-adcc-4a00-b5c6-d0da114229ee</id>
+      <masked>false</masked>
+      <name>kolomTujuan</name>
+   </variable>
+   <variable>
+      <defaultValue>'1/1 Lengkap'</defaultValue>
+      <description>Kondisi kelengkapan syarat checklist Stage Gate yang harus dipenuhi sebelum kartu kandidat dipindahkan.</description>
+      <id>586784e8-a847-49ef-98b5-aff6884933e3</id>
+      <masked>false</masked>
+      <name>checklistStageGate</name>
+   </variable>
+   <variable>
+      <defaultValue>10</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
+      <id>1aea44bc-2f1c-45f0-8216-dc39a3dc0c00</id>
+      <masked>false</masked>
+      <name>batasTimeoutDetik</name>
+   </variable>
+   <variable>
+      <defaultValue>'Berhasil'</defaultValue>
+      <description>Status ekspektasi hasil pembaruan tahap kandidat setelah proses penolakan permanen dikonfirmasi.</description>
+      <id>269cd6c7-dbff-429f-903b-60ee1f66172f</id>
+      <masked>false</masked>
+      <name>statusPembaruan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Moved to Rejected'</defaultValue>
+      <description>Teks notifikasi toast yang diverifikasi keberadaannya di layar untuk memastikan perpindahan ke kolom Rejected berhasil.</description>
+      <id>d2297a48-89f1-4cfb-af8c-51532d5d3157</id>
+      <masked>false</masked>
+      <name>pesanVerifikasi</name>
+   </variable>
+   <variable>
+      <defaultValue>'Kualifikasi belum sesuai kebutuhan posisi.'</defaultValue>
+      <description>Alasan penolakan wajib (Retention Reason) yang dicatat pada modal Reject Candidate untuk rekam jejak audit.</description>
+      <id>e4f4cafc-52e6-475f-8574-4a103c0ed973</id>
+      <masked>false</masked>
+      <name>retentionReason</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description>Penanda bahwa opsi Mark as Permanently 'Not Eligible' dicentang pada modal Reject Candidate.</description>
+      <id>4d589910-198f-4103-b4ed-faa35e4450d1</id>
+      <masked>false</masked>
+      <name>flagNotEligible</name>
+   </variable>
+</TestCaseEntity>

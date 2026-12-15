@@ -20,13 +20,13 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://hrms-d2-merge.vercel.app/login')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app/login')
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), usernameHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Email_login-email'), usernameHR)
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_'), passwordHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Password_login-password'), passwordHR)
 
-WebUI.click(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/button_LOGIN'))
+WebUI.click(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
 WebUI.scrollToElement(findTestObject('usecase 2/Page_Pilih Modul/a_Open module Human Capital  Management'), 0)
 
@@ -36,13 +36,22 @@ WebUI.click(findTestObject('usecase 2/Page_Face Biometric Attendance  ANDIMA HRM
 
 WebUI.click(findTestObject('usecase 2/Page_Face Biometric Attendance  ANDIMA HRMS/a_Candidate Pipeline'))
 
-WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/svg_lucide lucide-ellipsis-vertical lucide-more-'))
+WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/svg_ellipsis_Interviewed'))
 
-WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Screening'))
+WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Rejected'))
+
+WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Select_All'))
 
 WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Confirm  Move'))
 
-WebUI.waitForElementVisible(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/div_Moved to ScreeningJoshua Sentosa is now in S'), 
+WebUI.setText(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/textarea_Rejection_Reason'), 
+    retentionReason)
+
+WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/checkbox_Not_Eligible'))
+
+WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Confirm_Rejection'))
+
+WebUI.waitForElementVisible(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/badge_Not_Eligible'), 
     batasTimeoutDetik)
 
 WebUI.verifyTextPresent(pesanVerifikasi, false)

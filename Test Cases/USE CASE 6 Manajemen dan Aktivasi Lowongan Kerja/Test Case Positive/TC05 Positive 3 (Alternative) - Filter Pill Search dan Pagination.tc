@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC05 Positive 3 (Alternative) - Filter Pill Search dan Pagination</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>20f6410b-6462-47e7-8783-5ac147a08cde</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>11306f34-19ff-4d3a-9065-1357f3990fe1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5f5440d9-32cd-47fc-8743-1c4ea9f203f3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b5c6d3a4-be7d-4b56-8040-d151055ad0e4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>81921d06-a732-44d4-a59d-d112f945a9ee</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>420e3d16-025b-41e3-a872-6c5ed1531166</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fc003d26-8951-4b7c-b517-5ce87a9b08f3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9235a899-0533-441c-950e-435de2a93a2d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>98d1c9d3-1ef0-4c91-8fe9-6e5eca587f0b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>695338a0-0051-44fc-8804-a8824b98d9c9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
+      <id>11306f34-19ff-4d3a-9065-1357f3990fe1</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
+      <id>5f5440d9-32cd-47fc-8743-1c4ea9f203f3</id>
+      <masked>false</masked>
+      <name>passwordHR</name>
+   </variable>
+   <variable>
+      <defaultValue>15</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
+      <id>b5c6d3a4-be7d-4b56-8040-d151055ad0e4</id>
+      <masked>false</masked>
+      <name>batasTimeoutDetik</name>
+   </variable>
+   <variable>
+      <defaultValue>'Job Opening Closed'</defaultValue>
+      <description>Teks pesan atau indikator yang diverifikasi keberadaannya di layar untuk memastikan skenario pengujian berhasil.</description>
+      <id>81921d06-a732-44d4-a59d-d112f945a9ee</id>
+      <masked>false</masked>
+      <name>pesanVerifikasi</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ditemukan'</defaultValue>
+      <description>Status ekspektasi hasil pencarian dan penyaringan kartu kandidat pada papan Kanban</description>
+      <id>420e3d16-025b-41e3-a872-6c5ed1531166</id>
+      <masked>false</masked>
+      <name>statusPembaruan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Open\r\n'</defaultValue>
+      <description>Status publikasi awal lowongan sebelum dinonaktifkan melalui dropdown MANAGE</description>
+      <id>fc003d26-8951-4b7c-b517-5ce87a9b08f3</id>
+      <masked>false</masked>
+      <name>statusAwal</name>
+   </variable>
+   <variable>
+      <defaultValue>'Closed'</defaultValue>
+      <description>Target Public Status yang dipilih pada dropdown kolom MANAGE untuk menyembunyikan lowongan dari Job Portal.</description>
+      <id>9235a899-0533-441c-950e-435de2a93a2d</id>
+      <masked>false</masked>
+      <name>statusTujuan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Accounting Associate 1'</defaultValue>
+      <description>Kata kunci pencarian valid untuk menguji penyaringan real-time pada tabel posisi.</description>
+      <id>98d1c9d3-1ef0-4c91-8fe9-6e5eca587f0b</id>
+      <masked>false</masked>
+      <name>kataKunciValid</name>
+   </variable>
+   <variable>
+      <defaultValue>'Accounting Associate 1'</defaultValue>
+      <description>Nama posisi yang diverifikasi muncul saat kata kunci valid dimasukkan.</description>
+      <id>695338a0-0051-44fc-8804-a8824b98d9c9</id>
+      <masked>false</masked>
+      <name>hasilCariValid</name>
+   </variable>
+</TestCaseEntity>

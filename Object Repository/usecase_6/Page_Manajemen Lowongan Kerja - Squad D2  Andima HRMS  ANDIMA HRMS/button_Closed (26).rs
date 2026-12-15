@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Closed (26)</name>
+   <tag></tag>
+   <elementGuidId>279ea72d-95d6-48a9-b93c-75a8341f6fde</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[19]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>4be8840e-5c86-4949-9400-93892e37833a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>00a1c497-11b7-453c-b6e0-ec055ff29c51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer text-center whitespace-nowrap text-slate-600 hover:text-slate-900</value>
+      <webElementGuid>a68610be-904c-40cf-95fe-b0dcefee1226</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Closed (26)</value>
+      <webElementGuid>3f7d1ee4-f87a-483a-94cd-7ae3664a1176</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50 lg:flex lg:items-start&quot;]/div[@class=&quot;min-h-screen min-w-0 flex-1 overflow-x-clip bg-[#F8FAFC]&quot;]/div[@class=&quot;min-h-screen bg-[#f8fafc] flex flex-col text-slate-800 font-sans antialiased&quot;]/main[@class=&quot;flex-1 px-4 sm:px-6 lg:px-8 py-5 sm:py-6 w-full max-w-[1440px] mx-auto flex flex-col gap-5&quot;]/div[@class=&quot;flex-1 bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-[0_8px_30px_rgb(0,0,0,0.05)] flex flex-col gap-4&quot;]/div[@class=&quot;flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3&quot;]/div[@class=&quot;grid grid-cols-3 sm:inline-flex items-center p-1 rounded-xl bg-slate-100 border border-slate-200/80 gap-1&quot;]/button[@class=&quot;px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer text-center whitespace-nowrap text-slate-600 hover:text-slate-900&quot;]</value>
+      <webElementGuid>c8c162fc-2e88-4929-ab42-c3f678805c86</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[19]</value>
+      <webElementGuid>84faa75e-e7ef-488d-b680-538f251a633d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Open (6)'])[1]/following::button[1]</value>
+      <webElementGuid>9dd2bac9-06c2-4a71-876d-97ad3a1bfe6d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All (32)'])[1]/following::button[2]</value>
+      <webElementGuid>431f11fe-4f25-46f9-903b-7eb124a1ff1b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='JP003'])[1]/preceding::button[1]</value>
+      <webElementGuid>1ee3460b-8366-44ac-9fab-a6c8425778b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Accounting Associate 1 (Billing)'])[1]/preceding::button[1]</value>
+      <webElementGuid>feec9848-7411-4232-8f81-747ba667b696</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Closed (26)']/parent::*</value>
+      <webElementGuid>9eae1f2b-6383-4b77-bd4b-2768c4cdb090</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[3]</value>
+      <webElementGuid>8d8a7ec1-8630-48d8-bc82-81c8b6cdf1da</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Closed (26)' or . = 'Closed (26)')]</value>
+      <webElementGuid>33a94b7d-2452-4309-acad-e3798ba7c444</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

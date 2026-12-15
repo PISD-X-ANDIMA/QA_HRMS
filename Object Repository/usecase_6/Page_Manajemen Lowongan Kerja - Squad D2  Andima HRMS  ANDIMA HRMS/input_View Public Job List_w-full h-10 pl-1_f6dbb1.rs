@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_View Public Job List_w-full h-10 pl-1_f6dbb1</name>
+   <tag></tag>
+   <elementGuidId>88af3ddb-be2e-4313-b7ea-87e3d4f864f0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[contains(@placeholder,'Search position') or contains(@placeholder,'Search')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>ca601da5-a9d8-422f-b7aa-bbc09b18127c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Search position, code, or department...</value>
+      <webElementGuid>c913d099-e93b-4370-8a55-4107525fbfa6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full h-10 pl-10 pr-9 rounded-xl border border-slate-200/90 bg-[#f1f5f9]/40 text-slate-800 text-xs placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 focus:bg-white transition-all shadow-2xs</value>
+      <webElementGuid>78fefd85-1231-4663-9c9f-d2bce1dab478</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>56958e79-9957-43d9-b664-0d6c7649c4fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50 lg:flex lg:items-start&quot;]/div[@class=&quot;min-h-screen min-w-0 flex-1 overflow-x-clip bg-[#F8FAFC]&quot;]/div[@class=&quot;min-h-screen bg-[#f8fafc] flex flex-col text-slate-800 font-sans antialiased&quot;]/main[@class=&quot;flex-1 px-4 sm:px-6 lg:px-8 py-5 sm:py-6 w-full max-w-[1440px] mx-auto flex flex-col gap-5&quot;]/div[@class=&quot;flex-1 bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-[0_8px_30px_rgb(0,0,0,0.05)] flex flex-col gap-4&quot;]/div[@class=&quot;flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3&quot;]/div[@class=&quot;relative flex-1 md:max-w-md&quot;]/input[@class=&quot;w-full h-10 pl-10 pr-9 rounded-xl border border-slate-200/90 bg-[#f1f5f9]/40 text-slate-800 text-xs placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 focus:bg-white transition-all shadow-2xs&quot;]</value>
+      <webElementGuid>c780b40e-bd3a-450a-9e51-f4a547ae3136</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@value='']</value>
+      <webElementGuid>c3d606c0-31d8-4f4b-ad47-d91ed0da06e8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>4e6203df-5251-4653-a9fd-8f88bb301378</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Search position, code, or department...' and @type = 'text']</value>
+      <webElementGuid>52fcea45-4674-420f-b0fa-7e23dabecf0c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

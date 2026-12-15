@@ -7,11 +7,10 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value></value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[normalize-space()='Sat']/following::*[self::button or self::div][normalize-space()='${tanggalInterview}'][1]</value>
+         <value>(//*[normalize-space()='Sat']/following::button[not(@disabled) and number(normalize-space())>=1])[1]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03 Negative 1 - Pencarian Kata Kunci Tidak Ditemukan</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>930ed3cd-a58d-4763-a703-55b704eea74b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5f6f225e-02d9-415c-b0b8-50a639f44470</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b64d7a9c-a2b9-46c0-816f-b35ac9f805db</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c28d3c5a-c4d5-4225-8892-981fc35bd6b9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0e2023f6-3776-4561-9bc7-55d69e8a979b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0a974f51-85dc-4c30-9e84-97ffc6d09dd6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>33ead19f-2703-4e9e-8e2a-4b343437765e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a3281a7d-f55a-4fd1-981d-32fc5195cba4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4c2ee961-51ca-4f9e-9f7f-e17aea476419</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9eaebd81-3d8c-46bf-a178-722f554a9a1e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
+      <id>5f6f225e-02d9-415c-b0b8-50a639f44470</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
+      <id>b64d7a9c-a2b9-46c0-816f-b35ac9f805db</id>
+      <masked>false</masked>
+      <name>passwordHR</name>
+   </variable>
+   <variable>
+      <defaultValue>15</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
+      <id>c28d3c5a-c4d5-4225-8892-981fc35bd6b9</id>
+      <masked>false</masked>
+      <name>batasTimeoutDetik</name>
+   </variable>
+   <variable>
+      <defaultValue>'Job Opening Closed'</defaultValue>
+      <description>Teks pesan atau indikator yang diverifikasi keberadaannya di layar untuk memastikan skenario pengujian berhasil.</description>
+      <id>0e2023f6-3776-4561-9bc7-55d69e8a979b</id>
+      <masked>false</masked>
+      <name>pesanVerifikasi</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ditemukan'</defaultValue>
+      <description>Status ekspektasi hasil pencarian dan penyaringan kartu kandidat pada papan Kanban</description>
+      <id>0a974f51-85dc-4c30-9e84-97ffc6d09dd6</id>
+      <masked>false</masked>
+      <name>statusPembaruan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Open\r\n'</defaultValue>
+      <description>Status publikasi awal lowongan sebelum dinonaktifkan melalui dropdown MANAGE</description>
+      <id>33ead19f-2703-4e9e-8e2a-4b343437765e</id>
+      <masked>false</masked>
+      <name>statusAwal</name>
+   </variable>
+   <variable>
+      <defaultValue>'Closed'</defaultValue>
+      <description>Target Public Status yang dipilih pada dropdown kolom MANAGE untuk menyembunyikan lowongan dari Job Portal.</description>
+      <id>a3281a7d-f55a-4fd1-981d-32fc5195cba4</id>
+      <masked>false</masked>
+      <name>statusTujuan</name>
+   </variable>
+   <variable>
+      <defaultValue>'JOB-XX-99'</defaultValue>
+      <description>Kata kunci pencarian yang tidak cocok dengan nama posisi, kode, maupun departemen aktif mana pun.</description>
+      <id>4c2ee961-51ca-4f9e-9f7f-e17aea476419</id>
+      <masked>false</masked>
+      <name>kataKunciInvalid</name>
+   </variable>
+   <variable>
+      <defaultValue>'Accounting Associate 1'</defaultValue>
+      <description></description>
+      <id>9eaebd81-3d8c-46bf-a178-722f554a9a1e</id>
+      <masked>false</masked>
+      <name>posisiAktifContoh</name>
+   </variable>
+</TestCaseEntity>

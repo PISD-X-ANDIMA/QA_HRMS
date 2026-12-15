@@ -20,13 +20,13 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://hrms-d2-merge.vercel.app/login')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app/login')
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), usernameHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Email_login-email'), usernameHR)
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_'), passwordHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Password_login-password'), passwordHR)
 
-WebUI.click(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/button_LOGIN'))
+WebUI.click(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
 WebUI.scrollToElement(findTestObject('usecase 2/Page_Pilih Modul/a_Open module Human Capital  Management'), 0)
 

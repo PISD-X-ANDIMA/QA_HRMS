@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Open (6)</name>
+   <tag></tag>
+   <elementGuidId>630f208e-fad7-4a65-93b1-8b86959ce341</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[18]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>9b952fd0-928a-49af-a790-521939e3f2cd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>97c0c30b-aab5-4a88-9e1c-d139ad3d6567</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer text-center whitespace-nowrap text-slate-600 hover:text-slate-900</value>
+      <webElementGuid>06d2bfa9-5fa8-4eb7-bf6f-d6c25fb2c0ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Open (6)</value>
+      <webElementGuid>83f922b9-c0f4-4d45-bd63-5249062c1235</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50 lg:flex lg:items-start&quot;]/div[@class=&quot;min-h-screen min-w-0 flex-1 overflow-x-clip bg-[#F8FAFC]&quot;]/div[@class=&quot;min-h-screen bg-[#f8fafc] flex flex-col text-slate-800 font-sans antialiased&quot;]/main[@class=&quot;flex-1 px-4 sm:px-6 lg:px-8 py-5 sm:py-6 w-full max-w-[1440px] mx-auto flex flex-col gap-5&quot;]/div[@class=&quot;flex-1 bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-[0_8px_30px_rgb(0,0,0,0.05)] flex flex-col gap-4&quot;]/div[@class=&quot;flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3&quot;]/div[@class=&quot;grid grid-cols-3 sm:inline-flex items-center p-1 rounded-xl bg-slate-100 border border-slate-200/80 gap-1&quot;]/button[@class=&quot;px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer text-center whitespace-nowrap text-slate-600 hover:text-slate-900&quot;]</value>
+      <webElementGuid>bc71ae4a-32cb-4808-8113-8dfa63292c1d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[18]</value>
+      <webElementGuid>dc3a9975-53a6-48d9-b38e-0cd09f1c3298</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All (32)'])[1]/following::button[1]</value>
+      <webElementGuid>f22e3110-00d5-45bd-964a-b717f7e587e2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='View Public Job List'])[1]/following::button[2]</value>
+      <webElementGuid>9cffef62-d70f-4b9a-92c5-f95a4153221d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Closed (26)'])[1]/preceding::button[1]</value>
+      <webElementGuid>c3985b7d-eb5a-437e-a3e6-317ab7cdf017</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='JP003'])[1]/preceding::button[2]</value>
+      <webElementGuid>a428d221-acfd-4b05-8933-31afa0b89063</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Open (6)']/parent::*</value>
+      <webElementGuid>fc12e0ea-60d2-443b-8d58-15619d842d41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/button[2]</value>
+      <webElementGuid>350264ea-751c-43f6-a743-423005483cc4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Open (6)' or . = 'Open (6)')]</value>
+      <webElementGuid>40b5c707-a6fd-452e-9ee7-c146d075489d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC04 Negative 2 - Gagal Update Status Saat Offline dan Rollback</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6c48f92c-43a3-4e52-a67e-e148b5a67f3e</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4407acd0-d059-4a18-85a3-bcc816c5e4d3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c2e7a03b-1b2f-4a21-b28d-e422d7bfbf4f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5095ae2d-b4e5-4eed-8baa-93248c8eb3a1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b380b4ff-82a0-46e1-a5d8-f9a13a8e932c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>30985168-2f48-4df3-aeb9-55e232bdc089</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>acf3c406-0688-482e-8898-fca629851b6c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a5764420-d083-49e6-91fc-4a2c4966a97d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
+      <id>4407acd0-d059-4a18-85a3-bcc816c5e4d3</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
+      <id>c2e7a03b-1b2f-4a21-b28d-e422d7bfbf4f</id>
+      <masked>false</masked>
+      <name>passwordHR</name>
+   </variable>
+   <variable>
+      <defaultValue>15</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
+      <id>5095ae2d-b4e5-4eed-8baa-93248c8eb3a1</id>
+      <masked>false</masked>
+      <name>batasTimeoutDetik</name>
+   </variable>
+   <variable>
+      <defaultValue>'Job Opening Closed'</defaultValue>
+      <description>Teks pesan atau indikator yang diverifikasi keberadaannya di layar untuk memastikan skenario pengujian berhasil.</description>
+      <id>b380b4ff-82a0-46e1-a5d8-f9a13a8e932c</id>
+      <masked>false</masked>
+      <name>pesanVerifikasi</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ditemukan'</defaultValue>
+      <description>Status ekspektasi hasil pencarian dan penyaringan kartu kandidat pada papan Kanban</description>
+      <id>30985168-2f48-4df3-aeb9-55e232bdc089</id>
+      <masked>false</masked>
+      <name>statusPembaruan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Open\r\n'</defaultValue>
+      <description>Status publikasi awal lowongan sebelum dinonaktifkan melalui dropdown MANAGE</description>
+      <id>acf3c406-0688-482e-8898-fca629851b6c</id>
+      <masked>false</masked>
+      <name>statusAwal</name>
+   </variable>
+   <variable>
+      <defaultValue>'Closed'</defaultValue>
+      <description>Target Public Status yang dipilih pada dropdown kolom MANAGE untuk menyembunyikan lowongan dari Job Portal.</description>
+      <id>a5764420-d083-49e6-91fc-4a2c4966a97d</id>
+      <masked>false</masked>
+      <name>statusTujuan</name>
+   </variable>
+</TestCaseEntity>

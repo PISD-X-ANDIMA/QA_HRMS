@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Job Openings</name>
+   <tag></tag>
+   <elementGuidId>4eb2291b-67c9-47d1-898c-2d3b80624153</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//aside[@id='hrms-sidebar']/div/aside/div/nav/div/div/div[2]/div/a[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>2555b738-bb6f-4efe-b8ff-4ceeba725f83</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex min-h-[36px] items-center rounded-[8px] px-3 py-1.5 text-[14px] leading-snug transition-colors bg-transparent font-normal text-white hover:bg-white/10</value>
+      <webElementGuid>2e438bca-c128-498a-a03d-2dc17e6d843e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/recruitment/job-openings</value>
+      <webElementGuid>50034854-4099-4ae3-96ea-215c8e00aeb0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Job Openings</value>
+      <webElementGuid>603c0276-8824-4431-a62a-1ee9dbb90fc2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;hrms-sidebar&quot;)/div[@class=&quot;h-full w-[260px] transition-transform duration-300 ease-in-out translate-x-0&quot;]/aside[@class=&quot;flex h-full w-full flex-col justify-between bg-[#0F2342] text-white shadow-xl select-none&quot;]/div[@class=&quot;flex min-h-0 flex-1 flex-col&quot;]/nav[@class=&quot;min-h-0 flex-1 space-y-2.5 overflow-y-auto overscroll-contain px-4 pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&amp;::-webkit-scrollbar]:hidden&quot;]/div[1]/div[@class=&quot;mt-2.5 space-y-2&quot;]/div[2]/div[@class=&quot;ml-4 mt-2 space-y-1 border-l border-white/20 pl-2.5&quot;]/a[@class=&quot;flex min-h-[36px] items-center rounded-[8px] px-3 py-1.5 text-[14px] leading-snug transition-colors bg-transparent font-normal text-white hover:bg-white/10&quot;]</value>
+      <webElementGuid>cbedc310-bc5b-4818-818f-c393466e84a1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//aside[@id='hrms-sidebar']/div/aside/div/nav/div/div/div[2]/div/a[2]</value>
+      <webElementGuid>459db03f-5f65-4203-b704-7094b315c47a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Candidate Pipeline'])[1]/following::a[1]</value>
+      <webElementGuid>9cad78f0-a593-4fab-be8a-568a96830b35</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Recruitment Pipeline'])[1]/following::a[2]</value>
+      <webElementGuid>d146ad58-58f2-4c7a-8af9-08151530e784</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Job Portal'])[1]/preceding::a[1]</value>
+      <webElementGuid>cda5c6bb-59d3-4cab-89d7-b6721a226253</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/recruitment/job-openings')]</value>
+      <webElementGuid>355bb810-9e2a-40d2-ba61-62c2935072f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a[2]</value>
+      <webElementGuid>a2ffaa7a-a5fa-4f32-8cf2-3c05e30e25c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/recruitment/job-openings' and (text() = 'Job Openings' or . = 'Job Openings')]</value>
+      <webElementGuid>86ad6c7b-1f8f-44d7-9027-2614c107067f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

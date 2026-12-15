@@ -20,13 +20,13 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://hrms-d2-merge.vercel.app/login')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app/login')
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), usernameHR)
+WebUI.setText(findTestObject('usecase 2_tc2/Page_Login  ANDIMA HRMS/input_Email_login-email'), usernameHR)
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_'), passwordHR)
+WebUI.setText(findTestObject('usecase 2_tc2/Page_Login  ANDIMA HRMS/input_Password_login-password'), passwordHR)
 
-WebUI.click(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/button_LOGIN'))
+WebUI.click(findTestObject('usecase 2_tc2/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
 WebUI.scrollToElement(findTestObject('usecase 2/Page_Pilih Modul/a_Open module Human Capital  Management'), 0)
 
@@ -45,6 +45,8 @@ WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad 
 WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Confirm  Move'))
 
 WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Select_Date'))
+
+WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Next_Month'))
 
 WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Tanggal_Interview', 
         [('tanggalInterview') : tanggalInterview]))

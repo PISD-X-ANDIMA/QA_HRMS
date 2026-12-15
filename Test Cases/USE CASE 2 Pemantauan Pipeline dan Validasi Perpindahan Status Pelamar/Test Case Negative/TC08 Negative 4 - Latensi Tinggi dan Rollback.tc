@@ -56,57 +56,57 @@
       <variableId>503a3d3a-59bd-4cc8-8f29-c8e97dce8440</variableId>
    </variableLinks>
    <variable>
-      <defaultValue>'davacaturangga98@andima.co.id\r\n'</defaultValue>
-      <description></description>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>bb5c6500-f122-43f7-aa07-f9835123b744</id>
       <masked>false</masked>
       <name>usernameHR</name>
    </variable>
    <variable>
-      <defaultValue>'Dava12345.'</defaultValue>
-      <description></description>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>818667b8-c98e-4f8d-a761-67ab62fb2fcc</id>
       <masked>false</masked>
       <name>passwordHR</name>
    </variable>
    <variable>
       <defaultValue>'Screening'</defaultValue>
-      <description></description>
+      <description>Nama tahap atau kolom tujuan perpindahan kartu kandidat pada papan Kanban.</description>
       <id>2d95d083-845e-46ba-8d76-5eeb9d067551</id>
       <masked>false</masked>
       <name>kolomTujuan</name>
    </variable>
    <variable>
       <defaultValue>'3/3 Lengkap'</defaultValue>
-      <description></description>
+      <description>Kondisi kelengkapan syarat checklist Stage Gate yang dipenuhi.</description>
       <id>7c86fdeb-baa8-48d1-9c84-049a4424a88e</id>
       <masked>false</masked>
       <name>checklistStageGate</name>
    </variable>
    <variable>
       <defaultValue>200</defaultValue>
-      <description></description>
+      <description>Batasan latensi jaringan </description>
       <id>afb771bd-adbf-40a3-9281-da4582562c17</id>
       <masked>false</masked>
       <name>batasLatensiMs</name>
    </variable>
    <variable>
       <defaultValue>'Dibatalkan'</defaultValue>
-      <description></description>
+      <description>Status ekspektasi hasil pembaruan tahap kandidat yang gagal diproses.</description>
       <id>fedf1683-569b-4b2a-86fa-f28eabd5ba5d</id>
       <masked>false</masked>
       <name>statusPembaruan</name>
    </variable>
    <variable>
       <defaultValue>'Gagal Memperbarui Status'</defaultValue>
-      <description></description>
+      <description>Teks judul modal yang diverifikasi tetap bertahan di layar sebagai bukti ditolak.</description>
       <id>e4c6cc1e-7f99-4454-8537-ec79c122d5ab</id>
       <masked>false</masked>
       <name>pesanVerifikasi</name>
    </variable>
    <variable>
-      <defaultValue>1</defaultValue>
-      <description></description>
+      <defaultValue>10</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau modal tetap tampil di halaman.</description>
       <id>503a3d3a-59bd-4cc8-8f29-c8e97dce8440</id>
       <masked>false</masked>
       <name>batasTimeoutDetik</name>

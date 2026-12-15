@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Open_1</name>
+   <tag></tag>
+   <elementGuidId>2cda8778-51d5-4249-acdc-1d7787ffacb9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//*[self::button or @role='menuitem'][normalize-space()='Open' and (following-sibling::*[normalize-space()='Closed'] or parent::*/following-sibling::*[normalize-space()='Closed']) and not(ancestor-or-self::*[@hidden or contains(@style,'display: none') or contains(@style,'display:none') or contains(@class,'md:hidden') or contains(@class,'lg:hidden') or contains(@class,'invisible') or contains(@class,'opacity-0') or contains(@class,'pointer-events-none') or (contains(concat(' ',normalize-space(@class),' '),' hidden ') and not(contains(@class,':block') or contains(@class,':flex') or contains(@class,':table')))])])[last()]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>df78660e-0d9e-4aec-be9f-9d7c3241558c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>b68dc0f2-d40d-4e80-9500-4ad53fef6d1f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>menuitem</value>
+      <webElementGuid>7e154843-a63e-427d-9855-21c5a7e7ddb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-3 py-2 rounded-lg flex items-center justify-between gap-2 text-xs font-semibold transition-colors cursor-pointer bg-emerald-50 text-emerald-800</value>
+      <webElementGuid>e6fb9bc2-1081-46f4-9329-f96493404427</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Open</value>
+      <webElementGuid>fd831591-b25b-4f9f-9772-71bd99ba8c52</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;h-full antialiased&quot;]/body[@class=&quot;min-h-full flex flex-col&quot;]/div[@class=&quot;min-h-screen bg-slate-50/50 lg:flex lg:items-start&quot;]/div[@class=&quot;min-h-screen min-w-0 flex-1 overflow-x-clip bg-[#F8FAFC]&quot;]/div[@class=&quot;min-h-screen bg-[#f8fafc] flex flex-col text-slate-800 font-sans antialiased&quot;]/main[@class=&quot;flex-1 px-4 sm:px-6 lg:px-8 py-5 sm:py-6 w-full max-w-[1440px] mx-auto flex flex-col gap-5&quot;]/div[@class=&quot;flex-1 bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-slate-200/90 shadow-[0_8px_30px_rgb(0,0,0,0.05)] flex flex-col gap-4&quot;]/div[@class=&quot;hidden md:block rounded-2xl border border-slate-200/80&quot;]/table[@class=&quot;w-full table-fixed text-left border-collapse&quot;]/tbody[@class=&quot;divide-y divide-slate-100 text-xs&quot;]/tr[@class=&quot;hover:bg-slate-50/70 transition-colors&quot;]/td[@class=&quot;py-3.5 px-3 lg:px-4 align-middle text-right&quot;]/div[@class=&quot;relative inline-block text-left&quot;]/div[@class=&quot;absolute right-0 mt-1.5 w-44 bg-white rounded-xl shadow-xl border border-slate-200 p-1.5 z-50 text-left whitespace-normal animate-in fade-in zoom-in-95 duration-100&quot;]/button[@class=&quot;w-full px-3 py-2 rounded-lg flex items-center justify-between gap-2 text-xs font-semibold transition-colors cursor-pointer bg-emerald-50 text-emerald-800&quot;]</value>
+      <webElementGuid>12a2e70c-363b-4c4a-9f59-4c26e4ab3ebf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[33]</value>
+      <webElementGuid>55ed3866-f56b-49ed-912b-4d966ec3a693</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Open'])[11]/following::button[1]</value>
+      <webElementGuid>319915ee-9263-459e-b5d5-f2f13ab98ee1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Open'])[10]/following::button[2]</value>
+      <webElementGuid>6433ff6b-cd4d-49ba-8a6b-d04bfa07c2f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Closed'])[14]/preceding::button[1]</value>
+      <webElementGuid>78f5825a-0e1b-4884-af1a-98cbd66177d1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[6]/div/div/button</value>
+      <webElementGuid>30180f19-01f4-481f-acd9-652a653b86f1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Open' or . = 'Open')]</value>
+      <webElementGuid>dd07c3d9-8072-4fec-b53b-396823072056</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

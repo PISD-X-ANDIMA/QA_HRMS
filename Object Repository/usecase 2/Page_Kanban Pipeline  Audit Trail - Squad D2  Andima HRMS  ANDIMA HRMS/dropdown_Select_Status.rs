@@ -7,11 +7,10 @@
    <selectorCollection>
       <entry>
          <key>BASIC</key>
-         <value></value>
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[normalize-space()='Select Status']</value>
+         <value>//*[self::button or self::li or self::div or self::option or self::span][contains(normalize-space(),'All')]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>

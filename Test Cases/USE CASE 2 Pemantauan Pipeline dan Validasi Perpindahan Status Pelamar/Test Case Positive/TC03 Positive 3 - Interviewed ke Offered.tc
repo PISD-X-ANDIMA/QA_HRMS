@@ -50,50 +50,50 @@
       <variableId>0c8a6644-b441-4b05-b6ca-8e8b6a7e45ce</variableId>
    </variableLinks>
    <variable>
-      <defaultValue>'davacaturangga98@andima.co.id\r\n'</defaultValue>
-      <description></description>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>769899a8-7958-4818-8d7d-303d0afec3df</id>
       <masked>false</masked>
       <name>usernameHR</name>
    </variable>
    <variable>
-      <defaultValue>'Dava12345.'</defaultValue>
-      <description></description>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
       <id>88008d7d-92a4-4394-abc2-047fd86ce0cd</id>
       <masked>false</masked>
       <name>passwordHR</name>
    </variable>
    <variable>
       <defaultValue>'Offered\r\n'</defaultValue>
-      <description></description>
+      <description>Nama tahap atau kolom tujuan perpindahan kartu kandidat pada papan Kanban.</description>
       <id>0139efd6-3153-478b-851c-d987412c7d4a</id>
       <masked>false</masked>
       <name>kolomTujuan</name>
    </variable>
    <variable>
       <defaultValue>'3/3 Lengkap'</defaultValue>
-      <description></description>
+      <description>Kondisi kelengkapan syarat checklist Stage Gate yang harus dipenuhi sebelum kartu kandidat dipindahkan.</description>
       <id>1470922c-5398-4950-90d8-0a2bfae4d065</id>
       <masked>false</masked>
       <name>checklistStageGate</name>
    </variable>
    <variable>
       <defaultValue>10</defaultValue>
-      <description></description>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau notifikasi muncul di halaman.</description>
       <id>583d485c-9ef1-4d04-a267-edcad0b50d02</id>
       <masked>false</masked>
       <name>batasTimeoutDetik</name>
    </variable>
    <variable>
       <defaultValue>'Berhasil'</defaultValue>
-      <description></description>
+      <description>Status ekspektasi hasil pembaruan tahap kandidat setelah jadwal interview dan perpindahan kartu dikonfirmasi.</description>
       <id>54430be5-fc3c-4934-924e-414f92c0635a</id>
       <masked>false</masked>
       <name>statusPembaruan</name>
    </variable>
    <variable>
       <defaultValue>'Moved to Offered'</defaultValue>
-      <description></description>
+      <description>Teks pesan atau notifikasi yang diverifikasi keberadaannya di layar untuk memastikan perpindahan ke tahap Interviewed berhasil.</description>
       <id>0c8a6644-b441-4b05-b6ca-8e8b6a7e45ce</id>
       <masked>false</masked>
       <name>pesanVerifikasi</name>

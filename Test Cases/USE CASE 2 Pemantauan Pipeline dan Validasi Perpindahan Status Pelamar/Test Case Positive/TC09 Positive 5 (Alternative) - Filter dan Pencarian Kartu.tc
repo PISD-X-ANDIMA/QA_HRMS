@@ -23,12 +23,6 @@
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>bbc3a0e5-5b8d-4176-a7f0-1a290f0a7b68</variableId>
-   </variableLinks>
-   <variableLinks>
-      <testDataLinkId></testDataLinkId>
-      <type>DEFAULT</type>
-      <value></value>
       <variableId>794a84ac-544b-4d48-a80b-a2e196dc8e33</variableId>
    </variableLinks>
    <variableLinks>
@@ -56,57 +50,50 @@
       <variableId>5b261cc3-729a-421b-8c46-18f86829fc35</variableId>
    </variableLinks>
    <variable>
-      <defaultValue>'davacaturangga98@andima.co.id\r\n'</defaultValue>
-      <description></description>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
       <id>aa522cbc-3e2b-4ab1-a6d7-5a34d885782d</id>
       <masked>false</masked>
       <name>usernameHR</name>
    </variable>
    <variable>
-      <defaultValue>'Dava12345.'</defaultValue>
-      <description></description>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
       <id>6b33b9f5-5928-4199-94f8-87174ae81029</id>
       <masked>false</masked>
       <name>passwordHR</name>
    </variable>
    <variable>
-      <defaultValue>'Screening'</defaultValue>
-      <description></description>
-      <id>bbc3a0e5-5b8d-4176-a7f0-1a290f0a7b68</id>
-      <masked>false</masked>
-      <name>kolomTujuan</name>
-   </variable>
-   <variable>
       <defaultValue>10</defaultValue>
-      <description></description>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
       <id>794a84ac-544b-4d48-a80b-a2e196dc8e33</id>
       <masked>false</masked>
       <name>batasTimeoutDetik</name>
    </variable>
    <variable>
-      <defaultValue>'Moved to Screening'</defaultValue>
-      <description></description>
+      <defaultValue>'Budi Santoso'</defaultValue>
+      <description>Teks pesan atau indikator yang diverifikasi keberadaannya di layar untuk memastikan skenario pengujian berhasil.</description>
       <id>d455c90b-4dfe-4828-add7-efdb3803a701</id>
       <masked>false</masked>
       <name>pesanVerifikasi</name>
    </variable>
    <variable>
       <defaultValue>'Budi Santoso'</defaultValue>
-      <description></description>
+      <description>Kata kunci berupa nama kandidat yang dimasukkan pada kolom pencarian papan Kanban.</description>
       <id>e2446181-5d31-4563-be9e-071315cefc5b</id>
       <masked>false</masked>
       <name>kataKunciPencarian</name>
    </variable>
    <variable>
       <defaultValue>'Ditemukan'</defaultValue>
-      <description></description>
+      <description>Status ekspektasi hasil pencarian dan penyaringan kartu kandidat pada papan Kanban</description>
       <id>b45afb7d-7943-4e87-a238-ebc2afde11f1</id>
       <masked>false</masked>
       <name>statusPembaruan</name>
    </variable>
    <variable>
-      <defaultValue>'Candidate'</defaultValue>
-      <description></description>
+      <defaultValue>'All Columns'</defaultValue>
+      <description>Pilihan filter tahap atau status pipeline yang digunakan untuk menyaring tampilan kartu kandidat</description>
       <id>5b261cc3-729a-421b-8c46-18f86829fc35</id>
       <masked>false</masked>
       <name>filterStatus</name>

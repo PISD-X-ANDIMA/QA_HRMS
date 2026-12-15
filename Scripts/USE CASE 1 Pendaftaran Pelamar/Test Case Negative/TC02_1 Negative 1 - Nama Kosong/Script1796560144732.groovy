@@ -20,7 +20,7 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://pisdhrms.vercel.app/jobs')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app/jobs')
 
 WebUI.click(findTestObject('Pendaftaran Pelamar/button_Apply_Accounting2'))
 
@@ -49,9 +49,11 @@ WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad
 
 WebUI.setText(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_Input Skill'), deskripsiSkill)
 
-WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden'), 'C:\\Users\\LENOVO\\Katalon Studio\\HRMS_Andima_D2\\Data Files\\Dummy_PDF\\cv_valid.pdf')
+WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden'), new File(
+    com.kms.katalon.core.configuration.RunConfiguration.getProjectDir(), 'Data Files/Dummy_PDF/cv_valid.pdf').getAbsolutePath())
 
-WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden_1'), 'C:\\Users\\LENOVO\\Katalon Studio\\HRMS_Andima_D2\\Data Files\\Dummy_PDF\\cert_valid.pdf')
+WebUI.uploadFile(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/input_hidden_1'), new File(
+    com.kms.katalon.core.configuration.RunConfiguration.getProjectDir(), 'Data Files/Dummy_PDF/cert_valid.pdf').getAbsolutePath())
 
 WebUI.click(findTestObject('Pendaftaran Pelamar/Page_Registration Form - Squad D2  Andima HRMS/span_Scouting'))
 

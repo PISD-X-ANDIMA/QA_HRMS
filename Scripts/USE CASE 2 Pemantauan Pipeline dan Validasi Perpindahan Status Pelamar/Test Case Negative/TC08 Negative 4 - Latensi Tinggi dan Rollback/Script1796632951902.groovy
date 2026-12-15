@@ -17,16 +17,19 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import com.kms.katalon.core.webui.driver.DriverFactory as DriverFactory
+import org.openqa.selenium.WrapsDriver as WrapsDriver
+import org.openqa.selenium.chromium.ChromiumDriver as ChromiumDriver
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://hrms-d2-merge.vercel.app/login')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app/login')
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), usernameHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Email_login-email'), usernameHR)
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_'), passwordHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Password_login-password'), passwordHR)
 
-WebUI.click(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/button_LOGIN'))
+WebUI.click(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
 WebUI.scrollToElement(findTestObject('usecase 2/Page_Pilih Modul/a_Open module Human Capital  Management'), 0)
 
@@ -42,6 +45,20 @@ WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad 
 
 WebUI.delay(5)
 
+// Putus total internet browser (Offline) tepat sebelum Confirm Move
+def rawDriver = DriverFactory.getWebDriver()
+while (rawDriver instanceof WrapsDriver) {
+    rawDriver = ((WrapsDriver) rawDriver).getWrappedDriver()
+}
+ChromiumDriver chromeDriver = (ChromiumDriver) rawDriver
+chromeDriver.executeCdpCommand('Network.enable', [:])
+chromeDriver.executeCdpCommand('Network.emulateNetworkConditions', [
+    'offline'            : true,
+    'latency'            : 0,
+    'downloadThroughput' : 0,
+    'uploadThroughput'   : 0
+])
+
 WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Confirm  Move'))
 
 WebUI.waitForElementVisible(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/div_Error_Rollback'), 
@@ -52,4 +69,3 @@ WebUI.verifyTextPresent(pesanVerifikasi, false)
 WebUI.delay(10)
 
 WebUI.closeBrowser()
-

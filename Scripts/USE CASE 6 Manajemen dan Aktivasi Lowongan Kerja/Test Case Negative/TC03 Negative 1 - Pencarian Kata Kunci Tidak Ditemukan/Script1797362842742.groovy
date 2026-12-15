@@ -20,13 +20,13 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://hrms-d2-merge.vercel.app/login')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app/login')
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), usernameHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Email_login-email'), usernameHR)
 
-WebUI.setText(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/input_'), passwordHR)
+WebUI.setText(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/input_Password_login-password'), passwordHR)
 
-WebUI.click(findTestObject('usecase 2/Page_Login  ANDIMA HRMS/button_LOGIN'))
+WebUI.click(findTestObject('usecase 2/usecase_2 new/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
 WebUI.scrollToElement(findTestObject('usecase 2/Page_Pilih Modul/a_Open module Human Capital  Management'), 0)
 
@@ -34,18 +34,19 @@ WebUI.click(findTestObject('usecase 2/Page_Pilih Modul/a_Open module Human Capit
 
 WebUI.click(findTestObject('usecase 2/Page_Face Biometric Attendance  ANDIMA HRMS/button_Recruitment Pipeline'))
 
-WebUI.click(findTestObject('usecase 2/Page_Face Biometric Attendance  ANDIMA HRMS/a_Candidate Pipeline'))
+WebUI.click(findTestObject('usecase_6/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Openings'))
 
-WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/svg_lucide lucide-ellipsis-vertical lucide-more-'))
-
-WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Screening'))
-
-WebUI.click(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/button_Confirm  Move'))
-
-WebUI.waitForElementVisible(findTestObject('usecase 2/Page_Kanban Pipeline  Audit Trail - Squad D2  Andima HRMS  ANDIMA HRMS/div_Moved to ScreeningJoshua Sentosa is now in S'), 
+WebUI.waitForElementVisible(findTestObject('usecase_6/Page_Manajemen Lowongan Kerja - Squad D2  Andima HRMS  ANDIMA HRMS/input_View Public Job List_w-full h-10 pl-1_f6dbb1'), 
     batasTimeoutDetik)
 
-WebUI.verifyTextPresent(pesanVerifikasi, false)
+WebUI.setText(findTestObject('usecase_6/Page_Manajemen Lowongan Kerja - Squad D2  Andima HRMS  ANDIMA HRMS/input_View Public Job List_w-full h-10 pl-1_f6dbb1'), 
+    kataKunciInvalid)
+
+WebUI.delay(2)
+
+WebUI.verifyTextNotPresent(posisiAktifContoh, false)
+
+WebUI.verifyElementVisible(findTestObject('usecase_6/Page_Manajemen Lowongan Kerja - Squad D2  Andima HRMS  ANDIMA HRMS/button_All (32)'))
 
 WebUI.delay(3)
 

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC06 Positive 4 (Alternative) - Verifikasi Halaman Publik Job List</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a63161f8-dea7-47f1-83bb-ba08d2b669b2</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4f4bddeb-fe06-4a8f-a5c3-0c2e57ebf0c0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b21d2a89-125f-418f-bd8f-9ae1a3e3211b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5edfca09-1fff-46cd-b7d5-dfb0de38d29f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>593882d7-932f-4e4b-b6fb-39a214bf5b86</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6c6cc507-3e26-415b-b9de-d6c85845da5b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a333ac9c-410c-4e03-9d0b-5dce0e315a98</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b8e43216-4cc8-4ca2-9a3a-285b22ed13ee</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>64775ec3-0254-4e80-9574-76303df08dbe</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8a8952b2-bd20-422e-95fd-f67ae2b6ce23</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
+      <id>4f4bddeb-fe06-4a8f-a5c3-0c2e57ebf0c0</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
+      <id>b21d2a89-125f-418f-bd8f-9ae1a3e3211b</id>
+      <masked>false</masked>
+      <name>passwordHR</name>
+   </variable>
+   <variable>
+      <defaultValue>15</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
+      <id>5edfca09-1fff-46cd-b7d5-dfb0de38d29f</id>
+      <masked>false</masked>
+      <name>batasTimeoutDetik</name>
+   </variable>
+   <variable>
+      <defaultValue>'Job Opening Closed'</defaultValue>
+      <description>Teks pesan atau indikator yang diverifikasi keberadaannya di layar untuk memastikan skenario pengujian berhasil.</description>
+      <id>593882d7-932f-4e4b-b6fb-39a214bf5b86</id>
+      <masked>false</masked>
+      <name>pesanVerifikasi</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ditemukan'</defaultValue>
+      <description>Status ekspektasi hasil pencarian dan penyaringan kartu kandidat pada papan Kanban</description>
+      <id>6c6cc507-3e26-415b-b9de-d6c85845da5b</id>
+      <masked>false</masked>
+      <name>statusPembaruan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Open\r\n'</defaultValue>
+      <description>Status publikasi awal lowongan sebelum dinonaktifkan melalui dropdown MANAGE</description>
+      <id>a333ac9c-410c-4e03-9d0b-5dce0e315a98</id>
+      <masked>false</masked>
+      <name>statusAwal</name>
+   </variable>
+   <variable>
+      <defaultValue>'Closed'</defaultValue>
+      <description>Target Public Status yang dipilih pada dropdown kolom MANAGE untuk menyembunyikan lowongan dari Job Portal.</description>
+      <id>b8e43216-4cc8-4ca2-9a3a-285b22ed13ee</id>
+      <masked>false</masked>
+      <name>statusTujuan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Accounting Associate 1'</defaultValue>
+      <description>Nama posisi berstatus Open yang diverifikasi tampil pada halaman publik /jobs.</description>
+      <id>64775ec3-0254-4e80-9574-76303df08dbe</id>
+      <masked>false</masked>
+      <name>posisiOpenContoh</name>
+   </variable>
+   <variable>
+      <defaultValue>'Analyst QA'</defaultValue>
+      <description>Nama posisi berstatus Closed yang diverifikasi tidak tampil pada halaman publik /jobs.</description>
+      <id>8a8952b2-bd20-422e-95fd-f67ae2b6ce23</id>
+      <masked>false</masked>
+      <name>posisiClosedContoh</name>
+   </variable>
+</TestCaseEntity>

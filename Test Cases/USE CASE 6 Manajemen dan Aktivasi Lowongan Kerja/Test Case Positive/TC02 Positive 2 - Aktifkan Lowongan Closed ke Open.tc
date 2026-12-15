@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02 Positive 2 - Aktifkan Lowongan Closed ke Open</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6bfa5cad-3531-49e9-a2b6-39e1d2bcfe60</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ae741672-565e-467c-bb9a-45a591a29cf9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>83aadac5-20b5-4adb-bfc4-c6dd619660e1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ff366adc-cd11-4275-88c6-a2ea290da0de</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>58f0d91d-cb1c-4372-ad2c-f4c8b822d85e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>df46fa58-fa67-46ed-adea-5f2c24f158d8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>61471643-0f44-4231-8903-af65f21a38f7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>25a66856-c5df-4b41-bc20-f4cb4d204a11</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'valentadityaa@andima.co.id'</defaultValue>
+      <description>Alamat email akun HR Recruiter yang digunakan untuk login ke sistem HRMS.</description>
+      <id>ae741672-565e-467c-bb9a-45a591a29cf9</id>
+      <masked>false</masked>
+      <name>usernameHR</name>
+   </variable>
+   <variable>
+      <defaultValue>'Valent123!'</defaultValue>
+      <description>Kata sandi akun HR Recruiter untuk proses autentikasi login.</description>
+      <id>83aadac5-20b5-4adb-bfc4-c6dd619660e1</id>
+      <masked>false</masked>
+      <name>passwordHR</name>
+   </variable>
+   <variable>
+      <defaultValue>15</defaultValue>
+      <description>Batas waktu tunggu maksimal (dalam satuan detik) saat menunggu elemen atau hasil pencarian dan filter muncul di halaman.</description>
+      <id>ff366adc-cd11-4275-88c6-a2ea290da0de</id>
+      <masked>false</masked>
+      <name>batasTimeoutDetik</name>
+   </variable>
+   <variable>
+      <defaultValue>'Job Opening Opened'</defaultValue>
+      <description>Teks notifikasi toast yang diverifikasi muncul di layar setelah lowongan berhasil dibuka kembali.</description>
+      <id>58f0d91d-cb1c-4372-ad2c-f4c8b822d85e</id>
+      <masked>false</masked>
+      <name>pesanVerifikasi</name>
+   </variable>
+   <variable>
+      <defaultValue>'Ditemukan'</defaultValue>
+      <description>Status ekspektasi hasil pencarian dan penyaringan kartu kandidat pada papan Kanban</description>
+      <id>df46fa58-fa67-46ed-adea-5f2c24f158d8</id>
+      <masked>false</masked>
+      <name>statusPembaruan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Closed'</defaultValue>
+      <description>Status publikasi awal lowongan sebelum diaktifkan kembali melalui dropdown MANAGE.</description>
+      <id>61471643-0f44-4231-8903-af65f21a38f7</id>
+      <masked>false</masked>
+      <name>statusAwal</name>
+   </variable>
+   <variable>
+      <defaultValue>'Open'</defaultValue>
+      <description>Target Public Status yang dipilih pada dropdown kolom MANAGE untuk menampilkan kembali lowongan ke Job Portal.</description>
+      <id>25a66856-c5df-4b41-bc20-f4cb4d204a11</id>
+      <masked>false</masked>
+      <name>statusTujuan</name>
+   </variable>
+</TestCaseEntity>
