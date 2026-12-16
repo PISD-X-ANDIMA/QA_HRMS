@@ -5,121 +5,121 @@
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>b9531d81-72aa-41e4-8023-0905ceddc926</testCaseGuid>
+   <testCaseGuid>5a27700a-dc45-41d3-9471-bee30a9593d1</testCaseGuid>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>8594ac38-08be-4f12-bc1b-22aed4ae1d37</variableId>
+      <variableId>a439af12-f9da-481e-b2c6-f928ed03d648</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>20ad524b-d3c5-4eb4-851b-ce382cb23def</variableId>
+      <variableId>31e2a851-3a3f-441d-9854-c373526571dd</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>70073940-a851-4656-adc2-20a3de459c42</variableId>
+      <variableId>74b55a4c-0e7f-4988-8cb2-d3b28afaebbb</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>664ae072-3ba0-4460-9481-c8579984b5ef</variableId>
+      <variableId>cac3f058-9c39-4603-bb03-36f8c1aba977</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>74f742da-d3fd-4903-9a39-a9d895449c3a</variableId>
+      <variableId>43c2d6e5-0e47-4027-a69b-190fe1f71b5a</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>e86c800e-f4ac-42c2-920a-e3e4337648e5</variableId>
+      <variableId>dfc5246a-9d72-4fec-9245-eae89ac61db7</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>5fe05d1b-1cf5-47b5-94d7-6d3709b2e028</variableId>
+      <variableId>51299ebb-7ba4-4a3b-b1fd-e6d164bf9f3e</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>8fb47189-b346-42ab-8e38-005290d91da6</variableId>
+      <variableId>ea82e877-55da-4f1a-9d27-f614a5bd3379</variableId>
    </variableLinks>
    <variableLinks>
       <testDataLinkId></testDataLinkId>
       <type>DEFAULT</type>
       <value></value>
-      <variableId>62bf9ef5-e0fc-45c1-b5fa-a5091e2c827e</variableId>
+      <variableId>2d4644f9-a3a7-4187-84cc-042e4c9f89d0</variableId>
    </variableLinks>
    <variable>
       <defaultValue>'Michael De Santa'</defaultValue>
       <description>Nama lengkap pelamar (huruf &amp; spasi)</description>
-      <id>8594ac38-08be-4f12-bc1b-22aed4ae1d37</id>
+      <id>a439af12-f9da-481e-b2c6-f928ed03d648</id>
       <masked>false</masked>
       <name>namaPelamar</name>
    </variable>
    <variable>
       <defaultValue>'laurensdap@gmail.com'</defaultValue>
       <description>Alamat email aktif format valid</description>
-      <id>20ad524b-d3c5-4eb4-851b-ce382cb23def</id>
+      <id>31e2a851-3a3f-441d-9854-c373526571dd</id>
       <masked>false</masked>
       <name>emailPelamar</name>
    </variable>
    <variable>
       <defaultValue>'3171234567810327\r\n'</defaultValue>
       <description>Nomor Induk Kependudukan (16 digit angka)</description>
-      <id>70073940-a851-4656-adc2-20a3de459c42</id>
+      <id>74b55a4c-0e7f-4988-8cb2-d3b28afaebbb</id>
       <masked>false</masked>
       <name>nikPelamar</name>
    </variable>
    <variable>
       <defaultValue>'081234567890'</defaultValue>
       <description>Nomor HP aktif pelamar</description>
-      <id>664ae072-3ba0-4460-9481-c8579984b5ef</id>
+      <id>cac3f058-9c39-4603-bb03-36f8c1aba977</id>
       <masked>false</masked>
       <name>noHpPelamar</name>
    </variable>
    <variable>
       <defaultValue>'@michael'</defaultValue>
       <description>Username akun Instagram</description>
-      <id>74f742da-d3fd-4903-9a39-a9d895449c3a</id>
+      <id>43c2d6e5-0e47-4027-a69b-190fe1f71b5a</id>
       <masked>false</masked>
       <name>usernameSosmed</name>
    </variable>
    <variable>
       <defaultValue>'https://portfolio.michael.id'</defaultValue>
       <description>Tautan portofolio online</description>
-      <id>e86c800e-f4ac-42c2-920a-e3e4337648e5</id>
+      <id>dfc5246a-9d72-4fec-9245-eae89ac61db7</id>
       <masked>false</masked>
       <name>linkPortfolio</name>
    </variable>
    <variable>
-      <defaultValue>'Saya memiliki pengalaman kerja lebih dari lima tahun di bidang akuntansi keuangan perpajakan audit internal serta pembuatan laporan tahunan perusahaan multinasional secara akurat'</defaultValue>
+      <defaultValue>'Menguasai akuntansi keuangan, rekonsiliasi bank, dan pelaporan pajak.'</defaultValue>
       <description>Ringkasan keahlian (maksimal 20 kata)</description>
-      <id>5fe05d1b-1cf5-47b5-94d7-6d3709b2e028</id>
+      <id>51299ebb-7ba4-4a3b-b1fd-e6d164bf9f3e</id>
       <masked>false</masked>
       <name>deskripsiSkill</name>
    </variable>
    <variable>
       <defaultValue>'Male'</defaultValue>
       <description>Pilihan jenis kelamin laki-laki</description>
-      <id>8fb47189-b346-42ab-8e38-005290d91da6</id>
+      <id>ea82e877-55da-4f1a-9d27-f614a5bd3379</id>
       <masked>false</masked>
       <name>genderMale</name>
    </variable>
    <variable>
       <defaultValue>'Female'</defaultValue>
       <description>Pilihan jenis kelamin perempuan</description>
-      <id>62bf9ef5-e0fc-45c1-b5fa-a5091e2c827e</id>
+      <id>2d4644f9-a3a7-4187-84cc-042e4c9f89d0</id>
       <masked>false</masked>
       <name>genderFemale</name>
    </variable>
