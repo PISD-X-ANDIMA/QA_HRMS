@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC-D4-008-002-Entri-Kedua-Tanggal-Sama-Negative</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>421ee962-52e6-4446-8c85-cbb715724e0b</testCaseGuid>
-</TestCaseEntity>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC-D4-008-003-Tanggal-Di-Luar-Periode-Negative</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>dff11e85-873a-45ac-9268-fb41194b7d72</testCaseGuid>
-</TestCaseEntity>

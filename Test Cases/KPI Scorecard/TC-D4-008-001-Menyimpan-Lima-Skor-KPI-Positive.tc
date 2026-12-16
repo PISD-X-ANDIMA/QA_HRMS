@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC-D4-008-001-Menyimpan-Lima-Skor-KPI-Positive</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>572cd5c2-9ad2-48bd-8bd3-41b53f2cc5de</testCaseGuid>
-</TestCaseEntity>
