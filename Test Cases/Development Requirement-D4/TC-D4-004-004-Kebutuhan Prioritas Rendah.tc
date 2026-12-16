@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-004-Kebutuhan Prioritas Rendah</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a8ee10d6-7895-4065-a8bf-37f25e4a54ce</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>99762c4e-d271-48e5-b263-991f1b8d2547</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>72744606-b94b-427b-b564-df7087481ff2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ff55747a-82e9-4baf-9700-b92b59e16412</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>99762c4e-d271-48e5-b263-991f1b8d2547</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>72744606-b94b-427b-b564-df7087481ff2</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'Perubahan strategi'</defaultValue>
+      <description></description>
+      <id>ff55747a-82e9-4baf-9700-b92b59e16412</id>
+      <masked>false</masked>
+      <name>tujuan</name>
+   </variable>
+</TestCaseEntity>

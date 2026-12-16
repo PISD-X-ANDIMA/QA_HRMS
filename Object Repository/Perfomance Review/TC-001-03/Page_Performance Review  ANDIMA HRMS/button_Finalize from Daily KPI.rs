@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Finalize from Daily KPI</name>
+   <tag></tag>
+   <elementGuidId>081ed9b0-2016-4a28-a79b-db41d0589692</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;menu-finalize-daily&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'menu-finalize-daily']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>190c3d82-2aa6-4f57-b990-9e27118200f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>92ac5fcc-7306-4c86-911e-ff79af9fd0c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>menuitem</value>
+      <webElementGuid>ee696b9d-da49-4b00-89f2-9e7ea4810e2b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>menu-finalize-daily</value>
+      <webElementGuid>273f115d-099b-4a76-b93e-e405689110f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex h-10 w-full items-center gap-2.5 rounded-xl px-3 text-left text-sm text-ink hover:bg-selected focus-visible:bg-selected focus:outline-none focus-visible:outline-2 focus-visible:outline-solid focus-visible:-outline-offset-2 focus-visible:outline-primary-600 [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;_svg]:text-ink-2</value>
+      <webElementGuid>5774a220-bea6-4245-9410-b772c52d06d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Finalize from Daily KPI</value>
+      <webElementGuid>2374e5ef-1164-4551-9c5f-bf445666a140</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-466970781bfa73f09aa2c6c23e9304d8</value>
+      <webElementGuid>37fe6dd5-568f-478a-8844-bb38896741b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'menu-finalize-daily']</value>
+      <webElementGuid>1940f8ee-2d4c-4b19-bf76-1bdf3c9979ba</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'menu-finalize-daily']</value>
+      <webElementGuid>35a9f728-28d2-4340-877f-21a9831aaafc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Finalize from Daily KPI' or . = 'Finalize from Daily KPI')]</value>
+      <webElementGuid>cefbd611-4e54-4509-82a9-2076588addce</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

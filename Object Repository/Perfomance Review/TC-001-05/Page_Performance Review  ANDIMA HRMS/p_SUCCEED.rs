@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_SUCCEED</name>
+   <tag></tag>
+   <elementGuidId>b7e1c31a-528b-4234-88ab-601753961464</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>p.text-success</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-success ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>7cd2fba0-393f-499a-bdfc-e5ac10ae69f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-xs font-bold leading-4 text-success</value>
+      <webElementGuid>0e00c314-886d-44d6-9859-82f4bb702a18</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SUCCEED</value>
+      <webElementGuid>82544642-c5b1-4fdc-9d1c-7c0d19cadb8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-5bbe935932cd317d51c94031d2251a2d</value>
+      <webElementGuid>c0523640-c867-4e18-81dd-5e3f7b459994</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-success ')]</value>
+      <webElementGuid>521264f0-eeec-4959-9dd9-0d8d654a73f9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-success ')]</value>
+      <webElementGuid>ff7bfddf-ed9c-4def-8aff-94663e46e6e0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'SUCCEED' or . = 'SUCCEED')]</value>
+      <webElementGuid>8893b374-1187-4fcb-82ee-ff9bc1f0a187</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

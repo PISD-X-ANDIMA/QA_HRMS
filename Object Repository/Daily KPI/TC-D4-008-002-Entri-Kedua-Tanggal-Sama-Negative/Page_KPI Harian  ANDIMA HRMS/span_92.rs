@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_92</name>
+   <tag></tag>
+   <elementGuidId>1f785e4a-3a3c-47dd-93b6-1eb98af57023</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'daily-saved-score-5']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;daily-saved-score-5&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>2573daf7-6584-42dc-afdc-f32499598f29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>daily-saved-score-5</value>
+      <webElementGuid>bbcfe050-df5f-4720-ae66-c55d4084a377</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-1 block text-sm font-semibold tabular-nums text-ink</value>
+      <webElementGuid>657409a0-6417-411f-b1b9-53e6186bd1b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>92</value>
+      <webElementGuid>e67261f5-c9d0-4a96-802c-6a91532762f0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a41266f39d405161d2fb3e135bd58ef9</value>
+      <webElementGuid>605b1fe0-cf78-4e63-a1ff-9a963ee29d0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'daily-saved-score-5']</value>
+      <webElementGuid>59cc7de9-6cd7-463f-a314-0e4beacb8c28</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'daily-saved-score-5']</value>
+      <webElementGuid>58c82b15-dd51-497b-b496-8b0c9caf4903</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '92' or . = '92')]</value>
+      <webElementGuid>911bdf46-20c3-46ba-99e3-72fe30bc9f2c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

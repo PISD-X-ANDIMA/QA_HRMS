@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-005-Penyarigan dan Filter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>99948a77-1564-4a02-aabf-a30328822873</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e2be8983-7d01-4ed9-8b3b-cea2ceb8614f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8aa4abe8-bc3f-455c-8664-58d768903672</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8e155746-1a1e-40b0-82c8-a18d2bd22d4a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>e2be8983-7d01-4ed9-8b3b-cea2ceb8614f</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>8aa4abe8-bc3f-455c-8664-58d768903672</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'abimanyu'</defaultValue>
+      <description></description>
+      <id>8e155746-1a1e-40b0-82c8-a18d2bd22d4a</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+</TestCaseEntity>

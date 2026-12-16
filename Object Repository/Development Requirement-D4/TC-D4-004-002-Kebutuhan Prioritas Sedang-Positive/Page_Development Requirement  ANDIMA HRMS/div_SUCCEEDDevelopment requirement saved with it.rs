@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_SUCCEEDDevelopment requirement saved with it</name>
+   <tag></tag>
+   <elementGuidId>15bb24d7-1e0a-4226-bcf2-26e83408dcaf</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;toast-success&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'toast-success']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>7169ebd5-73f2-42a6-afa2-ea9ff7959c18</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>status</value>
+      <webElementGuid>cbbe0471-f9a2-431d-8c0b-18abd28cd0eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>toast-success</value>
+      <webElementGuid>87a87fe6-9452-43b3-a4c7-acda4d117fb1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>pointer-events-auto flex items-start gap-3 rounded-xl border px-4 py-3 font-display shadow-card border-line bg-surface</value>
+      <webElementGuid>cdf35002-e8cb-4732-a11f-9d5fa3d9981a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SUCCEEDDevelopment requirement saved with its source reference.</value>
+      <webElementGuid>b75404c3-4bf3-4e36-9d91-f1caf00ba952</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-003df6ef70a9d56e23355737e8f5b6b5</value>
+      <webElementGuid>deda298f-c751-45f8-bf28-eacd1a5b3eff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'toast-success']</value>
+      <webElementGuid>ed716b6d-db56-4844-be7d-a3cce79e0d70</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'toast-success']</value>
+      <webElementGuid>5e82f38d-c65b-4f35-8ff9-daf628884323</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'SUCCEEDDevelopment requirement saved with its source reference.' or . = 'SUCCEEDDevelopment requirement saved with its source reference.')]</value>
+      <webElementGuid>fd725c25-4786-4760-98d6-e2777f1ee0ab</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

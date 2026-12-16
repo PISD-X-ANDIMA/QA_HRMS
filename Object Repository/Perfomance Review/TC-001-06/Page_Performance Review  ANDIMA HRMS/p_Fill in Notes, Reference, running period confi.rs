@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Fill in Notes, Reference, running period confi</name>
+   <tag></tag>
+   <elementGuidId>a88f67ad-4e6c-4ae2-a996-d573d1ead687</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;form-error&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'form-error']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>a690545a-e9d7-458c-8741-1ee6d6d9cac6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>alert</value>
+      <webElementGuid>c4bc8e00-4d70-4f1b-bd78-27eafc9be90a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>121ffe97-8c73-43db-8226-2ddd6aa3a652</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>form-error</value>
+      <webElementGuid>69908c73-0bcb-43f4-84ec-27444634b35d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mb-5 rounded-xl bg-danger-bg px-4 py-3 text-sm text-danger outline-none</value>
+      <webElementGuid>a28b4a82-9746-448a-a6db-00a1d663581d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Fill in Notes, Reference, running period confirmation before finalizing.</value>
+      <webElementGuid>6030893a-6a19-40fa-91ef-bff2d5955de3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-00c0e7e85796c1539a6a534a33a932a6</value>
+      <webElementGuid>8ed5fef2-ae1a-4bde-9297-ad6db22794a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'form-error']</value>
+      <webElementGuid>d7c2461f-c548-4c64-8a35-830b6347e0db</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'form-error']</value>
+      <webElementGuid>0fff3fa0-9c61-4270-a841-3b4f4271476f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Fill in Notes, Reference, running period confirmation before finalizing.' or . = 'Fill in Notes, Reference, running period confirmation before finalizing.')]</value>
+      <webElementGuid>bda7b000-6343-4800-8d4d-101c63165531</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

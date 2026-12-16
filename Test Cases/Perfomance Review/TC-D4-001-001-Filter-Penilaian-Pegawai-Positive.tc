@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-001-001-Filter-Penilaian-Pegawai-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>419ef6d9-8026-402d-9458-91b5a559196b</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>229835c3-6f2a-4ebd-913f-07057e72e8c8</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_REVIEW_PASSWORD</defaultValue>
+      <description></description>
+      <id>984ce867-2f48-4e1f-9270-3bb31be4881c</id>
+      <masked>true</masked>
+      <name>pass</name>
+   </variable>
+   <variable>
+      <defaultValue>'alfa'</defaultValue>
+      <description></description>
+      <id>5bbda6b6-0ae8-47b5-afbd-06344872591e</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+</TestCaseEntity>

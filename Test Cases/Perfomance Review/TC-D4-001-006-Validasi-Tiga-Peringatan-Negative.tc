@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-001-006-Validasi-Tiga-Peringatan-Negative</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a16503d8-d06b-40e7-9b77-7b7d01499572</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>9dab4b29-e790-49b4-92c1-9b45a3279f14</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>589dab7c-7665-4ca1-b5fc-436df472aaf2</id>
+      <masked>true</masked>
+      <name>pass</name>
+   </variable>
+</TestCaseEntity>

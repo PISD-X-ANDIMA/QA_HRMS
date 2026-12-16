@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-008-PIC Kosong</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d9246e65-2da7-4d5e-8e5f-bb99908a3d4d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d01c07a4-2fac-4d80-99af-5dc925d1ac2c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b3286386-756c-48a8-8c39-a4829c27d515</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6f9cc0f6-bd28-4ef0-937d-ca566cc1c82f</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>d01c07a4-2fac-4d80-99af-5dc925d1ac2c</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>b3286386-756c-48a8-8c39-a4829c27d515</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'Naikkan anggaran'</defaultValue>
+      <description></description>
+      <id>6f9cc0f6-bd28-4ef0-937d-ca566cc1c82f</id>
+      <masked>false</masked>
+      <name>tujuan</name>
+   </variable>
+</TestCaseEntity>

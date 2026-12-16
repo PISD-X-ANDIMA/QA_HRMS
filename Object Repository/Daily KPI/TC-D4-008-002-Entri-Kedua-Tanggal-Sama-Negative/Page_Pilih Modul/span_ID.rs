@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_ID</name>
+   <tag></tag>
+   <elementGuidId>f1858260-df73-4984-8c44-6768c1844751</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@title = 'Indonesian']//*[(name() = 'span') and (position() = 1)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[title=&quot;Indonesian&quot;] span:nth-child(1)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>111acdc8-b9ba-449a-8aa3-6493bd497935</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>38a105ea-9fca-41ab-87b5-2cf897d0c9dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ID</value>
+      <webElementGuid>581998bd-d8aa-42aa-861f-2e2d736d2ec2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8639c5dfaa6a66829a446bd2f28f1c28</value>
+      <webElementGuid>d3316a59-bd58-4497-9839-a727b0141921</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@title = 'Indonesian']//*[(name() = 'span') and (position() = 1)]</value>
+      <webElementGuid>22c97334-c5ff-4784-9dab-5e0deb3c6d92</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@title = 'Indonesian']//*[(name() = 'span') and (position() = 1)]</value>
+      <webElementGuid>2416a3f7-ec30-4ff1-b0d8-9c7eb9f52a14</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'ID' or . = 'ID')]</value>
+      <webElementGuid>c9d5703f-fe78-4b83-b10e-41ad7ebf545c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

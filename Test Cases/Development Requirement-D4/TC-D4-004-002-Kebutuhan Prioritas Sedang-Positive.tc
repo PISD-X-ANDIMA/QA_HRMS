@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-002-Kebutuhan Prioritas Sedang-Positive</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f738f242-88a6-43ce-a423-6c1969d25148</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ba8b7b47-7d27-488a-aae1-3425d3a9f422</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1d242212-6553-440d-b415-2c60e5fd3841</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>735da5ad-4cb0-4fc2-92e2-fb7f00eadb67</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9555d6a6-ba9a-455e-9f45-2b4425e678dd</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>ba8b7b47-7d27-488a-aae1-3425d3a9f422</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>1d242212-6553-440d-b415-2c60e5fd3841</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'Memeriksa penagihan'</defaultValue>
+      <description></description>
+      <id>735da5ad-4cb0-4fc2-92e2-fb7f00eadb67</id>
+      <masked>false</masked>
+      <name>tujuan</name>
+   </variable>
+   <variable>
+      <defaultValue>'Periksa penagihan sebelum pengingat tagihan'</defaultValue>
+      <description></description>
+      <id>9555d6a6-ba9a-455e-9f45-2b4425e678dd</id>
+      <masked>false</masked>
+      <name>catatan</name>
+   </variable>
+</TestCaseEntity>

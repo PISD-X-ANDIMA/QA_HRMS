@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Evaluation  Recommendation _</name>
+   <tag></tag>
+   <elementGuidId>06c56796-f60a-44f3-b675-e4eb5e42eb41</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;input-catatan-evaluasi&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'input-catatan-evaluasi']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>2c0e429b-6bc6-4772-b6dd-13ddb78fff14</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_m_</value>
+      <webElementGuid>9204ee64-2799-4ba0-8887-a9a0f5963a1b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>input-catatan-evaluasi</value>
+      <webElementGuid>da79d1b2-1e47-4e6a-82bc-9ec12d5ee319</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-invalid</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>cabab77a-ca53-49f3-8138-afc877d15c6c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-describedby</name>
+      <type>Main</type>
+      <value>_r_m_-message _r_m_-count</value>
+      <webElementGuid>e06e8858-73e2-4dba-940a-d64d967bb34b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>5fcc3aa6-2452-4dc7-b6ba-26fdf5f8c03d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>4000</value>
+      <webElementGuid>3cd050c3-714f-45d5-b907-26d439e2a49e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-10 w-full rounded-2xl border border-ink-3 bg-surface px-3 text-sm text-ink outline-none placeholder:text-ink-3 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/15 disabled:bg-muted disabled:text-ink-3 aria-[invalid=true]:border-danger h-auto py-2.5</value>
+      <webElementGuid>85fa7314-6bef-42c6-bac6-a82436f42fb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Rekap faktur sudah lengkap. Periksa kembali tanggal jatuh tempo tagihan</value>
+      <webElementGuid>98df9a7f-33f0-448a-8c41-d84448184c62</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3efd879c648e4c53471d2bbd02220727</value>
+      <webElementGuid>f703839b-5d87-4fa6-b01e-c4bcfbb09a41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'input-catatan-evaluasi']</value>
+      <webElementGuid>94e3935b-6256-4b45-868f-c58a5553c18e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'input-catatan-evaluasi']</value>
+      <webElementGuid>45e2f0c3-168f-4a17-ae66-744d3d83c93e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@id = '_r_m_' and (text() = 'Rekap faktur sudah lengkap. Periksa kembali tanggal jatuh tempo tagihan' or . = 'Rekap faktur sudah lengkap. Periksa kembali tanggal jatuh tempo tagihan')]</value>
+      <webElementGuid>f541243a-dfa3-4aae-b2f9-61b615162263</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

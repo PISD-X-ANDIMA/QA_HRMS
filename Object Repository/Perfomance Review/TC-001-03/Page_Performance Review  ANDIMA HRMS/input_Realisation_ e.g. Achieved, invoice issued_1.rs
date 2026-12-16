@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Realisation_ e.g. Achieved, invoice issued_1</name>
+   <tag></tag>
+   <elementGuidId>eeeb8bea-83d9-4d3e-a9aa-9fe42f090833</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;input-komentar-2&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'input-komentar-2']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>a1a718a4-bb90-4fcf-b8c5-c0b4947990a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>input-komentar-2</value>
+      <webElementGuid>b1bcb372-c467-4dc9-80b4-41eb31c65153</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Realisation Akurasi Pembukuan Sistem &amp; Krishand GL</value>
+      <webElementGuid>5ddae7d0-c13f-46ca-8bf6-fe56ea3b92ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-describedby</name>
+      <type>Main</type>
+      <value>realisation-count-2</value>
+      <webElementGuid>40b3c485-628c-4df5-b77f-21e09423cdff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>500</value>
+      <webElementGuid>7bbf6810-efc2-4475-8392-f936b3258cb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Realisation: e.g. Achieved, invoice issued &lt; 24 hours</value>
+      <webElementGuid>2aef5fd4-aa5c-499b-b9a8-3e3e8a904a05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>h-9 w-full rounded-2xl border border-ink-3 px-3 text-sm outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-500/15</value>
+      <webElementGuid>72fcd902-447a-48b9-bdca-73149cad5ce8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e367d3a4cf9212f5dd3ec4cecf5dc11a</value>
+      <webElementGuid>4970db71-381a-4713-9720-521174a8fd1b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'input-komentar-2']</value>
+      <webElementGuid>0d84d5fd-cfa5-448a-b68b-64a8230c3b35</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'input-komentar-2']</value>
+      <webElementGuid>a958c67e-192c-4c81-a3bb-b238e90c2109</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Realisation: e.g. Achieved, invoice issued &lt; 24 hours']</value>
+      <webElementGuid>de9e4823-a1dc-47b8-b450-adaf73792f6a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

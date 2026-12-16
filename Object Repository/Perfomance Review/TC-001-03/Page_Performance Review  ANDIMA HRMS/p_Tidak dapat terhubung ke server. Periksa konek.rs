@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Tidak dapat terhubung ke server. Periksa konek</name>
+   <tag></tag>
+   <elementGuidId>f075e363-9939-48b0-8b45-73d577b5e8a5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;form-error&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'form-error']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>cbdef5d4-9327-4b35-84f4-d73ddc602cd4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>alert</value>
+      <webElementGuid>315c49d6-ff70-4d90-9dfc-39657ab5b29b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>f33bb557-98a0-4e60-8bd9-5d09da50de49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>form-error</value>
+      <webElementGuid>3e45026d-af45-4fff-8ded-bad0fe17c032</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mb-5 rounded-xl bg-danger-bg px-4 py-3 text-sm text-danger outline-none</value>
+      <webElementGuid>3b7f550b-8534-42f5-a37f-7f6ddea80fed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tidak dapat terhubung ke server. Periksa koneksi internet lalu coba lagi.</value>
+      <webElementGuid>24e78236-de04-4a3c-a746-78609c97073f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-00c0e7e85796c1539a6a534a33a932a6</value>
+      <webElementGuid>6eba068b-7d17-45ea-967a-027e8d9fcb7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'form-error']</value>
+      <webElementGuid>f1274a2b-a568-49e9-980f-545c5a0a7246</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'form-error']</value>
+      <webElementGuid>c1ac6000-7cf3-49de-9d2e-f81f8d3c2be8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Tidak dapat terhubung ke server. Periksa koneksi internet lalu coba lagi.' or . = 'Tidak dapat terhubung ke server. Periksa koneksi internet lalu coba lagi.')]</value>
+      <webElementGuid>d124a0e1-ff9a-4fa2-abd0-cad9b39de3db</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

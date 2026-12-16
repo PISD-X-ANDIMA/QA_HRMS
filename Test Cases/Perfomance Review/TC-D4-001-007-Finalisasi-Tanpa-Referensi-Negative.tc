@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-001-007-Finalisasi-Tanpa-Referensi-Negative</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1d5c0de3-9dbc-47cf-bddb-bec0cbc71d6c</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>5d37015d-feaa-4b81-95ef-c2eec0c16fba</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>191b09f7-1fd0-4339-b788-50aabd5e9c59</id>
+      <masked>true</masked>
+      <name>pass</name>
+   </variable>
+   <variable>
+      <defaultValue>'Rekap faktur sudah lengkap. Periksa kembali tanggal jatuh tempo tagihan'</defaultValue>
+      <description></description>
+      <id>689cbee2-3012-4166-906a-94355d9ae849</id>
+      <masked>false</masked>
+      <name>rekomen</name>
+   </variable>
+</TestCaseEntity>

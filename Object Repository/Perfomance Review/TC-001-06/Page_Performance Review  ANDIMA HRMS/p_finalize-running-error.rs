@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_finalize-running-error</name>
+   <tag></tag>
+   <elementGuidId>32104bf5-9919-480e-ba6b-cf759754d253</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#finalize-running-error</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'finalize-running-error']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>ff3540f7-df7f-4cd2-84ca-b3a657408f02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>finalize-running-error</value>
+      <webElementGuid>5c0098c2-93eb-4995-87a2-4962f0921473</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>-mt-3 text-xs text-danger</value>
+      <webElementGuid>fab244c3-74d5-48aa-b2f2-dcff5e68cefa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tick the box first to finalize a period that is still running.</value>
+      <webElementGuid>bea94c31-5546-4a53-b49d-876e7e62c999</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a28e29bfc25fe5db5bfc192633672e36</value>
+      <webElementGuid>277e5d72-e6c5-4c6f-b921-100d9a0d4049</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'finalize-running-error']</value>
+      <webElementGuid>9cf8ff14-9ef9-4457-8e84-253e88331b64</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'finalize-running-error']</value>
+      <webElementGuid>7e56f01c-0afc-493f-ac2d-6603c45da1cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'finalize-running-error' and (text() = 'Tick the box first to finalize a period that is still running.' or . = 'Tick the box first to finalize a period that is still running.')]</value>
+      <webElementGuid>2b140466-f8a5-4d09-a9bd-91f743c338dd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

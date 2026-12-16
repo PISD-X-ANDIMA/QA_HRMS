@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-003-Perubahan Posisi-Positive</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ecd56719-f690-4a82-adc1-d4cc09ecff58</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6e0a2d2f-9760-42ad-b7df-6a93c6e56ea6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4627340e-bc8c-4491-b7b1-6d2bbd8d0e69</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5177a668-0aa7-426b-9aec-0a9e4651a971</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>6e0a2d2f-9760-42ad-b7df-6a93c6e56ea6</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>4627340e-bc8c-4491-b7b1-6d2bbd8d0e69</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'Menyusun penawaran jasa angkutan'</defaultValue>
+      <description></description>
+      <id>5177a668-0aa7-426b-9aec-0a9e4651a971</id>
+      <masked>false</masked>
+      <name>tujuan</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>circle_circle</name>
+   <tag></tag>
+   <elementGuidId>e9a0d492-83f8-42b9-99b4-b19802eb58c9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Actions for Naikkan perancangan strategis']//*[(name() = 'circle') and (position() = 1)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Actions\ for\ Naikkan\ perancangan\ strategis&quot;] circle:nth-child(1)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>circle</value>
+      <webElementGuid>944a0c39-ada8-4748-9352-d57e6315c032</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>cx</name>
+      <type>Main</type>
+      <value>12</value>
+      <webElementGuid>cfa16852-77ef-4796-ba65-b57af521ccec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>cy</name>
+      <type>Main</type>
+      <value>12</value>
+      <webElementGuid>73ee7fee-a0c3-40db-83a8-9b1683ba4f03</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>r</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>9ff2f14d-3a7f-4b36-8caf-ff461afc8ac6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-adb8d061e60580df2453542c3dfddecf</value>
+      <webElementGuid>9af26676-a097-4ddd-a88b-e943cc33fba9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Actions for Naikkan perancangan strategis']//*[(name() = 'circle') and (position() = 1)]</value>
+      <webElementGuid>277b958a-fa81-4d84-8e6c-2507d1a0e51d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Actions for Naikkan perancangan strategis']//*[(name() = 'circle') and (position() = 1)]</value>
+      <webElementGuid>75d0f2d5-1391-479b-8c17-e0abc1120650</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

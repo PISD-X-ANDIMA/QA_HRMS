@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-005-002-Filter</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ad28aa9d-583b-493f-b1f7-8335f8d13f83</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a55cc171-18da-4735-9eb7-1988cc001ca2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5936368d-4221-4965-9c8e-aa98435dbba2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c68ec3bb-b2e2-43fe-b4ea-d30f1a9f39a0</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>a55cc171-18da-4735-9eb7-1988cc001ca2</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>5936368d-4221-4965-9c8e-aa98435dbba2</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'pelatihan collection'</defaultValue>
+      <description></description>
+      <id>c68ec3bb-b2e2-43fe-b4ea-d30f1a9f39a0</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+</TestCaseEntity>

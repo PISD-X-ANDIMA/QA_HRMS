@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_daily-score-error-2</name>
+   <tag></tag>
+   <elementGuidId>dd28a865-1dfe-47f4-aa30-c655f718b207</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'daily-score-error-2']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;daily-score-error-2&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>ac5020ca-a1ee-49f0-8443-85fd10ebbbc7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>daily-score-error-2</value>
+      <webElementGuid>bd9e18f0-b62a-4620-9168-ae8dfdd1beaf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>daily-score-error-2</value>
+      <webElementGuid>262224dc-5741-4279-a534-ee9f6c77543d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>col-span-2 text-xs text-danger @xl:col-span-4</value>
+      <webElementGuid>5f5027fc-10f5-4f17-ad2b-8dfa5e17fdb1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>KPI 2 Onboarding Completion: Wajib diisi, bilangan bulat 1 sampai 100.</value>
+      <webElementGuid>de5823c3-1705-47f9-b55c-b0ccdf6ee7b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-bfd42dd31f1ecccb653b8e943a1a1685</value>
+      <webElementGuid>949c0fc1-5671-48db-9294-4631f680aa31</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'daily-score-error-2']</value>
+      <webElementGuid>585cb5f6-aeee-4d72-8e73-7cd425603915</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'daily-score-error-2']</value>
+      <webElementGuid>1bf7f2e0-e530-4c28-a2cd-116e1cc98169</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'daily-score-error-2' and (text() = 'KPI 2 Onboarding Completion: Wajib diisi, bilangan bulat 1 sampai 100.' or . = 'KPI 2 Onboarding Completion: Wajib diisi, bilangan bulat 1 sampai 100.')]</value>
+      <webElementGuid>acd6d746-e5d5-40cc-b5c8-0d47141d0d06</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

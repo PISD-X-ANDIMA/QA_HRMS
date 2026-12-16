@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Save failedTidak dapat terhubung ke server</name>
+   <tag></tag>
+   <elementGuidId>d962e4d1-9745-4646-b20a-92bf41d6e909</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;toast-error&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'toast-error']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>c2653ba8-cc33-44e4-b167-e6a637d77445</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>alert</value>
+      <webElementGuid>ca34db8e-21cf-4344-b598-5519a1020399</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>toast-error</value>
+      <webElementGuid>f5f5473b-07d7-4eea-9acb-474e1c4c22bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>pointer-events-auto flex items-start gap-3 rounded-xl border px-4 py-3 font-display shadow-card border-[#f5b8c2] bg-danger-bg</value>
+      <webElementGuid>d0128269-63c8-40c9-afd5-0405d3b6d5bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Save failedTidak dapat terhubung ke server. Periksa koneksi internet lalu coba lagi.</value>
+      <webElementGuid>3108ef05-bf3b-4264-a5ce-f7a9bc551e96</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-6fb2a2cfa1d3823965aae74300c8d207</value>
+      <webElementGuid>41ab7551-e980-4197-8805-9bb5be20eaf6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'toast-error']</value>
+      <webElementGuid>f5336be4-f109-43a2-8334-074719b1274c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'toast-error']</value>
+      <webElementGuid>146644cb-6349-4f44-b119-3edb9ba93a24</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Save failedTidak dapat terhubung ke server. Periksa koneksi internet lalu coba lagi.' or . = 'Save failedTidak dapat terhubung ke server. Periksa koneksi internet lalu coba lagi.')]</value>
+      <webElementGuid>0092a365-faea-4668-858d-b111984139e7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

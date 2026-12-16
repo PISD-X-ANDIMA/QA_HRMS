@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-010-Revisi Prioritas-Tanggung Jawab</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2fca4f5-2f97-441e-9e4b-909eac3eada5</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>919c83ba-a88f-5dcf-acc3-f43df31a2d37</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>ff81e71c-7663-5705-9a13-b31f0388120c</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>d6baab60-0506-50e1-978e-8a9eb3938ffd</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+   <variable>
+      <defaultValue>'Charlie'</defaultValue>
+      <description></description>
+      <id>a4aeaafb-62aa-5b2b-a003-d0c888ede37f</id>
+      <masked>false</masked>
+      <name>ubah_pic</name>
+   </variable>
+</TestCaseEntity>

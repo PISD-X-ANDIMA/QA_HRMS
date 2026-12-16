@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-005-001-Jadwal Pelatihan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>52364a72-8b6d-4fa8-89c8-475390b78e7b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c6df2c9e-3be5-403a-9bb6-d3b7de2aaaca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>60847baa-d942-4139-9fc3-e488f123f5e1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bfa635eb-b701-4923-9acc-c81ac4ea019a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c81561b1-3ba5-4344-85bd-1fee47a5eef9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>c6df2c9e-3be5-403a-9bb6-d3b7de2aaaca</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>60847baa-d942-4139-9fc3-e488f123f5e1</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'abimanyu'</defaultValue>
+      <description></description>
+      <id>bfa635eb-b701-4923-9acc-c81ac4ea019a</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+   <variable>
+      <defaultValue>'Pelatihan collection\r\n'</defaultValue>
+      <description></description>
+      <id>c81561b1-3ba5-4344-85bd-1fee47a5eef9</id>
+      <masked>false</masked>
+      <name>aktivitas</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-001-004-Rincian-Penilaian-dan-Rekap-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>be8d4bb6-0736-4084-adcb-4b5766086e6f</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>47a73eec-8fba-4ed4-b2df-b3131e074e2c</id>
+      <masked>true</masked>
+      <name>pass</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>68224a3b-cdd2-42a2-97db-41ca7ea72409</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>'alfa'</defaultValue>
+      <description></description>
+      <id>9a118138-4dc5-42ec-921a-264d1f0fbe48</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+</TestCaseEntity>

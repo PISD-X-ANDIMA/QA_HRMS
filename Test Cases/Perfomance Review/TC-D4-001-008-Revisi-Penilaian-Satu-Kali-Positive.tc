@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-001-008-Revisi-Penilaian-Satu-Kali-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1b3329dc-5077-4576-9409-bf1657615a63</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>509c0edc-f5f1-4f0f-86c7-f94c66d81922</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>4986cc3a-0ca8-4b7a-91d4-7867b5068ee0</id>
+      <masked>true</masked>
+      <name>pass</name>
+   </variable>
+   <variable>
+      <defaultValue>'Rekap faktur sudah lengkap. Cocokkan tanggal jatuh tempo dengan bukti penerimaan setiap Jumat'</defaultValue>
+      <description></description>
+      <id>26bd2359-5d61-442d-9289-49802edf3f70</id>
+      <masked>false</masked>
+      <name>rekomen</name>
+   </variable>
+   <variable>
+      <defaultValue>'charlie'</defaultValue>
+      <description></description>
+      <id>381e0772-3ba7-4b5e-89b1-cdb96b55412d</id>
+      <masked>false</masked>
+      <name>cari</name>
+   </variable>
+</TestCaseEntity>

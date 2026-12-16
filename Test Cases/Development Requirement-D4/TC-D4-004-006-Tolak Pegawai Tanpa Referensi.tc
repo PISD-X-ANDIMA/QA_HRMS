@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-006-Tolak Pegawai Tanpa Referensi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7cfea551-1b11-45c4-a886-11429d8acb8b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0d7e48a2-0e2f-4c19-b674-818ca1735a01</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cc89f3f0-218f-48d6-a842-51b9bb12cfee</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0e0047c7-4348-4350-8634-c7711d717f6d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>0d7e48a2-0e2f-4c19-b674-818ca1735a01</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>cc89f3f0-218f-48d6-a842-51b9bb12cfee</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+   <variable>
+      <defaultValue>'Naikkan anggaran'</defaultValue>
+      <description></description>
+      <id>0e0047c7-4348-4350-8634-c7711d717f6d</id>
+      <masked>false</masked>
+      <name>tujuan</name>
+   </variable>
+</TestCaseEntity>

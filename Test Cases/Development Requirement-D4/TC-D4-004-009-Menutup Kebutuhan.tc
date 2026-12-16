@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-004-009-Menutup Kebutuhan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ee985bd-528a-4227-a90e-93ec21546c19</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b380cee3-dcea-4ad8-8f98-cfe68ecc8f92</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7d5837c8-77c6-43c5-9af8-f4d80cd53b32</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_USER</defaultValue>
+      <description></description>
+      <id>b380cee3-dcea-4ad8-8f98-cfe68ecc8f92</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_PASSWORD</defaultValue>
+      <description></description>
+      <id>7d5837c8-77c6-43c5-9af8-f4d80cd53b32</id>
+      <masked>true</masked>
+      <name>pw</name>
+   </variable>
+</TestCaseEntity>

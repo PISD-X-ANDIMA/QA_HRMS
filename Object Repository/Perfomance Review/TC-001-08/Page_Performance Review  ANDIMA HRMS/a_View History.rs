@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_View History</name>
+   <tag></tag>
+   <elementGuidId>3d01752a-8b7b-427a-8e5b-ca07b8946f1c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;link-view-history&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'link-view-history']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>e8745921-efde-41d3-be52-a461e3bbcf35</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>link-view-history</value>
+      <webElementGuid>c0471e00-f501-428c-bc97-64fbeadf837f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex shrink-0 items-center justify-center rounded-lg font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500 disabled:cursor-not-allowed h-10 gap-2 whitespace-nowrap px-4 text-sm border border-primary-500 bg-app text-primary-600 hover:bg-primary-50 disabled:border-line-strong disabled:text-ink-3</value>
+      <webElementGuid>f472639f-204e-47e4-96eb-10f49418fe29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/performance/history/e6e072eb-1fe1-48fa-ab5c-747add757984</value>
+      <webElementGuid>05a505af-e98d-488a-8076-8b31bea32976</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>View History</value>
+      <webElementGuid>e681d6b1-3fe4-4ded-8159-79b355876b8b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2872acd247905f3a9831ad89c10334c0</value>
+      <webElementGuid>6ad88d48-0fa6-4291-8af9-f340087cf740</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'link-view-history']</value>
+      <webElementGuid>9692bdaf-5538-4b07-833c-775eab0daad7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'link-view-history']</value>
+      <webElementGuid>41b4abe3-1fe0-452d-8759-744343ada573</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/performance/history/e6e072eb-1fe1-48fa-ab5c-747add757984' and (text() = 'View History' or . = 'View History')]</value>
+      <webElementGuid>ef757465-6ced-452b-ad39-d2d3e23bf06c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
