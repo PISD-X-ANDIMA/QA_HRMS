@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC12 Positive 8 - Export PDF dari Halaman Matriks</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>465a17d7-4760-4514-8a74-2ba48610ccc6</testCaseGuid>
+</TestCaseEntity>

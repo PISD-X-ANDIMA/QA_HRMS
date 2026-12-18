@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC05 Positive 4 - D3 Timeout Pulih pada Percobaan ke-2</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f35a0521-3941-430f-b59e-9dcc31b8b924</testCaseGuid>
+</TestCaseEntity>

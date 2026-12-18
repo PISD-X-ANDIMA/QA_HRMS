@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC08 Positive 5 - Filter Gap Status</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f6c5f867-a302-4f4c-a819-6f6e36461657</testCaseGuid>
+</TestCaseEntity>

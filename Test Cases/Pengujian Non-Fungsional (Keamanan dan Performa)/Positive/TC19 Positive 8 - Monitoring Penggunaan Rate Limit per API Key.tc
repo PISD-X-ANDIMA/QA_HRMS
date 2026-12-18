@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Monitoring Penggunaan Rate Limit per API Key</description>
+   <name>TC19 Positive 8 - Monitoring Penggunaan Rate Limit per API Key</name>
+   <tag>NF</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ac328b44-ccce-4805-8626-bf167dc71ee5</testCaseGuid>
+</TestCaseEntity>

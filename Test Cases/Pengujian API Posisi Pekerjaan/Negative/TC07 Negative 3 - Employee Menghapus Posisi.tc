@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC07 Negative 3 - Employee Menghapus Posisi</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>85afb5a0-fa98-4754-a0d4-9fe1970c9f3a</testCaseGuid>
+</TestCaseEntity>

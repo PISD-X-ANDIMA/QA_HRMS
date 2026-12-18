@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pagination, Lazy Loading, dan Debounce Search</description>
+   <name>TC14 Positive 6 - Pagination, Lazy Loading, dan Debounce Search</name>
+   <tag>NF</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>35de0f26-5a88-4f92-8672-dbef6a4220c2</testCaseGuid>
+</TestCaseEntity>

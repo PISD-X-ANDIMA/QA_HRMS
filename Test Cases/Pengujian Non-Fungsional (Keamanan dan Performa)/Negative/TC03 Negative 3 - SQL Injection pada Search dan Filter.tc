@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>SQL Injection pada Search dan Filter</description>
+   <name>TC03 Negative 3 - SQL Injection pada Search dan Filter</name>
+   <tag>NF</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8a516b79-cbbc-45d3-95a0-cad15914d559</testCaseGuid>
+</TestCaseEntity>

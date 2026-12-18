@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC05 Negative 1 - Token Kedaluwarsa</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>39b07971-4b06-488c-b652-cc38c3eb2725</testCaseGuid>
+</TestCaseEntity>

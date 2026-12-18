@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC15 Positive 6 - Export Gap Analysis PDF</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>084a92d7-8514-41f6-b83b-ffdaca87cb30</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02 Positive 2 - GET Identik dalam 5 Menit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>85f5927a-780d-4cf6-a8e6-2ef4d1ff0846</testCaseGuid>
+</TestCaseEntity>

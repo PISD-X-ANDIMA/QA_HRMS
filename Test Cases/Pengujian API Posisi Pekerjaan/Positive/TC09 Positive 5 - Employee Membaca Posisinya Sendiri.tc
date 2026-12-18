@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC09 Positive 5 - Employee Membaca Posisinya Sendiri</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ac1cae0-456b-4aee-a601-fc52f4cfdfc2</testCaseGuid>
+</TestCaseEntity>
