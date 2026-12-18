@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC12 Negative 7 - Posisi Tidak Ada</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5fa0074d-1222-463a-989e-713d6f939f07</testCaseGuid>
+</TestCaseEntity>

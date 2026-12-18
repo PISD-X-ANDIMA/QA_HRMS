@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC09 Negative 4 - Filter Tanpa Hasil</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ccc17ac0-9dce-4141-b69e-ddf400b8656a</testCaseGuid>
+</TestCaseEntity>

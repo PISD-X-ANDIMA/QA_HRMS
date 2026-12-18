@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Waktu Kalkulasi Gap dan Query D3</description>
+   <name>TC13 Positive 5 - Waktu Kalkulasi Gap dan Query D3</name>
+   <tag>NF</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fd95387f-ea2d-4d31-b6be-e3d68f14de36</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01 Positive 1 - Gap Nol Status Average</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>67413f74-4d52-4647-98d4-f6b44406b79b</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC08 Negative 4 - Employee Membaca Posisi Milik Orang Lain</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9ebd7115-b8c0-48aa-9bc1-fc2390420684</testCaseGuid>
+</TestCaseEntity>

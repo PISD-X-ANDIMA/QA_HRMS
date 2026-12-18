@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tambah Sertifikasi Optional</description>
+   <name>TC05 Positive 2 - Tambah Sertifikasi Optional</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed34ff27-cce4-4b0a-a242-825dd1556480</testCaseGuid>
+</TestCaseEntity>

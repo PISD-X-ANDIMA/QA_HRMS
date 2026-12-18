@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CSRF Token pada Form</description>
+   <name>TC08 Negative 6 - CSRF Token pada Form</name>
+   <tag>NF</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f8591d53-081e-4366-b17f-c973db3a2b0c</testCaseGuid>
+</TestCaseEntity>

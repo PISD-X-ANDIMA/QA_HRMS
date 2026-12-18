@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Sertifikasi Tetap Tersimpan Setelah Cancel Form Edit</description>
+   <name>TC08 Positive 4 - Sertifikasi Tetap Tersimpan Setelah Cancel Form Edit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>01b97bc8-f92d-4fce-b498-28a5f6097e4b</testCaseGuid>
+</TestCaseEntity>

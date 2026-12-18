@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Sertifikasi Tampil di View Details</description>
+   <name>TC07 Positive 3 - Sertifikasi Tampil di View Details</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>20504699-479d-4c6b-9542-23fcac67a3a9</testCaseGuid>
+</TestCaseEntity>
