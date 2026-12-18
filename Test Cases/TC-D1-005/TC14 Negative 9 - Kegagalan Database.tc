@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC14 Negative 9 - Kegagalan Database</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>0fb372b4-6a80-475e-adb3-eec30c8b01fa</testCaseGuid>
-</TestCaseEntity>

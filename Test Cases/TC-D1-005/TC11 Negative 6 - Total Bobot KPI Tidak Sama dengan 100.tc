@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC11 Negative 6 - Total Bobot KPI Tidak Sama dengan 100</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>2d54a55c-0f07-4ad8-b452-6e06247d135c</testCaseGuid>
-</TestCaseEntity>

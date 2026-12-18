@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC06 Negative 2 - Rate Limit Terlampaui</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>29471a07-a5b6-4e8d-a9a6-ec25497f50bf</testCaseGuid>
-</TestCaseEntity>

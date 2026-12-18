@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC10 Negative 5 - Body Kosong</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>50f5c627-d655-4c65-939f-ca9f58f1ee6e</testCaseGuid>
-</TestCaseEntity>

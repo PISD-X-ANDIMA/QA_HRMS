@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC01 Positive 1 - GET Daftar Posisi (Cache Miss)</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>ca163999-47fa-402c-8fa9-8e5998a244c0</testCaseGuid>
-</TestCaseEntity>

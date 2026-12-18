@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC03 Positive 3 - Invalidasi Cache Setelah POST</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>5492a3d1-e14f-46fb-8180-d69c71160181</testCaseGuid>
-</TestCaseEntity>

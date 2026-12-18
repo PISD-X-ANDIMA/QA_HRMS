@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC04 Positive 4 - POST Posisi Valid</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>1636d792-e29e-4641-8e02-a6f4b20d6ea5</testCaseGuid>
-</TestCaseEntity>

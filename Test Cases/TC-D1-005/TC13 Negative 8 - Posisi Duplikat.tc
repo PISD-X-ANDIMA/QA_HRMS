@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC13 Negative 8 - Posisi Duplikat</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>6125cc6c-59d3-476d-98aa-726b778f5179</testCaseGuid>
-</TestCaseEntity>
