@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>TLS dan Security Headers</description>
-   <name>TC06 Positive 1 - TLS dan Security Headers</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>014dcd21-c787-4aa8-9f6e-6eb4801219ed</testCaseGuid>
-</TestCaseEntity>

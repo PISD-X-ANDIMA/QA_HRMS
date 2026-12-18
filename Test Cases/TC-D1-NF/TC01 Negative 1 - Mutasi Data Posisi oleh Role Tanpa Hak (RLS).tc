@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Mutasi Data Posisi oleh Role Tanpa Hak (RLS)</description>
-   <name>TC01 Negative 1 - Mutasi Data Posisi oleh Role Tanpa Hak (RLS)</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>5520769d-8d4a-47f8-b1a6-4ce70fd360c7</testCaseGuid>
-</TestCaseEntity>

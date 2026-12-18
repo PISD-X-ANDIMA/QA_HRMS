@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Akses Data Posisi Berstatus Inactive Dibatasi</description>
-   <name>TC02 Negative 2 - Akses Data Posisi Berstatus Inactive Dibatasi</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>b6e9f33e-155a-4528-803c-ac912c130b9e</testCaseGuid>
-</TestCaseEntity>

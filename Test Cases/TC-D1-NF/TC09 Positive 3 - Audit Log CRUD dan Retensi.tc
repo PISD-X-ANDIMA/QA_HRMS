@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Audit Log CRUD dan Retensi</description>
-   <name>TC09 Positive 3 - Audit Log CRUD dan Retensi</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>8c1dda82-30c2-4147-a521-4752d293b0ea</testCaseGuid>
-</TestCaseEntity>

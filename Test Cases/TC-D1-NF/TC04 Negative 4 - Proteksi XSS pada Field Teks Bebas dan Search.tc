@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Proteksi XSS pada Field Teks Bebas dan Search</description>
-   <name>TC04 Negative 4 - Proteksi XSS pada Field Teks Bebas dan Search</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>a69ec3f9-45a9-4d7f-b9c0-c562b441a927</testCaseGuid>
-</TestCaseEntity>

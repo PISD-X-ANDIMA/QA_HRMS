@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Akses Export Dibatasi dan File Tidak Tersimpan Permanen</description>
-   <name>TC11 Negative 8 - Akses Export Dibatasi dan File Tidak Tersimpan Permanen</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>9fcbead4-0785-47e8-9fa4-4a715558873a</testCaseGuid>
-</TestCaseEntity>

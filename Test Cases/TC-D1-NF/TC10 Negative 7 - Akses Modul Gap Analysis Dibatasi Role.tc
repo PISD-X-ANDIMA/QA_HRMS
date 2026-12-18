@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Akses Modul Gap Analysis Dibatasi Role</description>
-   <name>TC10 Negative 7 - Akses Modul Gap Analysis Dibatasi Role</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>6c0a730f-34a6-4915-9b9d-946b1aebed90</testCaseGuid>
-</TestCaseEntity>

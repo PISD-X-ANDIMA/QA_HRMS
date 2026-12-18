@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Encryption at Rest AES-256</description>
-   <name>TC07 Positive 2 - Encryption at Rest AES-256</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>4a8ab2bc-a1f5-437d-bbed-64ac4f9f122a</testCaseGuid>
-</TestCaseEntity>

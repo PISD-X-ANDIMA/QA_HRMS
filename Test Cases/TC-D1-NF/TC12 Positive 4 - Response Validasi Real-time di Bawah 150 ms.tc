@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Response Validasi Real-time di Bawah 150 ms</description>
-   <name>TC12 Positive 4 - Response Validasi Real-time di Bawah 150 ms</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>3089ff1d-4253-4dfb-a910-415e72ce34cc</testCaseGuid>
-</TestCaseEntity>

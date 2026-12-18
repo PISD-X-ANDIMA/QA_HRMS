@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Caching Opsi Dropdown</description>
-   <name>TC16 Positive 7 - Caching Opsi Dropdown</name>
-   <tag>NF</tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>50bcd107-d7f6-44b3-b415-b134b1f9551c</testCaseGuid>
-</TestCaseEntity>
