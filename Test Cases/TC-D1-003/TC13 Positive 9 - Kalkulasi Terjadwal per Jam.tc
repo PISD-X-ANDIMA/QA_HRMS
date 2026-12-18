@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC13 Positive 9 - Kalkulasi Terjadwal per Jam</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>19959d92-39e7-427c-a34a-d5ec502c8ea2</testCaseGuid>
-</TestCaseEntity>

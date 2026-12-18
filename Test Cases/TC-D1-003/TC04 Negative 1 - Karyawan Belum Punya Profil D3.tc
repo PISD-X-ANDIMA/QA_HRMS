@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC04 Negative 1 - Karyawan Belum Punya Profil D3</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>198a0653-cdf4-41d6-8b89-61faacc4be14</testCaseGuid>
-</TestCaseEntity>

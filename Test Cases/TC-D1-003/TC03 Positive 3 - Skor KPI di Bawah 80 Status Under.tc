@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC03 Positive 3 - Skor KPI di Bawah 80 Status Under</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>85b01f81-6c08-47a8-8382-ed6047d33103</testCaseGuid>
-</TestCaseEntity>

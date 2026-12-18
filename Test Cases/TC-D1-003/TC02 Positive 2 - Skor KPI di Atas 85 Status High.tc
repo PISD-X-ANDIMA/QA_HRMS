@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC02 Positive 2 - Skor KPI di Atas 85 Status High</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>d14e593d-ddba-434e-bd64-26bcf21ec0a8</testCaseGuid>
-</TestCaseEntity>

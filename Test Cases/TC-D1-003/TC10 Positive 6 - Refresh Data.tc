@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC10 Positive 6 - Refresh Data</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>402dfa0f-41fb-4ab8-b3ca-3f4af791d18e</testCaseGuid>
-</TestCaseEntity>

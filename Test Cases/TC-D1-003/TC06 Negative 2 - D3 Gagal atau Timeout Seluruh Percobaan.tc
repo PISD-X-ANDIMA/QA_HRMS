@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC06 Negative 2 - D3 Gagal atau Timeout Seluruh Percobaan</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>9618db9b-d635-4a81-a6b8-ed179e898178</testCaseGuid>
-</TestCaseEntity>

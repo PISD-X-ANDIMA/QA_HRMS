@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC11 Positive 7 - Export CSV dari Halaman Matriks</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>307c9799-16f0-489d-b393-5014335abcc5</testCaseGuid>
-</TestCaseEntity>

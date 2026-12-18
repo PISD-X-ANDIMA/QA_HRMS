@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC07 Negative 3 - Circuit Breaker Terbuka</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>8e9498d4-e356-4025-b2de-aff60fcf2bcd</testCaseGuid>
-</TestCaseEntity>
