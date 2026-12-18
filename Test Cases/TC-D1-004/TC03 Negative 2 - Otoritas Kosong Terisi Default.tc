@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Otoritas Kosong Terisi Default</description>
-   <name>TC03 Negative 2 - Otoritas Kosong Terisi Default</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>3dab252b-7e6c-4b77-9b7f-bad4590d6d0b</testCaseGuid>
-</TestCaseEntity>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Batal Tambah Sertifikasi pada Sub-form</description>
-   <name>TC09 Positive 5 - Batal Tambah Sertifikasi pada Sub-form</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>b57bfc78-a7dc-485e-8209-a0039659617d</testCaseGuid>
-</TestCaseEntity>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Tambah Sertifikasi dengan Nama yang Sudah Ada</description>
-   <name>TC06 Negative 4 - Tambah Sertifikasi dengan Nama yang Sudah Ada</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>2bb2ddc5-8750-44ff-a350-f1c10526e01e</testCaseGuid>
-</TestCaseEntity>

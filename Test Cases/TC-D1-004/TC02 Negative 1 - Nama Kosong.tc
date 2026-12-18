@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC02 Negative 1 - Nama Kosong</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>b6b0fde3-a2ef-4d0c-a21c-be63ec92ed31</testCaseGuid>
-</TestCaseEntity>

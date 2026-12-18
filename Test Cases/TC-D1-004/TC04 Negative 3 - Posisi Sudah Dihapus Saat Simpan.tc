@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC04 Negative 3 - Posisi Sudah Dihapus Saat Simpan</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>320a5a49-3095-4af4-ae7d-43d46dd78be8</testCaseGuid>
-</TestCaseEntity>

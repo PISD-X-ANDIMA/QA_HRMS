@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Validity Hanya Menerima Angka</description>
-   <name>TC10 Negative 5 - Validity Hanya Menerima Angka</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>763e695f-8089-4cfa-9ceb-6bece59eddf6</testCaseGuid>
-</TestCaseEntity>

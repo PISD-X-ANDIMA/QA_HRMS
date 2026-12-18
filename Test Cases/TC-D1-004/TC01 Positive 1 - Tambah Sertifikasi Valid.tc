@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>TC01 Positive 1 - Tambah Sertifikasi Valid</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>9dd5ce00-4911-4b59-81a3-43f5afa2ec21</testCaseGuid>
-</TestCaseEntity>
