@@ -7,11 +7,15 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@type = 'text']</value>
+         <value>//*[@value = '']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = 'Search position name or code...' and @type = 'text']</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>[type=&quot;text&quot;]</value>
+         <value>[value=&quot;&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>dafc9d93-22cb-41dc-8682-fd587c5d569c</webElementGuid>
+      <webElementGuid>acc2f029-7310-409a-b8d5-26259fb587b5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Search position name or code...</value>
-      <webElementGuid>b4a9c4f1-77e8-485a-b3be-0522fa27a343</webElementGuid>
+      <webElementGuid>9a19c401-490f-4b19-92e6-93a34c126be8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full rounded-lg border border-[#becabd]/60 bg-[#f7f8ff] py-2 pl-9 pr-8 text-xs font-medium text-[#121b2e] outline-none transition focus:border-[#069494] focus:bg-white placeholder:text-[#4d5f81]/70</value>
-      <webElementGuid>ebefab5d-1587-45b4-8da6-94b08ac0323d</webElementGuid>
+      <webElementGuid>085c3ad8-d045-4371-a826-3e1481162bed</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +51,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>111c00d9-745c-4db2-8214-c61b7fdd16b7</webElementGuid>
+      <webElementGuid>85d9998c-4fab-4cd9-b75b-19f8304441bc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -62,24 +66,24 @@
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-a86b7aad82b159b198e69438a103d96a</value>
-      <webElementGuid>a7606a09-80ea-47d9-a57f-6875aac1a1ed</webElementGuid>
+      <value>md5.v1-5b7fb5260e2ff98428091c903cd3efee</value>
+      <webElementGuid>058b9256-7f50-4ba9-9492-3adc6c1cbc42</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@type = 'text']</value>
-      <webElementGuid>61cae0a0-61c3-412c-8935-e0745e769eb8</webElementGuid>
+      <value>//*[@value = '']</value>
+      <webElementGuid>21ba9edd-c215-40c4-ae2d-da2673cc008d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//*[@type = 'text']</value>
-      <webElementGuid>d6dfd47c-4814-4b5c-9437-f28d80faff6b</webElementGuid>
+      <value>//*[@value = '']</value>
+      <webElementGuid>6d746d03-00c1-464f-b8a0-9d3c4dcd1d14</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +91,14 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@placeholder = 'Search position name or code...' and @type = 'text']</value>
-      <webElementGuid>63f0652c-342d-4c71-9fb6-f387a5cab0d1</webElementGuid>
+      <webElementGuid>607f9c55-facb-4762-932c-5b37dcfd9910</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@type = 'text']</value>
+      <webElementGuid>d6dfd47c-4814-4b5c-9437-f28d80faff6b</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

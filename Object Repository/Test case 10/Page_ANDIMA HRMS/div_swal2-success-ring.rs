@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_swal2-success-ring</name>
+   <tag></tag>
+   <elementGuidId>25f7d716-45f7-4fd9-bfcf-e89ac468ce37</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(name() = 'div') and (position() = 4)]//*[(name() = 'div') and (position() = 4)]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-child(4) div:nth-child(4)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>0219eb6d-fac2-46c2-9ccd-b5596714bacc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>swal2-success-ring</value>
+      <webElementGuid>fb234591-de7a-4513-b75e-9e11ad704487</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7e368532a3e98b7225559033423fc20c</value>
+      <webElementGuid>070ec942-aede-4078-b8a8-6b2f143d9145</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(name() = 'div') and (position() = 4)]//*[(name() = 'div') and (position() = 4)]</value>
+      <webElementGuid>8cc14527-540d-4389-91f1-9fdefd6a7d53</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(name() = 'div') and (position() = 4)]//*[(name() = 'div') and (position() = 4)]</value>
+      <webElementGuid>6aebfb70-25e1-40b9-87bf-9ab82fff131b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

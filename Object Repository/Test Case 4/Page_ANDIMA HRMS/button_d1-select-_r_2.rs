@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_d1-select-_r_2</name>
+   <tag></tag>
+   <elementGuidId>e36acf25-e964-4587-a7fb-2073fd03490d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'position-form']/*[(name() = 'div') and (position() = 2)]//*[@aria-haspopup = 'listbox']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#position-form > div:nth-child(2) [aria-haspopup=&quot;listbox&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>0b77de0e-7e69-4f17-bb38-fcb0bf5efd27</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>d1-select-_r_2_</value>
+      <webElementGuid>92c1ccf4-8393-4cac-96d3-f981f04bd9bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>ea7606a0-dfbb-4857-92ba-c4a9eff5c2dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-haspopup</name>
+      <type>Main</type>
+      <value>listbox</value>
+      <webElementGuid>244c848d-a998-4a56-b27c-9390ce96d265</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-expanded</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>c228623a-bfb9-48b6-88f3-99f9fdfaf4b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200/90 bg-white px-3.5 py-2 text-left text-xs font-semibold text-[#1e3765] shadow-2xs transition-all hover:border-slate-300 focus:border-[#069494] focus:outline-none disabled:cursor-not-allowed disabled:bg-[#f7f8ff] disabled:opacity-70 py-2.5</value>
+      <webElementGuid>1dc13427-8748-4c9b-b480-abce64fdd26b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Finance, Accounting &amp; Tax</value>
+      <webElementGuid>20d4f196-47cd-4c64-96f3-96c8fdf98d63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4ff2a6cf94f0245fc68f43b250980d1b</value>
+      <webElementGuid>fba68a2f-093f-4ad9-becc-711456149808</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'position-form']/*[(name() = 'div') and (position() = 2)]//*[@aria-haspopup = 'listbox']</value>
+      <webElementGuid>99113b94-df29-44c6-9d57-1e1d2aa0597f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'position-form']/*[(name() = 'div') and (position() = 2)]//*[@aria-haspopup = 'listbox']</value>
+      <webElementGuid>9bc0c81c-aab1-470c-9489-3a8fb69f1048</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'd1-select-_r_2_' and @type = 'button' and (text() = 'Finance, Accounting &amp; Tax' or . = 'Finance, Accounting &amp; Tax')]</value>
+      <webElementGuid>a36f65ff-78fa-428c-9313-d80d96d7d407</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

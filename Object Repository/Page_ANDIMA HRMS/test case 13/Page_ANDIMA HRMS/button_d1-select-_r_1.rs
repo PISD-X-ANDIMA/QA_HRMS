@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_d1-select-_r_1</name>
+   <tag></tag>
+   <elementGuidId>67efef0b-1f75-4e45-8eba-cfc064ed1e0e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'All Statuses']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;All\ Statuses&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>04dd96f2-18f1-408f-85de-1c40f07cd6fd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>d1-select-_r_1_</value>
+      <webElementGuid>54815fae-df18-4bb0-b18c-496e0658a4be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>2ecad2d8-6b96-4d38-be49-29be8fafcf16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-haspopup</name>
+      <type>Main</type>
+      <value>listbox</value>
+      <webElementGuid>35fb437f-0fec-420f-bff0-d7927f86623d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-expanded</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>42f59e37-511e-4b2a-9bfe-d93edff8d896</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>All Statuses</value>
+      <webElementGuid>1b4bde68-b165-4c8d-bfb4-0490125ca962</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200/90 bg-white px-3.5 py-2 text-left text-xs font-semibold text-[#1e3765] shadow-2xs transition-all hover:border-slate-300 focus:border-[#069494] focus:outline-none disabled:cursor-not-allowed disabled:bg-[#f7f8ff] disabled:opacity-70 </value>
+      <webElementGuid>92693560-18cb-42fd-b89d-1b42086e1692</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>All Statuses</value>
+      <webElementGuid>fed55671-4472-4c0b-b64b-5df7f761a180</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-242ef5b3cfc40f251aa0b0308b1bf7a5</value>
+      <webElementGuid>e1e4d491-2d57-4263-a4dd-94c400a595b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'All Statuses']</value>
+      <webElementGuid>f8d983fa-b7dc-470a-ad2b-115008ae0a29</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'All Statuses']</value>
+      <webElementGuid>f1d6f227-4746-457f-97a2-67477d7a5573</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'd1-select-_r_1_' and @type = 'button' and (text() = 'All Statuses' or . = 'All Statuses')]</value>
+      <webElementGuid>714106e2-def9-4164-b6b0-dcd328b1033b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

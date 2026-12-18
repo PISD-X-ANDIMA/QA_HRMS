@@ -7,11 +7,15 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@value = '']</value>
+         <value>//*[@id = 'login-password']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'login-password' and @type = 'password' and @placeholder = '••••••••••••']</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>[value=&quot;&quot;]</value>
+         <value>#login-password</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>41f62ee7-5e26-4e83-9477-56713aa18738</webElementGuid>
+      <webElementGuid>d78f3c55-0104-41bf-9bb5-8d49243488e2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>password</value>
-      <webElementGuid>5e242f54-3e24-47c9-bbb9-d00b3cf9fadb</webElementGuid>
+      <webElementGuid>a50f5d09-295b-42d8-97c1-f05978cf8aed</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,32 +43,64 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>••••••••••••</value>
-      <webElementGuid>72107317-84be-4c53-8d1e-a6904c4cebec</webElementGuid>
+      <webElementGuid>68496900-a966-4ff3-93e9-801878f524a3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>class</name>
       <type>Main</type>
-      <value>w-full pl-4.5 pr-12 py-3.5 rounded-xl bg-white/70 backdrop-blur-md text-[#0D1B2A] placeholder-[#64748B] text-sm focus:outline-none transition-all disabled:opacity-50 border border-white/90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.04)] focus:bg-white focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/30 font-medium</value>
-      <webElementGuid>167b6bd0-0f01-4145-9b8e-273a18b7cc00</webElementGuid>
+      <value>w-full pl-4 pr-12 py-3 sm:py-3.5 rounded-xl bg-white/70 backdrop-blur-md text-[#0D1B2A] placeholder-[#64748B] text-base sm:text-sm focus:outline-none transition-all disabled:opacity-50 border border-white/90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.04)] focus:bg-white focus:border-[#3B6FF5] focus:ring-2 focus:ring-[#3B6FF5]/30 font-medium</value>
+      <webElementGuid>ab1af242-be85-4e85-a9c4-78a85c5030ad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-5b7fb5260e2ff98428091c903cd3efee</value>
-      <webElementGuid>4f3aafa5-64bb-4382-aa38-3df598a23f69</webElementGuid>
+      <value>md5.v1-dc52f1c9ff778f7a987d766b012ac487</value>
+      <webElementGuid>451fe9ec-ef68-4e15-a706-43e660d80e36</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@value = '']</value>
-      <webElementGuid>be081dfe-f09d-4373-8cd2-62f72a4a812e</webElementGuid>
+      <value>//*[@id = 'login-password']</value>
+      <webElementGuid>478ea5a3-6bcd-406c-95cc-4adb42c7f60d</webElementGuid>
    </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>login-password</value>
+      <webElementGuid>dc54fce9-9f04-4482-9464-8be7a4c07b47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>autocomplete</name>
+      <type>Main</type>
+      <value>current-password</value>
+      <webElementGuid>fcd1343e-b555-4164-b47a-3deaf7aef093</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'login-password']</value>
+      <webElementGuid>6f941835-58a7-4e8f-9e71-c40c45504c82</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = 'login-password' and @type = 'password' and @placeholder = '••••••••••••']</value>
+      <webElementGuid>e72c1702-2bb1-4445-9e6f-31bb7d375c6b</webElementGuid>
+   </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>

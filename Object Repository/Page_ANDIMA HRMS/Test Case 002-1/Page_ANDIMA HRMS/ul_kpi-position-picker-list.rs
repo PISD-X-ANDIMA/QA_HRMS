@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ul_kpi-position-picker-list</name>
+   <tag></tag>
+   <elementGuidId>b9d6cc8c-f997-4367-8170-559e2327bc69</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#kpi-position-picker-list</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'kpi-position-picker-list']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>ul</value>
+      <webElementGuid>1ccf04d3-48bd-4733-8e33-f3042dd64987</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>kpi-position-picker-list</value>
+      <webElementGuid>c44d992d-7ad1-4077-b639-431e02dae446</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>listbox</value>
+      <webElementGuid>53fa05eb-c556-4fd8-b549-e82a76537bdb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fixed z-[70] overflow-y-auto rounded-lg border border-[#d9e2fc] bg-white py-1 shadow-[0_8px_24px_rgba(15,35,66,0.18)]</value>
+      <webElementGuid>ee276d1c-9ef8-496d-ac0a-feaaf1b920f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Supervisor QA 1216085745Finance, Accounting &amp; TaxSupervisor QA 1216022544Finance, Accounting &amp; TaxSupervisor Analyst 2Finance, Accounting &amp; TaxSupervisor QA KatalonFinance, Accounting &amp; TaxSupervisor QA 1216004837Finance, Accounting &amp; TaxSupervisor QA 1216003719Finance, Accounting &amp; TaxSupervisor AnalystFinance, Accounting &amp; TaxSupervisorFinance, Accounting &amp; TaxAnalyst SupervisorFinance, Accounting &amp; Tax</value>
+      <webElementGuid>c03adec3-48a6-4c77-b9a0-d59c296ab589</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-30eaf74f6f07787837f45af028627ae1</value>
+      <webElementGuid>3f740362-5854-4459-890f-89123fd452d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'kpi-position-picker-list']</value>
+      <webElementGuid>c1445632-2b8a-4804-bae5-5aa2756d1df4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'kpi-position-picker-list']</value>
+      <webElementGuid>c6281fb6-673c-40c6-ac6a-a5acbbe6bffd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//ul[@id = 'kpi-position-picker-list' and (text() = 'Supervisor QA 1216085745Finance, Accounting &amp; TaxSupervisor QA 1216022544Finance, Accounting &amp; TaxSupervisor Analyst 2Finance, Accounting &amp; TaxSupervisor QA KatalonFinance, Accounting &amp; TaxSupervisor QA 1216004837Finance, Accounting &amp; TaxSupervisor QA 1216003719Finance, Accounting &amp; TaxSupervisor AnalystFinance, Accounting &amp; TaxSupervisorFinance, Accounting &amp; TaxAnalyst SupervisorFinance, Accounting &amp; Tax' or . = 'Supervisor QA 1216085745Finance, Accounting &amp; TaxSupervisor QA 1216022544Finance, Accounting &amp; TaxSupervisor Analyst 2Finance, Accounting &amp; TaxSupervisor QA KatalonFinance, Accounting &amp; TaxSupervisor QA 1216004837Finance, Accounting &amp; TaxSupervisor QA 1216003719Finance, Accounting &amp; TaxSupervisor AnalystFinance, Accounting &amp; TaxSupervisorFinance, Accounting &amp; TaxAnalyst SupervisorFinance, Accounting &amp; Tax')]</value>
+      <webElementGuid>423e724e-7612-4f96-bcde-221ab190c0dc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

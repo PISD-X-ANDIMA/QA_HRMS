@@ -10,12 +10,12 @@
          <value>//*[(name() = 'div') and (position() = 1)]/div[@class and contains(concat(' ', normalize-space(@class), ' '), ' relative ')]//*[@aria-haspopup = 'listbox']</value>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value>div:nth-child(1) > div.relative [aria-haspopup=&quot;listbox&quot;]</value>
-      </entry>
-      <entry>
          <key>BASIC</key>
          <value>//*[@id = 'd1-select-_r_3_' and @type = 'button' and (text() = 'Officer' or . = 'Officer')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-child(1) > div.relative [aria-haspopup=&quot;listbox&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>ddc0ef51-1c08-4649-a517-45e652734b2b</webElementGuid>
+      <webElementGuid>cbaeba6e-6f17-4ab3-875e-8c0e95b9ae08</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,7 +35,7 @@
       <name>id</name>
       <type>Main</type>
       <value>d1-select-_r_3_</value>
-      <webElementGuid>3b85ad02-d1b7-44da-a1ab-6239024151a8</webElementGuid>
+      <webElementGuid>07e36707-b70c-479a-8016-5f4d73962ece</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -43,7 +43,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>ee984f97-b008-464a-a408-715e1f879719</webElementGuid>
+      <webElementGuid>0482bf95-42a0-46fb-a857-a53858c34b5f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -51,7 +51,7 @@
       <name>aria-haspopup</name>
       <type>Main</type>
       <value>listbox</value>
-      <webElementGuid>efe9ebe2-dc90-4627-bd5a-6a3b0b98c612</webElementGuid>
+      <webElementGuid>7d69af71-e1fa-4d75-981a-87ea8d692665</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -59,7 +59,7 @@
       <name>aria-expanded</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>e21071c2-9fcf-48c2-ac7c-d593b7bfe835</webElementGuid>
+      <webElementGuid>4d6b1b80-1f10-413c-a285-0c35464031f4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,7 +67,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200/90 bg-white px-3.5 py-2 text-left text-xs font-semibold text-[#1e3765] shadow-2xs transition-all hover:border-slate-300 focus:border-[#069494] focus:outline-none disabled:cursor-not-allowed disabled:bg-[#f7f8ff] disabled:opacity-70 py-2.5</value>
-      <webElementGuid>b5890b38-35e9-433b-996d-fc195af44fb4</webElementGuid>
+      <webElementGuid>908ac46c-5d81-4d61-b153-f8c5b4878644</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -75,7 +75,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Officer</value>
-      <webElementGuid>cb81ea68-4db4-48bb-875c-303dd8f8544c</webElementGuid>
+      <webElementGuid>41e61b1b-8974-43ce-8ed4-71a6599b133e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -83,7 +83,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-242e068d3db9f599e0d4471b1b550afa</value>
-      <webElementGuid>6546a94d-0cf9-4275-bf60-0c62628d7a6e</webElementGuid>
+      <webElementGuid>e20fc83e-ee23-4e82-b611-d77c058f8ece</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -91,7 +91,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[(name() = 'div') and (position() = 1)]/div[@class and contains(concat(' ', normalize-space(@class), ' '), ' relative ')]//*[@aria-haspopup = 'listbox']</value>
-      <webElementGuid>8f9f3ec8-4b17-476c-b025-b31f99ae4f11</webElementGuid>
+      <webElementGuid>1ee1a63d-570f-4cc4-8086-d4389037e696</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,7 +99,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[(name() = 'div') and (position() = 1)]/div[@class and contains(concat(' ', normalize-space(@class), ' '), ' relative ')]//*[@aria-haspopup = 'listbox']</value>
-      <webElementGuid>97bd6db6-55a7-4b49-9f17-7769e66799dc</webElementGuid>
+      <webElementGuid>9988bd98-9f35-436a-9cdd-df23171f5164</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -107,6 +107,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@id = 'd1-select-_r_3_' and @type = 'button' and (text() = 'Officer' or . = 'Officer')]</value>
-      <webElementGuid>82216a23-fcd3-4157-a0cf-0b57ed702ae3</webElementGuid>
+      <webElementGuid>c11afd51-23b4-429e-b9ee-bc7124cbf8f1</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

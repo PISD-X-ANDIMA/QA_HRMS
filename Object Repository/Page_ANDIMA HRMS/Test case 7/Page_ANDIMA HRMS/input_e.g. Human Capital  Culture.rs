@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_e.g. Human Capital  Culture</name>
+   <tag></tag>
+   <elementGuidId>ba955b83-964b-4e1e-b20c-c38782923717</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-describedby = 'department-name-rule']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-describedby=&quot;department-name-rule&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>89b19d99-a7e0-4d8b-b66b-ccc8e3a99909</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>maxlength</name>
+      <type>Main</type>
+      <value>40</value>
+      <webElementGuid>4a7acf12-e611-4203-ae0f-d911bca93b5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>e.g. Human Capital &amp; Culture</value>
+      <webElementGuid>620a844e-7df1-478a-a13a-4819dd2fd2de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-invalid</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>a956015c-17f7-4be6-901d-cd665b2b64cc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-describedby</name>
+      <type>Main</type>
+      <value>department-name-rule</value>
+      <webElementGuid>3203dbfc-eabd-49f4-bae5-4ab16ce8f701</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-1.5 w-full rounded-md border bg-white px-3 py-2.5 text-sm text-[#121b2e] outline-none border-[#becabd]/70 focus:border-[#069494]</value>
+      <webElementGuid>1cb49ba6-8a97-45a2-9dd3-68a51739a66a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-30cba0239f2639921e1c40a58f8377f3</value>
+      <webElementGuid>ba193294-59c6-4160-8634-f11c5e14f1ad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-describedby = 'department-name-rule']</value>
+      <webElementGuid>f0709586-506a-4c0a-a2bf-1672d35f1dff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-describedby = 'department-name-rule']</value>
+      <webElementGuid>6d41e9f6-5550-47b3-85e1-a191ab107abc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'e.g. Human Capital &amp; Culture']</value>
+      <webElementGuid>f8b0aa55-9dd7-4377-90df-eac8cfd267b3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

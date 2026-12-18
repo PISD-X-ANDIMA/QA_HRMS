@@ -6,12 +6,16 @@
    <elementGuidId>8c1e4fc1-a9df-4b8e-bfb4-c64bbfd4febb</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>[aria-describedby=&quot;department-name-rule&quot;]</value>
-      </entry>
-      <entry>
          <key>XPATH</key>
          <value>//*[@aria-describedby = 'department-name-rule']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = 'e.g. Human Capital &amp; Culture']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-describedby=&quot;department-name-rule&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>1edcf4bc-e123-4d16-bba6-95b9206d89a0</webElementGuid>
+      <webElementGuid>6745ac67-5e60-42ea-98c5-f6829faff638</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>40</value>
-      <webElementGuid>9512531e-82fc-4b76-a897-978f90d48b87</webElementGuid>
+      <webElementGuid>dbf3393a-c263-4e19-98d9-fd57305f5489</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>e.g. Human Capital &amp; Culture</value>
-      <webElementGuid>0184b650-5c28-4ad9-9fba-47698cdc071f</webElementGuid>
+      <webElementGuid>c98d9898-c98b-48a0-8705-69cfb9dce1f1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>aria-invalid</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>0888d89e-9d42-45d7-8808-48ae9e00280f</webElementGuid>
+      <webElementGuid>058eedca-d774-4594-a6d9-f49c5a2d3d17</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>aria-describedby</name>
       <type>Main</type>
       <value>department-name-rule</value>
-      <webElementGuid>cf562211-5487-4b9a-b612-2dc4910104c5</webElementGuid>
+      <webElementGuid>11b6cc74-99b8-4107-ac78-4f0cc475499d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>class</name>
       <type>Main</type>
       <value>mt-1.5 w-full rounded-md border bg-white px-3 py-2.5 text-sm text-[#121b2e] outline-none border-[#becabd]/70 focus:border-[#069494]</value>
-      <webElementGuid>b97a4094-c9ba-4777-a3c9-9df4b78c045e</webElementGuid>
+      <webElementGuid>88e5d409-a103-4c44-b6a7-0ef639956410</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-30cba0239f2639921e1c40a58f8377f3</value>
-      <webElementGuid>60725349-ed32-456e-9b42-1a38fa547ed1</webElementGuid>
+      <webElementGuid>9d941d55-0d82-49f1-8f55-203ed8133e6f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +83,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@aria-describedby = 'department-name-rule']</value>
-      <webElementGuid>d3a7db69-f9ea-412c-8f7a-7c8b17f677c2</webElementGuid>
+      <webElementGuid>f7016b2a-b151-4be8-9498-cde031e299a7</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +91,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@aria-describedby = 'department-name-rule']</value>
-      <webElementGuid>2439d37d-cba3-4172-aecb-f2d6df443e01</webElementGuid>
+      <webElementGuid>6f82f449-f403-440e-97c5-5e8c95257d76</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,6 +99,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@placeholder = 'e.g. Human Capital &amp; Culture']</value>
-      <webElementGuid>55a56676-6ee0-4abf-ae76-b80536e50383</webElementGuid>
+      <webElementGuid>3c5dd725-5530-489d-9f30-cd3ff99fcb03</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

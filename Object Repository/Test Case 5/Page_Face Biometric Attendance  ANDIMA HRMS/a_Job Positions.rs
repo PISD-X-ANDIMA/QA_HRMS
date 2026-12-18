@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>fc0335c2-c34e-45ea-8f6e-503ab8da0473</webElementGuid>
+      <webElementGuid>a57b1f72-bac2-4806-b737-656f2671449a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex min-h-[36px] items-center rounded-[8px] px-3 py-1.5 text-[14px] leading-snug transition-colors bg-transparent font-normal text-white hover:bg-white/10</value>
-      <webElementGuid>ea57f007-95d3-474d-8cb8-f64e4e19f7c5</webElementGuid>
+      <webElementGuid>843328ae-df68-4024-8770-6be0dbd627d0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -43,7 +43,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/manajemen-posisi-dan-kompetensi/posisi</value>
-      <webElementGuid>7bfe48ce-ef66-40bd-b21c-231b6585df8b</webElementGuid>
+      <webElementGuid>3881d0cb-ced8-4b30-a46c-e6dfbaaef38a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,7 +51,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Job Positions</value>
-      <webElementGuid>4783c566-1199-4853-a488-5be7e7ff0992</webElementGuid>
+      <webElementGuid>1bbd8263-a873-4c96-a4a1-c4339978f938</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -59,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-dca57dd47fd75c53abe694dfaf02a124</value>
-      <webElementGuid>3b8d7e14-c8be-4f42-87af-9517929a12fa</webElementGuid>
+      <webElementGuid>098d8878-8c17-4337-90a9-523ee3c4f6f7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@href = '/manajemen-posisi-dan-kompetensi/posisi']</value>
-      <webElementGuid>c9ec6b33-ad09-4f93-a512-f1df3f5b51a3</webElementGuid>
+      <webElementGuid>afb5b07a-d5d3-41c4-8a58-aa413373a40d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -75,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@href = '/manajemen-posisi-dan-kompetensi/posisi']</value>
-      <webElementGuid>7261d8db-ce60-47a1-b4a2-a8ef13ba8589</webElementGuid>
+      <webElementGuid>96558634-aaa8-41d3-8166-9e3b2eefce11</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/manajemen-posisi-dan-kompetensi/posisi' and (text() = 'Job Positions' or . = 'Job Positions')]</value>
-      <webElementGuid>a51d10ae-786c-4855-9937-1d4b36b63516</webElementGuid>
+      <webElementGuid>45b8e5a5-bec7-4559-9ca0-bc3e9c921ebc</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

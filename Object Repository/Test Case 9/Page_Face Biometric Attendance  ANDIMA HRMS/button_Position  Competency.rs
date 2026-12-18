@@ -10,6 +10,10 @@
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' h-full ') and contains(concat(' ', normalize-space(@class), ' '), ' ease-in-out ')]//*[(name() = 'div') and (position() = 1)]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bg-transparent ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ')]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = 'Position &amp; Competency' or . = 'Position &amp; Competency')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>.h-full.ease-in-out div:nth-child(1) > .bg-transparent.text-left</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>457c7460-24d0-4ef9-922f-b0a3efef2465</webElementGuid>
+      <webElementGuid>3521199d-5274-495d-a228-f1fceced83e3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>aca80f7b-40e6-4619-8d61-0f906c58cd0e</webElementGuid>
+      <webElementGuid>c1968dea-18fd-4262-ae82-2e95649b94a7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>aria-expanded</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>97f82c88-6654-4ed4-b6cc-0ab09a2b561e</webElementGuid>
+      <webElementGuid>e6d8538b-5232-483e-a963-8790c7a580b3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex h-[40px] w-full cursor-pointer items-center gap-2 rounded-[8px] px-3 text-left text-[14px] font-medium transition-colors bg-transparent text-white hover:bg-white/10</value>
-      <webElementGuid>f9947562-09ec-4faf-89a9-b6fa8632d3fd</webElementGuid>
+      <webElementGuid>db620a03-ae54-4c70-afde-84de6f39a77a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +59,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Position &amp; Competency</value>
-      <webElementGuid>852b35ee-51e2-4b66-b756-44ffe8d86831</webElementGuid>
+      <webElementGuid>c7762403-ea76-4f13-870d-078bff8b59c1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-6c4b88136ab1d12e194199eef7987bd5</value>
-      <webElementGuid>ee793566-6d75-4944-ad39-bd9cf6656442</webElementGuid>
+      <webElementGuid>1bfd9508-1c76-4617-b44a-cac682d4c764</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' h-full ') and contains(concat(' ', normalize-space(@class), ' '), ' ease-in-out ')]//*[(name() = 'div') and (position() = 1)]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bg-transparent ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ')]</value>
-      <webElementGuid>6b01f392-aa26-4f76-89a4-963f36e9557c</webElementGuid>
+      <webElementGuid>b270caa3-ff86-4da4-99ad-7efada225d19</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +83,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' h-full ') and contains(concat(' ', normalize-space(@class), ' '), ' ease-in-out ')]//*[(name() = 'div') and (position() = 1)]/*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bg-transparent ') and contains(concat(' ', normalize-space(@class), ' '), ' text-left ')]</value>
-      <webElementGuid>c7f5ec12-d14b-41c0-b596-8914d4305706</webElementGuid>
+      <webElementGuid>2c1b6a3b-41bf-4a44-bc30-9845bef3d52a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +91,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Position &amp; Competency' or . = 'Position &amp; Competency')]</value>
-      <webElementGuid>5951194f-c3fa-48b1-9d2c-f5d40a1dea7a</webElementGuid>
+      <webElementGuid>39811285-1e24-4237-b2b9-099d31966acb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

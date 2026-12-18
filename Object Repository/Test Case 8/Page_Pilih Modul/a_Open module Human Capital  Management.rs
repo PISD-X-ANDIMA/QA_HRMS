@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>3f0d0223-2863-4625-9e5f-d12c42e1c4eb</webElementGuid>
+      <webElementGuid>057af318-2340-4688-a890-a270fcfea95d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,7 +35,7 @@
       <name>aria-label</name>
       <type>Main</type>
       <value>Open module Human Capital &amp; Management</value>
-      <webElementGuid>9f8ddbc1-8a22-4c59-9257-3755ce2247e2</webElementGuid>
+      <webElementGuid>62e0daf1-89fd-4a60-b591-0c6c46aa0252</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,7 +43,7 @@
       <name>class</name>
       <type>Main</type>
       <value>group relative flex flex-col justify-between overflow-hidden rounded-2xl border p-6 shadow-xl transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:shadow-2xl</value>
-      <webElementGuid>81b35c47-0f3e-40f0-a8ca-beba669f7ccf</webElementGuid>
+      <webElementGuid>c931c1fe-75bf-4c2d-9736-82af71328d3a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,7 +51,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/face-biometric-attendance</value>
-      <webElementGuid>262d384f-6038-4dcb-b928-fad25b38c14f</webElementGuid>
+      <webElementGuid>59b6427d-de19-4837-9eb6-a31a036497da</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -59,7 +59,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module</value>
-      <webElementGuid>89bfb9fa-968b-4dab-b19a-f441115aabd2</webElementGuid>
+      <webElementGuid>1ecdaec2-f4c5-4f4b-9741-f85af851be4f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-ea71e27206e61d550207bcb381a9a389</value>
-      <webElementGuid>fed13ec2-381e-4ead-b0e7-6ce0ef7d45c5</webElementGuid>
+      <webElementGuid>ca86ed27-e042-422e-aa84-a849906ccf4f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -75,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
-      <webElementGuid>1189617b-c3a2-4a3e-96d4-3972bcf6025d</webElementGuid>
+      <webElementGuid>c2c6cd15-6768-45f8-b0ce-ddffed455232</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,7 +83,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
-      <webElementGuid>e0a0cca8-af0f-4b67-9f0b-a7b1957416c8</webElementGuid>
+      <webElementGuid>fa94857b-c462-4a0a-bf5b-f80fcbcdc776</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +91,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/face-biometric-attendance' and (text() = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module' or . = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module')]</value>
-      <webElementGuid>41e1443d-caae-4fd2-9735-4f067df8eabc</webElementGuid>
+      <webElementGuid>2bb05adf-81eb-42e0-986b-63ea72d183b1</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

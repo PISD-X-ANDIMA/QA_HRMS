@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>f805ee12-ce3a-47e0-953a-a11d962b5768</webElementGuid>
+      <webElementGuid>306643cd-bc77-44d3-aa7e-9ab81e3a1d56</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,15 +35,15 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>72915ab1-0b5d-4356-8f86-4aabe24ad730</webElementGuid>
+      <webElementGuid>3469f153-a1fb-4cc6-8610-fcc1f9102273</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>class</name>
       <type>Main</type>
-      <value>w-full py-4 px-5 text-white font-extrabold rounded-xl text-sm tracking-wider uppercase transition-all mt-2 disabled:opacity-50 bg-[#3B6FF5] hover:bg-[#2B5CE5] shadow-[0_8px_25px_rgba(59,111,245,0.4)] active:scale-[0.99] cursor-pointer disabled:cursor-not-allowed font-[family-name:var(--font-montserrat)]</value>
-      <webElementGuid>31fef9cf-d80e-4b60-be7d-2414e6c1fce0</webElementGuid>
+      <value>w-full py-3.5 sm:py-4 px-5 text-white font-extrabold rounded-xl text-sm tracking-wider uppercase transition-all mt-1 sm:mt-2 disabled:opacity-50 bg-[#3B6FF5] hover:bg-[#2B5CE5] shadow-[0_8px_25px_rgba(59,111,245,0.4)] active:scale-[0.99] cursor-pointer disabled:cursor-not-allowed font-[family-name:var(--font-poppins)]</value>
+      <webElementGuid>69bed736-577e-4b0c-8094-f532530cccc0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,7 +51,7 @@
       <name>text</name>
       <type>Main</type>
       <value>LOGIN</value>
-      <webElementGuid>23c76bf5-7a7b-40a6-a0b1-1dd9da6fce1b</webElementGuid>
+      <webElementGuid>7fe270fa-b17b-4c1f-9912-f4f58e29dbe1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -59,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-9079020a2e38f5631afdd3ace81c44b3</value>
-      <webElementGuid>e957fa35-a419-41fc-a0ff-beba6fd9f589</webElementGuid>
+      <webElementGuid>0544bccf-7115-4d00-a732-037a4f140070</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@type = 'submit']</value>
-      <webElementGuid>6197df79-eef6-451d-9171-6f1469471649</webElementGuid>
+      <webElementGuid>69ecddc8-7e26-436b-bbaf-f364fef6115f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -75,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@type = 'submit']</value>
-      <webElementGuid>d168755a-6a6c-4d81-b074-36b286f2f607</webElementGuid>
+      <webElementGuid>6237b765-0fc8-4032-8dbd-2f2688d31ee4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,7 +83,7 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'LOGIN' or . = 'LOGIN')]</value>
-      <webElementGuid>63c17918-806f-4955-8b24-d44cef00bece</webElementGuid>
+      <webElementGuid>63158651-5348-4518-b2c0-33947fa40061</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>

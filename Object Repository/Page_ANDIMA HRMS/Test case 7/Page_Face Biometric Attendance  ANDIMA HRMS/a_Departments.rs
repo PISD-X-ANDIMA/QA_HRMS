@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Departments</name>
+   <tag></tag>
+   <elementGuidId>36e36b97-8a5f-42df-b463-ba2f905250cd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/manajemen-posisi-dan-kompetensi/departemen']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/manajemen-posisi-dan-kompetensi\/departemen&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>f77359e0-d0d9-438c-9d78-db9abf25d626</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex min-h-[36px] items-center rounded-[8px] px-3 py-1.5 text-[14px] leading-snug transition-colors bg-transparent font-normal text-white hover:bg-white/10</value>
+      <webElementGuid>efab2f74-b445-49be-b04c-0fe014b0d198</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/manajemen-posisi-dan-kompetensi/departemen</value>
+      <webElementGuid>b288b0fb-d57d-44db-b773-945f79d833f5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Departments</value>
+      <webElementGuid>9e8c0355-f9e6-4252-a408-341afcfbeb58</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4abe28ef28be995baf675cb0e4e0dc89</value>
+      <webElementGuid>5feac7c6-5339-4fad-bbf4-d518acc22a4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/manajemen-posisi-dan-kompetensi/departemen']</value>
+      <webElementGuid>c99d8780-1dc5-4dc3-ba48-a2888352fc80</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/manajemen-posisi-dan-kompetensi/departemen']</value>
+      <webElementGuid>0cd66e4d-6a57-41db-ab69-19a19ab27460</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/manajemen-posisi-dan-kompetensi/departemen' and (text() = 'Departments' or . = 'Departments')]</value>
+      <webElementGuid>606345e2-322f-42d5-8dd8-6dd6cba61028</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

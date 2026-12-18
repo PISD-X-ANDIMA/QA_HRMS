@@ -18,3 +18,41 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('https://pisd-andima.vercel.app')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
+
+WebUI.setEncryptedText(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_Login  ANDIMA HRMS/button_LOGIN'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_Pilih Modul/a_Open module Human Capital  Management'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_Face Biometric Attendance  ANDIMA HRMS/span_Position  Competency'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Positions'))
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/input_Search position name or code'), 'super')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/input_size-4 rounded border-becabd text-'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/svg_lucide lucide-pen lucide-edit-2'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/label_Inactive'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/svg_lucide lucide-x'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/svg_lucide lucide-pen lucide-edit-2'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/label_Inactive'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/button_Cancel'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/path_path'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/div_Position NameSupervisorDepartmentFinance, Ac'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 14/Page_ANDIMA HRMS/svg_lucide lucide-x'))
+

@@ -6,16 +6,16 @@
    <elementGuidId>c4b4eef0-5676-474a-ae49-fd8a5b5fa9b0</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>[form=&quot;position-form&quot;]</value>
-      </entry>
-      <entry>
          <key>XPATH</key>
          <value>//*[@form = 'position-form']</value>
       </entry>
       <entry>
          <key>BASIC</key>
          <value>//*[@type = 'submit' and @form = 'position-form' and (text() = 'Save Position' or . = 'Save Position')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[form=&quot;position-form&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>85f74d80-6260-4e7c-bcdd-86d85a2d7675</webElementGuid>
+      <webElementGuid>e35ef8f3-69c0-4de0-ac96-a4106ac418d1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>4dc44206-3c0e-43a9-b9f7-c2fb1cc5b562</webElementGuid>
+      <webElementGuid>072688f3-d5a3-4ec1-91fb-15895f0cf586</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -43,7 +43,7 @@
       <name>form</name>
       <type>Main</type>
       <value>position-form</value>
-      <webElementGuid>66b4efe3-eb0b-46e4-9e9f-3bcfbe56a96f</webElementGuid>
+      <webElementGuid>29b5cf71-b89e-453e-8ea2-170d07eebdd7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -51,7 +51,7 @@
       <name>class</name>
       <type>Main</type>
       <value>inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#1d4ed8] disabled:opacity-50 sm:w-auto sm:py-2</value>
-      <webElementGuid>1cb5d3d1-4727-4d0c-a15d-1535f9898cff</webElementGuid>
+      <webElementGuid>307818c5-e458-40b3-993f-fc8abe18e254</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -59,7 +59,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Save Position</value>
-      <webElementGuid>4fbd6094-8082-4bf4-a519-a66491dbbe04</webElementGuid>
+      <webElementGuid>d7475936-a9a7-4b3d-8611-d29eaf1b67a5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-853ea69daee8602b25a054be1dff0789</value>
-      <webElementGuid>eff1013e-f7df-4b88-9737-8169015927f2</webElementGuid>
+      <webElementGuid>ff8355db-a27b-450b-ba64-de2ef1d24d4c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -75,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@form = 'position-form']</value>
-      <webElementGuid>c4b9f48b-b1c0-4567-aa13-ce3b5257d04e</webElementGuid>
+      <webElementGuid>2fcd40ec-a5b7-4746-9358-01bf7629cefd</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,7 +83,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@form = 'position-form']</value>
-      <webElementGuid>960fef1b-8ddb-43a7-9a56-c823c3180d61</webElementGuid>
+      <webElementGuid>90ed28ed-edf6-41ca-a65a-54f2704053dd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +91,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and @form = 'position-form' and (text() = 'Save Position' or . = 'Save Position')]</value>
-      <webElementGuid>640c78f3-5efa-4ed6-937b-887270add2fb</webElementGuid>
+      <webElementGuid>b62ae517-127c-4d1f-9339-0210211f2dfb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

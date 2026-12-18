@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@type = 'submit']</value>
+         <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
       </entry>
       <entry>
          <key>BASIC</key>
@@ -15,7 +15,7 @@
       </entry>
       <entry>
          <key>CSS</key>
-         <value>[type=&quot;submit&quot;]</value>
+         <value>button.rounded-xl</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>5f6c399f-cde5-417f-98a1-110f6adfd54e</webElementGuid>
+      <webElementGuid>c893a4d4-051d-488b-963b-6a44dc36c7b1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -35,15 +35,15 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>de95c2be-fb21-4b3f-8f0f-4359a931e8bc</webElementGuid>
+      <webElementGuid>7838ad08-8940-4860-94dd-9cb8d833ecf3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>class</name>
       <type>Main</type>
-      <value>w-full py-4 px-5 text-white font-extrabold rounded-xl text-sm tracking-wider uppercase transition-all mt-2 disabled:opacity-50 bg-[#3B6FF5] hover:bg-[#2B5CE5] shadow-[0_8px_25px_rgba(59,111,245,0.4)] active:scale-[0.99] cursor-pointer disabled:cursor-not-allowed font-[family-name:var(--font-montserrat)]</value>
-      <webElementGuid>390466d7-af2a-4f69-94ba-602acd283bde</webElementGuid>
+      <value>w-full py-3.5 sm:py-4 px-5 text-white font-extrabold rounded-xl text-sm tracking-wider uppercase transition-all mt-1 sm:mt-2 disabled:opacity-50 bg-[#3B6FF5] hover:bg-[#2B5CE5] shadow-[0_8px_25px_rgba(59,111,245,0.4)] active:scale-[0.99] cursor-pointer disabled:cursor-not-allowed font-[family-name:var(--font-poppins)]</value>
+      <webElementGuid>4b2ce832-0c1b-4391-96b1-b6423cd85b1e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,31 +51,31 @@
       <name>text</name>
       <type>Main</type>
       <value>LOGIN</value>
-      <webElementGuid>8776b3b0-160c-4a6d-a39a-4ea646f45fdb</webElementGuid>
+      <webElementGuid>58fd9d3d-97ea-44a0-9028-2d98272c76e3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-9079020a2e38f5631afdd3ace81c44b3</value>
-      <webElementGuid>be47a4d4-91f2-47e6-b048-e0464772d02e</webElementGuid>
+      <value>md5.v1-4239e0f679a3c8c222c53ebc30134b3d</value>
+      <webElementGuid>ac4f0513-9366-4f39-95cb-16e90ba22cb5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@type = 'submit']</value>
-      <webElementGuid>7af56a45-c7ee-448b-ac0f-362c4e3f644b</webElementGuid>
+      <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
+      <webElementGuid>2afcf0d5-c0f4-49d0-a11d-2c493c39cbd3</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//*[@type = 'submit']</value>
-      <webElementGuid>c59bd1a0-c084-459f-8839-2e2858b9a1c9</webElementGuid>
+      <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
+      <webElementGuid>d1e2b550-ef96-4469-bd0f-45526a518081</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,14 +83,14 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'LOGIN' or . = 'LOGIN')]</value>
-      <webElementGuid>7c404484-59d6-4bd2-a500-3fb8241cefcb</webElementGuid>
+      <webElementGuid>0aafb20e-c31f-4702-b6dc-42cd1ba9a8ef</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//button[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-xl ')]</value>
-      <webElementGuid>84996393-935b-4ca3-a676-a84a46135907</webElementGuid>
+      <value>//*[@type = 'submit']</value>
+      <webElementGuid>c59bd1a0-c084-459f-8839-2e2858b9a1c9</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

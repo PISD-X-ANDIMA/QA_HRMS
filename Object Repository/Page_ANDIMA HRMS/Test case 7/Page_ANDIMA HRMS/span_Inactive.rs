@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Inactive</name>
+   <tag></tag>
+   <elementGuidId>b7a4b7c8-2ffa-4f92-9b1f-ee4508f1ffa2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'All Statuses']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' items-center ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;All\ Statuses&quot;] .truncate.items-center .truncate</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>a63ffeda-95c0-4ff9-97b2-c5df566324af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>truncate</value>
+      <webElementGuid>b8911eda-cfb0-4bab-a387-8321dd7037cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Inactive</value>
+      <webElementGuid>83ef3034-2d25-4845-9d16-6f9c642d850c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-23fd5ddcbf90af6b9d1d5dbe4177e9ce</value>
+      <webElementGuid>194c1b93-8ce8-4ba1-96b4-f9ec0ddf464a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'All Statuses']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' items-center ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ')]</value>
+      <webElementGuid>31dcec33-d8ed-494a-b0aa-3a1679760237</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'All Statuses']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' items-center ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ')]</value>
+      <webElementGuid>3717f4f9-38bd-439e-b5fa-672077b6bbe1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Inactive' or . = 'Inactive')]</value>
+      <webElementGuid>80ecdc2d-92ff-4689-b67d-03da51ed62f3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -20,31 +20,29 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://andima-hrms-pi.vercel.app/login')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app')
 
-WebUI.setText(findTestObject('Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), 'valentadityaa@andima.co.id')
+WebUI.click(findTestObject('Test Case 15/Page_Login  ANDIMA HRMS/div_PT. ANDIMATRANSPORTINDOPlease sign in with'))
 
-WebUI.setEncryptedText(findTestObject('Page_Login  ANDIMA HRMS/input_'), 'iwRZAha8f5c=')
+WebUI.setText(findTestObject('Test Case 15/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
 
-WebUI.setEncryptedText(findTestObject('Page_Login  ANDIMA HRMS/input__1'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
+WebUI.setEncryptedText(findTestObject('Test Case 15/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
 
-WebUI.click(findTestObject('Page_Login  ANDIMA HRMS/button_LOGIN'))
+WebUI.click(findTestObject('Test Case 15/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
-WebUI.click(findTestObject('Page_Pilih Modul/div_flex h-8 w-8 items-center justify-center rou'))
+WebUI.click(findTestObject('Test Case 15/Page_Pilih Modul/a_Open module Human Capital  Management'))
 
-WebUI.click(findTestObject('Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'))
+WebUI.click(findTestObject('Test Case 15/Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'))
 
-WebUI.click(findTestObject('Page_Face Biometric Attendance  ANDIMA HRMS/a_Departments'))
+WebUI.click(findTestObject('Test Case 15/Page_Face Biometric Attendance  ANDIMA HRMS/a_Departments'))
 
-WebUI.setText(findTestObject('Page_ANDIMA HRMS/input_e.g. Human Capital  Culture'), 'Human Capital and Republic')
+WebUI.setText(findTestObject('Test Case 15/Page_ANDIMA HRMS/input_e.g. Human Capital  Culture'), 'Human Capital')
 
-WebUI.click(findTestObject('Page_ANDIMA HRMS/button_Add'))
+WebUI.click(findTestObject('Test Case 15/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
-WebUI.setText(findTestObject('Page_ANDIMA HRMS/input_e.g. Human Capital  Culture'), 'Finance, Accounting & Tax')
+WebUI.setText(findTestObject('Test Case 15/Page_ANDIMA HRMS/input_e.g. Human Capital  Culture'), 'Finance, Accounting & Tax')
 
-WebUI.click(findTestObject('Page_ANDIMA HRMS/span_Department Name25_40Department names may on'))
+WebUI.click(findTestObject('Test Case 15/Page_ANDIMA HRMS/svg_lucide lucide-plus'))
 
-WebUI.setText(findTestObject('Page_ANDIMA HRMS/input_e.g. Human Capital  Culture'), '')
-
-WebUI.click(findTestObject('Page_ANDIMA HRMS/button_Logout'))
+WebUI.setText(findTestObject('Test Case 15/Page_ANDIMA HRMS/input_e.g. Human Capital  Culture'), '')
 

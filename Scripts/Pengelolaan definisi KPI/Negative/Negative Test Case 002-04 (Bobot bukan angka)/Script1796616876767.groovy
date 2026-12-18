@@ -18,3 +18,33 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('https://pisd-andima.vercel.app')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
+
+WebUI.setEncryptedText(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_Login  ANDIMA HRMS/button_LOGIN'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_Pilih Modul/a_Open module Human Capital  Management'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_Face Biometric Attendance  ANDIMA HRMS/span_Position  Competency'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_Face Biometric Attendance  ANDIMA HRMS/a_KPI Definitions'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/svg_lucide lucide-pencil'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/path_path'))
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/input_Target 1100, default 85'), '90')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/input_KPI weight (_)'), '20')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/input_Target 1100, default 85'), 's')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/button_Save KPI Definitions'))
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-4/Page_ANDIMA HRMS/input_Target 1100, default 85_1'), 'h')
+

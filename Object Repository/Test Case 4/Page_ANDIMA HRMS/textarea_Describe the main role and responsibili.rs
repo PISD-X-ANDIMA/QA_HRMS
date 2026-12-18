@@ -6,12 +6,16 @@
    <elementGuidId>d3e9ac05-7935-4cae-a4ba-eabb2ab3f36e</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.resize-none</value>
-      </entry>
-      <entry>
          <key>XPATH</key>
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' resize-none ')]</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = 'Describe the main role and responsibilities of the position...']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.resize-none</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>textarea</value>
-      <webElementGuid>fded637d-0cad-4a2b-bedc-9d71cb006a57</webElementGuid>
+      <webElementGuid>81aeaff3-86ba-47a6-8abd-a2795210068b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>rows</name>
       <type>Main</type>
       <value>3</value>
-      <webElementGuid>a2568478-6f41-4c6d-bfd6-48a1323ad791</webElementGuid>
+      <webElementGuid>0cc02518-d103-4488-a92f-cda034fb1917</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Describe the main role and responsibilities of the position...</value>
-      <webElementGuid>39d4e8bc-e024-47eb-a282-61ecb9f3de09</webElementGuid>
+      <webElementGuid>6d5a1864-c5ea-4e43-8dfc-e9b48de8f978</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full resize-none rounded-lg border bg-white p-3 outline-none focus:border-[#069494] border-[#becabd]/60</value>
-      <webElementGuid>ef69a09c-0d23-4094-908a-98eda9c6949c</webElementGuid>
+      <webElementGuid>fbb9e971-c618-414d-b56b-d9f208d8e05d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-cac15e695165be95665adaeb7ad73ae7</value>
-      <webElementGuid>ad309ae9-edf4-4a2a-9377-915b1e18d3b0</webElementGuid>
+      <webElementGuid>99003d01-4134-430f-b122-a15d2f95271b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' resize-none ')]</value>
-      <webElementGuid>12999ee9-378c-4c9f-93c9-fbe59d46313a</webElementGuid>
+      <webElementGuid>f0375b17-45a2-43b7-98d9-1c69b8d4a591</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' resize-none ')]</value>
-      <webElementGuid>b6c543e6-3839-4112-b0c1-84388900433c</webElementGuid>
+      <webElementGuid>fd114f88-9451-439d-a4d1-ca766ccf5c10</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//textarea[@placeholder = 'Describe the main role and responsibilities of the position...']</value>
-      <webElementGuid>11c70f3b-45b0-47af-89c2-bb5a76bee822</webElementGuid>
+      <webElementGuid>aafbf0d2-5b31-42ff-8e8e-f2053e2f9deb</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

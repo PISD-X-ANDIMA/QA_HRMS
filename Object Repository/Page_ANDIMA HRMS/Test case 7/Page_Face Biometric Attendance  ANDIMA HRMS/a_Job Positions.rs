@@ -10,6 +10,10 @@
          <value>//*[@href = '/manajemen-posisi-dan-kompetensi/posisi']</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/manajemen-posisi-dan-kompetensi/posisi' and (text() = 'Job Positions' or . = 'Job Positions')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>[href=&quot;\/manajemen-posisi-dan-kompetensi\/posisi&quot;]</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>c5d7e005-4fe8-4edd-987f-c961b5c419f0</webElementGuid>
+      <webElementGuid>8c68859c-1529-4514-9734-09669bcf90fc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex min-h-[36px] items-center rounded-[8px] px-3 py-1.5 text-[14px] leading-snug transition-colors bg-transparent font-normal text-white hover:bg-white/10</value>
-      <webElementGuid>e6423586-b5f7-46bd-be75-6f0bb2f8b170</webElementGuid>
+      <webElementGuid>84ced3ac-690a-4c4b-8f44-d812fa5e28de</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/manajemen-posisi-dan-kompetensi/posisi</value>
-      <webElementGuid>2a7602a7-c11d-49ad-9840-a86b0932b0c6</webElementGuid>
+      <webElementGuid>6ea77e0b-9177-4c90-bb8f-c13ec4b9cc97</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +51,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Job Positions</value>
-      <webElementGuid>aae869a7-64c2-47d3-8bb6-83c3c3188f48</webElementGuid>
+      <webElementGuid>62242f8b-dc7e-4373-9432-566a8e0a13d1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-dca57dd47fd75c53abe694dfaf02a124</value>
-      <webElementGuid>55feafd9-cd9b-42a9-9204-adf581d30a99</webElementGuid>
+      <webElementGuid>d0166e38-8762-449a-9ae6-7dad795e4e17</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@href = '/manajemen-posisi-dan-kompetensi/posisi']</value>
-      <webElementGuid>e7391584-8f82-4b74-9b1d-c31aa7313149</webElementGuid>
+      <webElementGuid>84a2ae6d-481b-42a5-8750-084b6c83b9c3</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@href = '/manajemen-posisi-dan-kompetensi/posisi']</value>
-      <webElementGuid>7c61ce3d-0da7-41b0-88a8-29f8adaca91c</webElementGuid>
+      <webElementGuid>71ab7b7c-e172-40a7-94bc-0001ce85af18</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,6 +83,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/manajemen-posisi-dan-kompetensi/posisi' and (text() = 'Job Positions' or . = 'Job Positions')]</value>
-      <webElementGuid>c76b47a6-a4a9-43fd-9e8b-457a74d93fab</webElementGuid>
+      <webElementGuid>724eebca-8c0c-40d8-952c-29d667b6b15c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

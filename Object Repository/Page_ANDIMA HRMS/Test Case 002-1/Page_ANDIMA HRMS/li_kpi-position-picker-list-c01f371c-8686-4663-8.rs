@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_kpi-position-picker-list-c01f371c-8686-4663-8</name>
+   <tag></tag>
+   <elementGuidId>7ff84150-baa5-4d5a-8235-0f3adc68081a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'kpi-position-picker-list-c01f371c-8686-4663-8c0f-92de92506927' and (text() = 'SupervisorFinance, Accounting &amp; Tax' or . = 'SupervisorFinance, Accounting &amp; Tax')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[role=&quot;option&quot;]:nth-child(8)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(@role = 'option') and (position() = 8)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>aa17660d-0150-4314-9e8a-4b07b7dbe6ad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>kpi-position-picker-list-c01f371c-8686-4663-8c0f-92de92506927</value>
+      <webElementGuid>b69d8cef-4550-4cbd-9592-904555e0175b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-index</name>
+      <type>Main</type>
+      <value>7</value>
+      <webElementGuid>f3a982c0-297f-4ab0-b0bf-6c7d66429d76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>4569bbb7-55b4-4b76-aeda-e0a4ff86eca0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>ee1485e3-192a-41e6-8859-263fd5c12f62</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex cursor-pointer items-center justify-between gap-2 px-3 py-2 text-xs bg-[#eaf1fd]</value>
+      <webElementGuid>11a773b4-5117-4c11-86e9-d3ae04ee20d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SupervisorFinance, Accounting &amp; Tax</value>
+      <webElementGuid>8e7d9419-7aab-4d41-8f30-aebd037edabd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2e5289f6604b08092767c5cfdffd2e66</value>
+      <webElementGuid>0efdc83c-c8ee-4bea-8032-c8f1b328cc50</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(@role = 'option') and (position() = 8)]</value>
+      <webElementGuid>a755baea-a652-4c54-a1ea-6a39857d5245</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(@role = 'option') and (position() = 8)]</value>
+      <webElementGuid>7a94092a-10c0-4b28-bff1-181b0333a7b5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[@id = 'kpi-position-picker-list-c01f371c-8686-4663-8c0f-92de92506927' and (text() = 'SupervisorFinance, Accounting &amp; Tax' or . = 'SupervisorFinance, Accounting &amp; Tax')]</value>
+      <webElementGuid>c11fcd4b-2525-4c1d-80ba-c27610446847</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(@role = 'option') and (position() = 6)]</value>
+      <webElementGuid>5b98bfc0-49dd-4e79-ac05-c6bdce7a03bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(@role = 'option') and (position() = 13)]</value>
+      <webElementGuid>b44b5f1a-6e6f-45a8-a602-2e23d3ba2598</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

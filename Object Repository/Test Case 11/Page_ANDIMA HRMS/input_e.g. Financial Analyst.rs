@@ -7,11 +7,15 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@placeholder = 'e.g. Financial Analyst']</value>
+         <value>//*[@value = 'Supervisor']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = 'e.g. Financial Analyst' and @type = 'text']</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>[placeholder=&quot;e\.g\.\ Financial\ Analyst&quot;]</value>
+         <value>[value=&quot;Supervisor&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>a847d8cf-27c5-4650-8e28-244300020c87</webElementGuid>
+      <webElementGuid>490e0c4f-0deb-4772-95fb-7867230c5c26</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>e.g. Financial Analyst</value>
-      <webElementGuid>4fa555db-c0c6-4677-b4ea-8c953958b0b2</webElementGuid>
+      <webElementGuid>8b0697b4-50ec-4fe2-8b8e-83aa6fd20613</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full rounded-lg border bg-white px-3 py-2.5 outline-none focus:border-[#069494] border-[#becabd]/60</value>
-      <webElementGuid>b6dd6a4d-619b-4f3a-b5a1-62446fba3ae1</webElementGuid>
+      <webElementGuid>7570554c-a0bd-4306-96f2-b56d55e406fe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,39 +51,39 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>2c16a9ca-9742-4fb6-825a-3520c452e484</webElementGuid>
+      <webElementGuid>caf460cc-c502-493a-8806-d2d7df38e7f5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>value</name>
       <type>Main</type>
-      <value>Supervisor 2</value>
-      <webElementGuid>7b655f68-ed82-4f4a-bc44-6a4122dabd55</webElementGuid>
+      <value>Supervisor</value>
+      <webElementGuid>5b3c417d-28ac-4234-9512-1037cd33580b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>parent</name>
       <type>Main</type>
-      <value>md5.v1-7175af4c10732154513be6bb5fb68b14</value>
-      <webElementGuid>a7a60cfa-2335-49d8-af3e-86290e4f6180</webElementGuid>
+      <value>md5.v1-9f1bf5d5bb1dc5bce390b7af3e18392b</value>
+      <webElementGuid>37db6213-b3f8-4d26-b8b7-55969ec4483d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath</name>
       <type>Main</type>
-      <value>//*[@placeholder = 'e.g. Financial Analyst']</value>
-      <webElementGuid>1f63bc46-e724-4bf2-912f-41b9cc3cb4a3</webElementGuid>
+      <value>//*[@value = 'Supervisor']</value>
+      <webElementGuid>e76c8b04-01f4-44b5-bdd3-b839b0a10740</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
       <matchCondition>equals</matchCondition>
       <name>xpath:attributes</name>
       <type>Main</type>
-      <value>//*[@placeholder = 'e.g. Financial Analyst']</value>
-      <webElementGuid>76e74a36-7949-4000-9f3f-b4a576e869f2</webElementGuid>
+      <value>//*[@value = 'Supervisor']</value>
+      <webElementGuid>3080ba94-0106-4cb6-a7ca-943d7cb88052</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +91,14 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@placeholder = 'e.g. Financial Analyst' and @type = 'text']</value>
-      <webElementGuid>ef5f103e-2710-4905-985c-b4b11cb58ab0</webElementGuid>
+      <webElementGuid>d1273034-d815-42c5-9ec6-b1dd0c6c4cb5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@placeholder = 'e.g. Financial Analyst']</value>
+      <webElementGuid>76e74a36-7949-4000-9f3f-b4a576e869f2</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

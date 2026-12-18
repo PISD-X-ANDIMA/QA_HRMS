@@ -18,3 +18,39 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('https://andima-hrms-pi.vercel.app/login')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
+
+WebUI.setEncryptedText(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_Login  ANDIMA HRMS/button_LOGIN'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_/a_Open module Human Capital  Management'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_Face Biometric Attendance  ANDIMA HRMS/a_Gap Analysis'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/span_Show'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/svg_lucide lucide-x'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/span_Show_1'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/nav_Pagination'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/button_Close'))
+
+WebUI.selectOptionByValue(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/select_Rows per page'), '100', 
+    false)
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/span_Show_1'))
+
+WebUI.selectOptionByValue(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/select_Rows per page_1'), '100', 
+    false)
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-08/Page_ANDIMA HRMS/button_Close_1'))
+

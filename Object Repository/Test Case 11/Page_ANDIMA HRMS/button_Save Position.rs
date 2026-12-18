@@ -10,6 +10,10 @@
          <value>//*[@form = 'position-form']</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'submit' and @form = 'position-form' and (text() = 'Save Position' or . = 'Save Position')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>[form=&quot;position-form&quot;]</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>7825fe79-075d-4ee7-b8e1-7c70b6c25412</webElementGuid>
+      <webElementGuid>5c8a2489-0542-4b12-b6a0-728b87b5e11a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>74d74a44-4eb7-42e1-961b-c51cd7746eba</webElementGuid>
+      <webElementGuid>2ee78b5f-b07a-45d7-a64e-8530925dddf4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>form</name>
       <type>Main</type>
       <value>position-form</value>
-      <webElementGuid>95711e49-bd7f-4415-b666-c9e722638ff0</webElementGuid>
+      <webElementGuid>352ce5ec-e482-4b0f-a6d3-d4017b17aa3b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>class</name>
       <type>Main</type>
       <value>inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#1d4ed8] disabled:opacity-50 sm:w-auto sm:py-2</value>
-      <webElementGuid>0828e0ac-5342-4d4a-a304-d0927881bbd7</webElementGuid>
+      <webElementGuid>22105833-4865-4b73-9831-dce72cf4aeb7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +59,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Save Position</value>
-      <webElementGuid>e830e6bc-15d0-4b5b-9189-51623936ea55</webElementGuid>
+      <webElementGuid>49adfc21-2f64-4190-ac66-a83cb6776cfe</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-853ea69daee8602b25a054be1dff0789</value>
-      <webElementGuid>6b959ffd-0d17-48e1-800f-3199d20409f1</webElementGuid>
+      <webElementGuid>966e151a-79c6-4d4a-848c-acd76ffcd66b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@form = 'position-form']</value>
-      <webElementGuid>17dc28eb-4fdf-4889-8d2a-83007df4b2b6</webElementGuid>
+      <webElementGuid>944a39a4-26b1-41d5-8ce9-51003b9ae514</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +83,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@form = 'position-form']</value>
-      <webElementGuid>ebfe5b4e-7fc7-42db-9593-6276497cc13a</webElementGuid>
+      <webElementGuid>07c1864d-e5b1-4cce-96ad-9a7c6852af64</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +91,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and @form = 'position-form' and (text() = 'Save Position' or . = 'Save Position')]</value>
-      <webElementGuid>d5c083cd-c0d9-4e4b-b573-74fff5c8e641</webElementGuid>
+      <webElementGuid>5a6faee1-52b9-4e28-88b4-2171566d45b7</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -10,6 +10,10 @@
          <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '/face-biometric-attendance' and (text() = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module' or . = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>[aria-label=&quot;Open\ module\ Human\ Capital\ \&amp;\ Management&quot;]</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>b0fb4936-fa28-4f2b-9a20-ce1445c615a1</webElementGuid>
+      <webElementGuid>4adf52c1-a3a6-40e1-920a-ce1f89a5e7c2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>aria-label</name>
       <type>Main</type>
       <value>Open module Human Capital &amp; Management</value>
-      <webElementGuid>cca55d23-88b6-4e3f-a080-c8b5a7b97904</webElementGuid>
+      <webElementGuid>46cdbd8f-8208-4a82-88bf-1d1c85f2cb37</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>class</name>
       <type>Main</type>
       <value>group relative flex flex-col justify-between overflow-hidden rounded-2xl border p-6 shadow-xl transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:shadow-2xl</value>
-      <webElementGuid>e3210431-0ed4-418e-a879-cf26f8ce0d08</webElementGuid>
+      <webElementGuid>72f3ef86-21d6-44ff-a02d-80552a7dd308</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +51,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/face-biometric-attendance</value>
-      <webElementGuid>5fd5ded9-ad0a-4a26-8fd6-130fd498153e</webElementGuid>
+      <webElementGuid>2106b6a2-2cfb-4997-b66e-043042e9ed39</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +59,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module</value>
-      <webElementGuid>2bbb167e-ba26-47ea-81a2-3329d542a4b8</webElementGuid>
+      <webElementGuid>c3b8bb56-8922-45c9-94ac-88b06adb25b5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-ea71e27206e61d550207bcb381a9a389</value>
-      <webElementGuid>37b37438-eae4-473d-b8b2-3371b432b8e6</webElementGuid>
+      <webElementGuid>255c912b-a52b-4bd8-8d31-004c44dd91e1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
-      <webElementGuid>69fcb80c-9536-4d93-9ae0-193dd6cb3eb6</webElementGuid>
+      <webElementGuid>f123c9c2-aac5-47bb-8eb7-480c837c368e</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +83,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
-      <webElementGuid>179b085f-9075-48c8-b14d-feaf2ce5ce6b</webElementGuid>
+      <webElementGuid>7a58b385-1a0c-4626-b618-7683549bfa60</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,6 +91,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/face-biometric-attendance' and (text() = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module' or . = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module')]</value>
-      <webElementGuid>4eb42461-8caf-4281-836b-5c42a749a7ef</webElementGuid>
+      <webElementGuid>937f1e2d-730a-424b-9647-096e2109f444</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

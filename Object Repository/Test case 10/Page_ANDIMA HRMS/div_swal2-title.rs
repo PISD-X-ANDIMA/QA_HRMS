@@ -10,6 +10,20 @@
          <value>//*[@aria-describedby = 'swal2-html-container']</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = '×
+   
+  
+  
+  
+Position updated successfully.OKNoCancel' or . = '×
+   
+  
+  
+  
+Position updated successfully.OKNoCancel')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>[aria-describedby=&quot;swal2-html-container&quot;]</value>
       </entry>
@@ -23,7 +37,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>6755aa21-6412-4069-ad4b-bdebef22521a</webElementGuid>
+      <webElementGuid>b1e0327a-cc77-4a8d-b587-0452e1253c43</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +45,7 @@
       <name>aria-labelledby</name>
       <type>Main</type>
       <value>swal2-title</value>
-      <webElementGuid>c52ac778-d227-427c-a69c-e859a5db718b</webElementGuid>
+      <webElementGuid>279a73c1-fa6a-4653-829b-0294a5724b51</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +53,7 @@
       <name>aria-describedby</name>
       <type>Main</type>
       <value>swal2-html-container</value>
-      <webElementGuid>d14b57fe-6c52-4883-8144-770aa94c2a65</webElementGuid>
+      <webElementGuid>b7196417-eb4e-44ca-b7fc-c51532ae30f0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +61,7 @@
       <name>class</name>
       <type>Main</type>
       <value>swal2-popup swal2-toast d1-swal d1-swal-toast swal2-icon-success swal2-show</value>
-      <webElementGuid>960d03eb-96cd-4120-a69e-904d851893bf</webElementGuid>
+      <webElementGuid>8adfdc31-637d-4457-81c5-5793ee5c5c71</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +69,7 @@
       <name>tabindex</name>
       <type>Main</type>
       <value>-1</value>
-      <webElementGuid>eebe202e-60bb-429a-977f-e5e382255a59</webElementGuid>
+      <webElementGuid>929c8cee-9b91-4534-8640-f0772b851a3c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +77,7 @@
       <name>role</name>
       <type>Main</type>
       <value>alert</value>
-      <webElementGuid>a457554c-1f76-47ef-8618-16b097015606</webElementGuid>
+      <webElementGuid>fdc46f2f-68e2-4b3a-af20-8c141471e759</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +85,7 @@
       <name>aria-live</name>
       <type>Main</type>
       <value>polite</value>
-      <webElementGuid>3b9bcb22-ef94-48c5-8250-69707748e351</webElementGuid>
+      <webElementGuid>15fd149f-829f-40b6-a61b-5aef9bd5bf8f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -84,7 +98,7 @@
   
   
 Position updated successfully.OKNoCancel</value>
-      <webElementGuid>ed841452-b5e1-41d0-818d-82e1986d774d</webElementGuid>
+      <webElementGuid>eb353f40-fe1b-4ae0-bac6-09387a943df2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -92,7 +106,7 @@ Position updated successfully.OKNoCancel</value>
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-81645dbe2bf3865c92bc0be4575967e8</value>
-      <webElementGuid>bef58a23-42da-4b77-b2a8-d409f582161c</webElementGuid>
+      <webElementGuid>d5bc10a4-85e6-484b-a956-af81826e96ad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -100,7 +114,7 @@ Position updated successfully.OKNoCancel</value>
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@aria-describedby = 'swal2-html-container']</value>
-      <webElementGuid>c5a1d89f-99e0-4d80-bc8e-cc5f06673733</webElementGuid>
+      <webElementGuid>8d16eca2-fbf8-4260-b9c9-e148c447447f</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -108,7 +122,7 @@ Position updated successfully.OKNoCancel</value>
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@aria-describedby = 'swal2-html-container']</value>
-      <webElementGuid>a803a543-c28f-4874-8498-8df2868d7673</webElementGuid>
+      <webElementGuid>27000bb2-c122-444e-953e-99cacc6efdd4</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -126,6 +140,6 @@ Position updated successfully.OKNoCancel' or . = '×
   
   
 Position updated successfully.OKNoCancel')]</value>
-      <webElementGuid>aa0897af-f0a1-4337-bce5-b5c282c70ed8</webElementGuid>
+      <webElementGuid>4ae7fd1d-81f9-4930-b264-c00c040fda64</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -20,9 +20,9 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://andima-hrms-pi.vercel.app/')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app')
 
-WebUI.setText(findTestObject('Test Case 6/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), 'valentadityaa@andima.co.id')
+WebUI.setText(findTestObject('Test Case 6/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
 
 WebUI.setEncryptedText(findTestObject('Test Case 6/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
 
@@ -30,44 +30,59 @@ WebUI.click(findTestObject('Test Case 6/Page_Login  ANDIMA HRMS/button_LOGIN'))
 
 WebUI.click(findTestObject('Test Case 6/Page_Pilih Modul/a_Open module Human Capital  Management'))
 
-WebUI.waitForElementClickable(findTestObject('Test Case 5/Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'), 10)
+WebUI.click(findTestObject('Test Case 6/Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'))
 
-WebUI.click(findTestObject('Test Case 5/Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'))
+WebUI.click(findTestObject('Test Case 6/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Positions'))
 
-WebUI.waitForElementClickable(findTestObject('Test Case 5/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Positions'), 10)
+WebUI.setText(findTestObject('Test Case 6/Page_ANDIMA HRMS/input_Search position name or code'), 'Manager')
 
-WebUI.click(findTestObject('Test Case 5/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Positions'))
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_d1-select-_r_0'))
 
-WebUI.setEncryptedText(findTestObject('Test Case 6/Page_Login  ANDIMA HRMS/input_'), 'WeJ7C5Qb4Zg=')
+WebUI.setText(findTestObject('Test Case 6/Page_ANDIMA HRMS/input_Search position name or code_1'), 'Manager')
 
-WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/div_All DepartmentsFinance, Accounting  TaxFina'))
+WebUI.sendKeys(findTestObject('Test Case 6/Page_ANDIMA HRMS/input_Search position name or code_1'), Keys.chord(Keys.ENTER))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_All Departments'), 'c7186640-5ca6-4b11-9b83-0b552627720e', 
-    false)
+WebUI.sendKeys(findTestObject('Test Case 6/Page_ANDIMA HRMS/input_Search position name or code_1'), Keys.chord(Keys.ENTER))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Finance, Accounting  Tax'), 'e1185628-e9a8-4aad-bb64-5a13fc37cc5c', 
-    false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_d1-select-_r_0'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Financial, Accounting  Tax'), '5bf01c8a-150b-40a2-8b27-096f07de0e55', 
-    false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_Finance, Accounting  Tax'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Human Capital  Culture'), 'bd5f7b47-77eb-43a2-8423-757dbd6b0134', 
-    false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_Finance, Accounting  Tax_1'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_finance and acounting'), 'c7186640-5ca6-4b11-9b83-0b552627720e', 
-    false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_All Statuses'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_All Statuses'), 'Deleted', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_Active'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Deleted'), 'Inactive', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_d1-select-_r_1'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Inactive'), 'ALL', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_Inactive'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Finance, Accounting  Tax'), 'ALL', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_Inactive'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_All Statuses'), 'Deleted', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_Deleted'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Deleted'), 'Inactive', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_d1-select-_r_1'))
 
-WebUI.selectOptionByValue(findTestObject('Test Case 6/Page_ANDIMA HRMS/select_Inactive'), 'ALL', false)
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_All Statuses_1'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_Finance, Accounting  Tax_1'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_All Departments'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_All Statuses'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_Finance, Accounting  Tax'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_d1-select-_r_1'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_Inactive'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_Inactive'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_Deleted'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/button_d1-select-_r_1'))
+
+WebUI.click(findTestObject('Test Case 6/Page_ANDIMA HRMS/span_All Statuses_1'))
 

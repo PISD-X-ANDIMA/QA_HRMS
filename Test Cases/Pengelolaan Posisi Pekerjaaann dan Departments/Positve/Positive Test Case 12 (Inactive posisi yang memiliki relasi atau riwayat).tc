@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Positive Test Case 12 (Inactive posisi yang memiliki relasi atau riwayat)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ba98f26-5458-4b89-ad76-0f116a542be5</testCaseGuid>
+</TestCaseEntity>

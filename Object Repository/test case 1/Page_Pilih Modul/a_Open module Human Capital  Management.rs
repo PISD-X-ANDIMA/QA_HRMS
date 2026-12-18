@@ -10,12 +10,12 @@
          <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
       </entry>
       <entry>
-         <key>CSS</key>
-         <value>[aria-label=&quot;Open\ module\ Human\ Capital\ \&amp;\ Management&quot;]</value>
-      </entry>
-      <entry>
          <key>BASIC</key>
          <value>//*[@href = '/face-biometric-attendance' and (text() = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module' or . = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Open\ module\ Human\ Capital\ \&amp;\ Management&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -27,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>0357b7f0-2a59-48fd-a6bf-0e47e16a8c56</webElementGuid>
+      <webElementGuid>632cf96a-9eca-406a-b5cf-ebdfeee682f0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -35,7 +35,7 @@
       <name>aria-label</name>
       <type>Main</type>
       <value>Open module Human Capital &amp; Management</value>
-      <webElementGuid>fe446a7a-f0ab-4067-8a95-722665e40dc1</webElementGuid>
+      <webElementGuid>dbd64ad4-857b-4251-a69d-2650609826d8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -43,7 +43,7 @@
       <name>class</name>
       <type>Main</type>
       <value>group relative flex flex-col justify-between overflow-hidden rounded-2xl border p-6 shadow-xl transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:shadow-2xl</value>
-      <webElementGuid>a2d65ad0-6c63-4572-9995-2423117bccd0</webElementGuid>
+      <webElementGuid>8fde2ad1-e794-4d2b-9af9-6e505e1d2ec3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -51,7 +51,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/face-biometric-attendance</value>
-      <webElementGuid>8a5ba546-f618-4058-bd49-77846d98b2a7</webElementGuid>
+      <webElementGuid>25f6ee5a-6f56-41a2-84fd-0804fdf6fb05</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -59,7 +59,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module</value>
-      <webElementGuid>38bfea4f-65b4-47af-9476-f68ac2088c22</webElementGuid>
+      <webElementGuid>70ccbd44-3aa8-468f-8561-c3c19bd23304</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -67,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-ea71e27206e61d550207bcb381a9a389</value>
-      <webElementGuid>af9affec-73e8-42d6-a87e-aa762ae1051f</webElementGuid>
+      <webElementGuid>eadc8822-d836-4534-8e78-cfc003ad2863</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -75,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
-      <webElementGuid>5dd5045e-0412-4de2-952e-6be6d007f7ee</webElementGuid>
+      <webElementGuid>1cb0cda1-5415-4645-ba9c-ce2786bd8564</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,7 +83,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@aria-label = 'Open module Human Capital &amp; Management']</value>
-      <webElementGuid>1693b4f6-4b32-44cc-b32b-8a286dbf8543</webElementGuid>
+      <webElementGuid>059d6ac9-1eec-4166-9734-b27480bc6c59</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +91,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//a[@href = '/face-biometric-attendance' and (text() = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module' or . = 'Human ResourcesHuman Capital &amp; ManagementEmployee data, attendance, division structure, and payroll.Open Module')]</value>
-      <webElementGuid>0b81bfee-a1d8-4c38-b5d1-248ac59c9907</webElementGuid>
+      <webElementGuid>789c892c-5d91-4ab4-af59-1d00b65c5228</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

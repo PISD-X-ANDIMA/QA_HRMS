@@ -20,9 +20,9 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://andima-hrms-pi.vercel.app/')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app')
 
-WebUI.setText(findTestObject('Test Case 8/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), 'valentadityaa@andima.co.id')
+WebUI.setText(findTestObject('Test Case 8/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
 
 WebUI.setEncryptedText(findTestObject('Test Case 8/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
 
@@ -34,13 +34,15 @@ WebUI.click(findTestObject('Test Case 8/Page_Face Biometric Attendance  ANDIMA H
 
 WebUI.click(findTestObject('Test Case 8/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Positions'))
 
-WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/button_View Details'))
+WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/input_size-4 rounded border-becabd text-'))
 
-WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/span_Active'))
+WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/svg_lucide lucide-eye'))
 
 WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/button_Close'))
 
-WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/button_View Details'))
+WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/button_Set selected to Active'))
 
-WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/button_Close_1'))
+WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/button_Cancel'))
+
+WebUI.click(findTestObject('Test Case 8/Page_ANDIMA HRMS/input_size-4 rounded border-becabd text-'))
 

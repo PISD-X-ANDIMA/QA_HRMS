@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_404</name>
+   <tag></tag>
+   <elementGuidId>aeab78de-fae0-4415-9f3d-bb6397c2d633</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-bold ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>p.font-bold</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>7ac80ced-4e3e-44d2-a42d-a102d3a5452b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-10 text-[11px] font-bold uppercase tracking-[0.08em] text-[#3B6FF5]</value>
+      <webElementGuid>3e8d5599-3982-429e-82be-4cd6bdfb0ee0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>404</value>
+      <webElementGuid>cd19fcf0-7209-4c8b-8afd-2e928cbc2d76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-3580693d55c65f90b3fd83252036c65e</value>
+      <webElementGuid>13daa759-d751-42ef-a657-4131fef5565b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-bold ')]</value>
+      <webElementGuid>0399160b-493a-4d21-af58-7fc0bda81297</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-bold ')]</value>
+      <webElementGuid>716c6545-f0eb-407e-bbe2-d080936d4137</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = '404' or . = '404')]</value>
+      <webElementGuid>f543ba59-7349-4229-a45b-784b2cc70e57</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

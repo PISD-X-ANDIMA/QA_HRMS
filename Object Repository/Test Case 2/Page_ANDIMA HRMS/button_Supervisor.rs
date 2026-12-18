@@ -10,6 +10,10 @@
          <value>//*[(@role = 'option') and (position() = 3)]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'button' and (text() = 'Supervisor' or . = 'Supervisor')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>[role=&quot;option&quot;]:nth-child(3)</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>18f534a5-5499-4ce5-8d82-8d7786ff5f25</webElementGuid>
+      <webElementGuid>5869d9d9-8d81-4932-aa09-fab9c7712de2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -31,7 +35,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>c9ea9e0d-9707-4db6-8232-4f9babd6b0c9</webElementGuid>
+      <webElementGuid>be274ee2-45b7-4414-b47b-aad9f164ef4d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>role</name>
       <type>Main</type>
       <value>option</value>
-      <webElementGuid>bdfc2aee-4b7a-4e3c-b712-41406e3c0523</webElementGuid>
+      <webElementGuid>fbdfb9e5-67a7-444e-a10c-96527aaac4e1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>aria-selected</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>ac61b985-ed17-41c7-b1b7-ba919f0b5b2d</webElementGuid>
+      <webElementGuid>7d21a530-b538-4830-ae6f-79c3bf1d8a4e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>class</name>
       <type>Main</type>
       <value>flex w-full items-center justify-between gap-2 px-3.5 py-2 text-left text-xs font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50 text-slate-700 hover:bg-slate-50</value>
-      <webElementGuid>89be6cac-15ad-447e-bcad-cb6b7b20d493</webElementGuid>
+      <webElementGuid>befb9ef6-f9c2-4ac4-b932-2e422e8b3396</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -63,7 +67,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Supervisor</value>
-      <webElementGuid>4db95c8f-caed-441c-b08f-e6bcc1f812ee</webElementGuid>
+      <webElementGuid>a6710ba1-3555-4c4e-9ccf-ec9e804b2fef</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-d8e3ca259a282ee70258f821bc844051</value>
-      <webElementGuid>e412e395-29a6-4347-9a34-5354a7b51087</webElementGuid>
+      <webElementGuid>c8fa0155-87d2-4582-8223-28f0326c1cd9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +83,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[(@role = 'option') and (position() = 3)]</value>
-      <webElementGuid>841e99f9-f874-4bcd-b49c-3f092dcd750c</webElementGuid>
+      <webElementGuid>44a82372-3255-4ba8-a059-acda6ecba103</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +91,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[(@role = 'option') and (position() = 3)]</value>
-      <webElementGuid>9e574dae-b1aa-4cfc-a050-04e8f4b08e26</webElementGuid>
+      <webElementGuid>f620fd70-e0c6-49cd-9366-a5dea452f61a</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -95,6 +99,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'button' and (text() = 'Supervisor' or . = 'Supervisor')]</value>
-      <webElementGuid>3a57d13c-9287-4409-8950-5dc5f9d22f98</webElementGuid>
+      <webElementGuid>4ad9ebd6-e52a-4ab6-8347-699805d8033c</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

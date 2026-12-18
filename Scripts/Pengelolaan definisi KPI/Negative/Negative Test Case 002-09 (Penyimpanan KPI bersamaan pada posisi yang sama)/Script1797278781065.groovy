@@ -18,3 +18,43 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+WebUI.openBrowser(null)
+
+WebUI.navigateToUrl('https://andima-hrms-pi.vercel.app/login')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
+
+WebUI.setEncryptedText(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_Login  ANDIMA HRMS/button_LOGIN'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_Pilih Modul/a_Open module Human Capital  Management'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_Face Biometric Attendance  ANDIMA HRMS/button_Position  Competency'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_Face Biometric Attendance  ANDIMA HRMS/a_KPI Definitions'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/button_Manage _ Add KPI Definitions'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/input_Select a job position'))
+
+WebUI.mouseOver(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/li_kpi-position-picker-list-8ee7a21a-dbd0-49a4-a'))
+
+WebUI.mouseOver(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/li_kpi-position-picker-list-d857c7a4-6d7e-4184-9'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/li_kpi-position-picker-list-d857c7a4-6d7e-4184-9'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/button_Continue to Step 2'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/button_Add KPI Row'))
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/input_KPI name 1'), 'Test Accuracy')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/input_KPI name 2'), 'Time Preccision')
+
+WebUI.setText(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/input_KPI name 3'), 'Leadership')
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/button_Save KPI Definitions'))
+
+WebUI.click(findTestObject('Page_ANDIMA HRMS/Test Case 002-09/Page_ANDIMA HRMS/div_swal2-title'))
+

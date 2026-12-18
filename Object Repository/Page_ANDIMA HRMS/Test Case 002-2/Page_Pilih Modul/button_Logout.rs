@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Logout</name>
+   <tag></tag>
+   <elementGuidId>b5835eeb-68e2-44ad-a4d0-29432ee69de2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.sm\:text-sm</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>86228f42-83e7-4818-b0b0-a59ec64a8cfe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>590e7243-62b3-4027-9059-8ae378285d3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-full border-2 border-[#d9364f] px-4 py-1.5 text-xs font-bold text-[#f87185] transition-colors hover:bg-[#d9364f] hover:text-white disabled:opacity-60 sm:text-sm</value>
+      <webElementGuid>0b6a8478-3b6b-4cbc-b190-55b772120f2f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Logout</value>
+      <webElementGuid>7a11514e-f2d2-472c-b7bc-d76b1cbc3a89</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-88ee48658397a0c77900a3f120e3cb2a</value>
+      <webElementGuid>ad930be1-a3a8-4b72-a06d-8c262ba7df5a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ')]</value>
+      <webElementGuid>f34d28fb-4d3f-4931-ad67-fa61605c9c54</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' sm:text-sm ')]</value>
+      <webElementGuid>bf35e3fc-5bb5-445c-ab41-dfaef571799f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = ' Logout' or . = ' Logout')]</value>
+      <webElementGuid>ab92650e-3846-4897-8118-2e4050c715c3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

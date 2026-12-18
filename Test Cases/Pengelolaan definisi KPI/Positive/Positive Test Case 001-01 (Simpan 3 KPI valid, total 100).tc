@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Positive Test Case 001-01 (Simpan 3 KPI valid, total 100)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4e7f043c-27f7-48ba-b904-3bed786c703f</testCaseGuid>
+</TestCaseEntity>

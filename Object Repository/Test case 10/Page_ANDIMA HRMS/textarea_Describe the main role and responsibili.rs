@@ -10,6 +10,10 @@
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' resize-none ')]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[@placeholder = 'Describe the main role and responsibilities of the position...' and (text() = 'Mengubah dan menambahkan tim' or . = 'Mengubah dan menambahkan tim')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>.resize-none</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>textarea</value>
-      <webElementGuid>abe4bc35-6ef9-47e7-82bb-78080a249266</webElementGuid>
+      <webElementGuid>d7db47cf-6804-4269-bed8-2ab6a96ae0d4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>rows</name>
       <type>Main</type>
       <value>3</value>
-      <webElementGuid>b4004d21-afd3-44b6-b6b5-dc2c98c4bfe3</webElementGuid>
+      <webElementGuid>1d6002ed-f0ca-4584-8c53-c10af9b075ad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>placeholder</name>
       <type>Main</type>
       <value>Describe the main role and responsibilities of the position...</value>
-      <webElementGuid>d12d9b5f-538a-412e-a619-6cc1d73bdb56</webElementGuid>
+      <webElementGuid>d8902ccb-a7f7-47d5-b52a-9d8903413f1a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,15 +51,15 @@
       <name>class</name>
       <type>Main</type>
       <value>w-full resize-none rounded-lg border bg-white p-3 outline-none focus:border-[#069494] border-[#becabd]/60</value>
-      <webElementGuid>3a605d70-794f-434e-bba3-6b4ce0bfebe8</webElementGuid>
+      <webElementGuid>762ababc-796d-449d-bf91-a878abe36e9b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Mengawasi proses operasional dan pelaporan tim</value>
-      <webElementGuid>5511d0be-9af9-4a49-a7f5-e1984958edc9</webElementGuid>
+      <value>Mengubah dan menambahkan tim</value>
+      <webElementGuid>7cdf4cca-f4f6-4a4e-a6de-3f0a1927e8a0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-cac15e695165be95665adaeb7ad73ae7</value>
-      <webElementGuid>f50ddd1a-9a7d-407f-94e0-c64f967a1a36</webElementGuid>
+      <webElementGuid>4cd121ce-e979-4780-84e9-dd7494865284</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' resize-none ')]</value>
-      <webElementGuid>029baad5-3399-4d1c-8598-75111bbcd100</webElementGuid>
+      <webElementGuid>bf3c1001-eec8-435f-8f08-c753163ed918</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +83,15 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' resize-none ')]</value>
-      <webElementGuid>35fb1264-b676-438a-8f99-ff790c78c99c</webElementGuid>
+      <webElementGuid>c832432d-650e-4011-8d5f-d8e7501ed0dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@placeholder = 'Describe the main role and responsibilities of the position...' and (text() = 'Mengubah dan menambahkan tim' or . = 'Mengubah dan menambahkan tim')]</value>
+      <webElementGuid>9bae8c8f-9209-484b-a578-fdf637b06bb0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>

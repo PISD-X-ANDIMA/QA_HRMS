@@ -20,11 +20,9 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.openBrowser(null)
 
-WebUI.navigateToUrl('https://andima-hrms-pi.vercel.app/')
+WebUI.navigateToUrl('https://pisd-andima.vercel.app')
 
-WebUI.setText(findTestObject('Test Case 11/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), '')
-
-WebUI.setText(findTestObject('Test Case 11/Page_Login  ANDIMA HRMS/input_manajemenandima.co.id'), 'valentadityaa@andima.co.id')
+WebUI.setText(findTestObject('Test Case 11/Page_Login  ANDIMA HRMS/input_nameandima.co.id'), 'valentadityaa@andima.co.id')
 
 WebUI.setEncryptedText(findTestObject('Test Case 11/Page_Login  ANDIMA HRMS/input_'), 'L1xy4pe4Uhy0unWNNJFPNQ==')
 
@@ -36,25 +34,29 @@ WebUI.click(findTestObject('Test Case 11/Page_Face Biometric Attendance  ANDIMA 
 
 WebUI.click(findTestObject('Test Case 11/Page_Face Biometric Attendance  ANDIMA HRMS/a_Job Positions'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_Edit Position'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/input_size-4 rounded border-becabd text-'))
 
-WebUI.setText(findTestObject('Test Case 11/Page_ANDIMA HRMS/input_e.g. Financial Analyst'), 'Supervisor')
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/svg_lucide lucide-pen lucide-edit-2'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_Save Position'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/input_e.g. Financial Analyst'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/h2_swal2-title'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/svg_lucide lucide-x'))
 
-WebUI.doubleClick(findTestObject('Test Case 11/Page_ANDIMA HRMS/h2_swal2-title'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/svg_lucide lucide-pen lucide-edit-2'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/h2_swal2-title'))
-
-WebUI.setText(findTestObject('Test Case 11/Page_ANDIMA HRMS/input_e.g. Financial Analyst'), 'Supervisor QA Boundary')
+WebUI.setText(findTestObject('Test Case 11/Page_ANDIMA HRMS/input_e.g. Financial Analyst'), 'Supervisor Analyst')
 
 WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_Save Position'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_Cancel'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/svg_lucide lucide-chevron-down size-4 shrink-0 t'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/a_Activity Log'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_Manager'))
 
-WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/a_Job Positions'))
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_d1-select-_r_7'))
+
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/span_None _ top of hierarchy'))
+
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/button_Save Position'))
+
+WebUI.click(findTestObject('Test Case 11/Page_ANDIMA HRMS/svg_lucide lucide-x'))
 

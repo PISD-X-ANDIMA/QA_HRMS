@@ -10,6 +10,10 @@
          <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' grid ')]/*[(name() = 'div') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' flex ')]//span[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ')]</value>
       </entry>
       <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = '— None / top of hierarchy —' or . = '— None / top of hierarchy —')]</value>
+      </entry>
+      <entry>
          <key>CSS</key>
          <value>div.grid > div:nth-child(2) .truncate.flex span.truncate</value>
       </entry>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>db8d170e-b531-49de-ba02-cc2b440b4195</webElementGuid>
+      <webElementGuid>f72b3e3a-74b1-4622-a818-408ce2d6f07c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>class</name>
       <type>Main</type>
       <value>truncate</value>
-      <webElementGuid>b49cfa02-3912-4ac3-b2bd-d48be9d8c99d</webElementGuid>
+      <webElementGuid>7036859b-9323-46d5-b05b-388ce0fe5a1e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -39,7 +43,7 @@
       <name>text</name>
       <type>Main</type>
       <value>— None / top of hierarchy —</value>
-      <webElementGuid>0f9e6f4e-3e88-429b-a315-95b48fce22d0</webElementGuid>
+      <webElementGuid>9c959b15-1b75-4389-8d68-f4dd467501f5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-4bc999ad0c4c41e0a46a524ee8fb7114</value>
-      <webElementGuid>385a1225-b344-4504-bc3c-e3f6ff44ce2f</webElementGuid>
+      <webElementGuid>ee852317-c623-435b-9247-4e319dd7e734</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' grid ')]/*[(name() = 'div') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' flex ')]//span[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ')]</value>
-      <webElementGuid>55978a75-0ae5-4300-a6d4-6ae392b8e8b4</webElementGuid>
+      <webElementGuid>5be62ad1-a83f-458b-8c59-ff65c15fbfaa</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//div[@class and contains(concat(' ', normalize-space(@class), ' '), ' grid ')]/*[(name() = 'div') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ') and contains(concat(' ', normalize-space(@class), ' '), ' flex ')]//span[@class and contains(concat(' ', normalize-space(@class), ' '), ' truncate ')]</value>
-      <webElementGuid>a56b792a-fe7d-4b02-b870-b6c906075561</webElementGuid>
+      <webElementGuid>53fda91c-6f65-4982-bd1d-fb6378524fde</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,6 +75,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = '— None / top of hierarchy —' or . = '— None / top of hierarchy —')]</value>
-      <webElementGuid>fea9b839-1be8-46c5-a40c-31a7d3eec8eb</webElementGuid>
+      <webElementGuid>4a6aa2bd-89af-4ae0-8455-533bac66aabc</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

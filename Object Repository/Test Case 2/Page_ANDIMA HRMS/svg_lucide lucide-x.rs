@@ -6,12 +6,16 @@
    <elementGuidId>81451344-a18d-4bdd-bd8a-2b37b713e05b</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.lucide.lucide-x</value>
-      </entry>
-      <entry>
          <key>XPATH</key>
          <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-x ')]</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-x ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.lucide.lucide-x</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -23,7 +27,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>svg</value>
-      <webElementGuid>109fffb5-ccf6-4308-98ef-20f352edb936</webElementGuid>
+      <webElementGuid>84c0d7e3-3f40-4050-858f-63a6b5759c6a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -31,7 +35,7 @@
       <name>xmlns</name>
       <type>Main</type>
       <value>http://www.w3.org/2000/svg</value>
-      <webElementGuid>ea905c24-84e8-4104-8d60-3d0108c498c8</webElementGuid>
+      <webElementGuid>3ee4bd2c-2dbc-447d-a6a5-3792de1c86e4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -39,7 +43,7 @@
       <name>width</name>
       <type>Main</type>
       <value>18</value>
-      <webElementGuid>5cabd9f3-1be9-47a2-9ff0-950e1f434b13</webElementGuid>
+      <webElementGuid>9d9b297b-d68a-483c-b7e9-4d8287bd1d85</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,7 +51,7 @@
       <name>height</name>
       <type>Main</type>
       <value>18</value>
-      <webElementGuid>942ff1fc-76d3-47e2-b221-06ce4df8b91a</webElementGuid>
+      <webElementGuid>602e165d-96b0-43f6-bcca-f111f591acc8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +59,7 @@
       <name>viewBox</name>
       <type>Main</type>
       <value>0 0 24 24</value>
-      <webElementGuid>680cff17-0882-4b41-b3ff-7e401f7ad181</webElementGuid>
+      <webElementGuid>30b25646-d6c1-402c-87f3-313fdf812e57</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +67,7 @@
       <name>fill</name>
       <type>Main</type>
       <value>none</value>
-      <webElementGuid>e16738a7-43e8-47fb-a9b2-c3e80ef67511</webElementGuid>
+      <webElementGuid>27061c07-5887-40c8-b3e0-627dec8dea02</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +75,7 @@
       <name>stroke</name>
       <type>Main</type>
       <value>currentColor</value>
-      <webElementGuid>53d9ae06-11ec-4359-9140-2b70d093531e</webElementGuid>
+      <webElementGuid>7fc53756-97e7-4d9f-96ef-9889b921872c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +83,7 @@
       <name>stroke-width</name>
       <type>Main</type>
       <value>2</value>
-      <webElementGuid>80ff0328-15f9-4845-bca0-64e4730c2050</webElementGuid>
+      <webElementGuid>e57cf1c6-b7c6-4e4c-a94b-f7766b89c703</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -87,7 +91,7 @@
       <name>stroke-linecap</name>
       <type>Main</type>
       <value>round</value>
-      <webElementGuid>3a8b9edf-415b-4f30-a7c4-55df85c82c08</webElementGuid>
+      <webElementGuid>af0ae341-66f0-4d0f-af1d-c1f3c3da0293</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -95,7 +99,7 @@
       <name>stroke-linejoin</name>
       <type>Main</type>
       <value>round</value>
-      <webElementGuid>7334b059-31d3-4089-aecc-3feb4dbe1625</webElementGuid>
+      <webElementGuid>4e224b34-859d-4a25-b076-2dd143d818fa</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -103,7 +107,7 @@
       <name>class</name>
       <type>Main</type>
       <value>lucide lucide-x</value>
-      <webElementGuid>a38c8180-7088-4202-8b58-21d87b702262</webElementGuid>
+      <webElementGuid>3f2f03f4-2356-4e2d-96c1-927257f0f1c3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -111,7 +115,7 @@
       <name>aria-hidden</name>
       <type>Main</type>
       <value>true</value>
-      <webElementGuid>5ddae397-fbe6-4952-af9a-10d96de9b823</webElementGuid>
+      <webElementGuid>d720943f-4164-472f-884a-4737ceb80a5d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -119,7 +123,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-87daf66f3ba2864ed677e3c1af3d2b94</value>
-      <webElementGuid>3a3a30ad-d100-4374-bd00-23b9760c9241</webElementGuid>
+      <webElementGuid>5f0e7560-b5de-45d8-a7bb-247877edc694</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -127,7 +131,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-x ')]</value>
-      <webElementGuid>4e0056fe-f459-4171-8c80-9674360e94ad</webElementGuid>
+      <webElementGuid>10ea6a4d-e2c2-4769-97c2-44087cb555f8</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -135,6 +139,6 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' lucide ') and contains(concat(' ', normalize-space(@class), ' '), ' lucide-x ')]</value>
-      <webElementGuid>7bc0c644-14fc-4bf0-9556-9648c759f96a</webElementGuid>
+      <webElementGuid>d9c193d5-1f37-4043-8cb1-3355ff005548</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>
