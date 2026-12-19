@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-008-013-Periksa-Kembali-Skor-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>582b6033-49d0-49ab-9ad0-648ca9378819</testCaseGuid>
+</TestCaseEntity>

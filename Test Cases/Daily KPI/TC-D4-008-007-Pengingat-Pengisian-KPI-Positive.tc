@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-008-007-Pengingat-Pengisian-KPI-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0a963da0-b2fa-4287-b099-a50ce93d8e2d</testCaseGuid>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_KPI_USER_2</defaultValue>
+      <description></description>
+      <id>c0e3296c-11d5-4e92-96b7-2a5127f63c18</id>
+      <masked>false</masked>
+      <name>user</name>
+   </variable>
+   <variable>
+      <defaultValue>internal.GlobalVariable.D4_KPI_PASSWORD_2</defaultValue>
+      <description></description>
+      <id>2f1efac3-681a-40fd-82c9-24d68a9ae788</id>
+      <masked>false</masked>
+      <name>pass</name>
+   </variable>
+   <variable>
+      <defaultValue>'100'</defaultValue>
+      <description></description>
+      <id>d2564d5c-e636-4139-b1e3-6b8edee70b90</id>
+      <masked>false</masked>
+      <name>skor1</name>
+   </variable>
+   <variable>
+      <defaultValue>'100'</defaultValue>
+      <description></description>
+      <id>bc9bd905-dfac-4d02-be14-f4da0a4ea441</id>
+      <masked>false</masked>
+      <name>skor2</name>
+   </variable>
+   <variable>
+      <defaultValue>'100'</defaultValue>
+      <description></description>
+      <id>12072036-e15b-44be-987d-46a3fb5b148d</id>
+      <masked>false</masked>
+      <name>skor3</name>
+   </variable>
+</TestCaseEntity>

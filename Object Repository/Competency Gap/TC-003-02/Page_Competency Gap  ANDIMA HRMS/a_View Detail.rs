@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_View Detail</name>
+   <tag></tag>
+   <elementGuidId>f4913851-cb57-4cf3-a9c7-b88b24b85cbc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;menu-view-detail&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'menu-view-detail']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>cb6ff690-7607-4308-a866-6371664e0ffe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>menuitem</value>
+      <webElementGuid>1581ca29-12d3-4d4a-ba7d-64cb44065e82</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>menu-view-detail</value>
+      <webElementGuid>ace439d8-3843-4e91-a003-11e5e6899c18</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex h-10 w-full items-center gap-2.5 rounded-xl px-3 text-left text-sm text-ink hover:bg-selected focus-visible:bg-selected focus:outline-none focus-visible:outline-2 focus-visible:outline-solid focus-visible:-outline-offset-2 focus-visible:outline-primary-600 [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 [&amp;_svg]:text-ink-2</value>
+      <webElementGuid>4a43a4d9-2a68-4746-a537-a647e9e5b3d0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/competency/f0913fe8-7b22-4f1d-9262-10e559214ad6</value>
+      <webElementGuid>e7a84c7b-172d-4c2a-b6b3-398b185bfabf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>View Detail</value>
+      <webElementGuid>af664942-4473-40eb-8f1b-bea539833658</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c8b8aa4445f9e469fa254218f60172a3</value>
+      <webElementGuid>6af56ce3-9ae9-446f-be2e-199d0e6f529e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'menu-view-detail']</value>
+      <webElementGuid>3622912b-c51d-4a56-9d0b-66aacd27d0c5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'menu-view-detail']</value>
+      <webElementGuid>7e4832ae-5e6d-49ff-93a9-96e8b2f737e6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/competency/f0913fe8-7b22-4f1d-9262-10e559214ad6' and (text() = 'View Detail' or . = 'View Detail')]</value>
+      <webElementGuid>487cd8a0-7eb8-4c1b-9414-3de458ac411b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

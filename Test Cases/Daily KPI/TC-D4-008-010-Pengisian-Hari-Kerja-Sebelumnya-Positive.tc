@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-008-010-Pengisian-Hari-Kerja-Sebelumnya-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a1372292-f99c-4947-a363-3fba952672c9</testCaseGuid>
+</TestCaseEntity>

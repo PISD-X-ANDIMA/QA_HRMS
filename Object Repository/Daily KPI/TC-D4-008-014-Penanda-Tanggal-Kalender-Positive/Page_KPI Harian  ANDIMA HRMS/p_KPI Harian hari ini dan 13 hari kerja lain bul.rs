@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_KPI Harian hari ini dan 13 hari kerja lain bul</name>
+   <tag></tag>
+   <elementGuidId>fd0191d2-d2e7-4f24-883e-5f30ac777e16</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;daily-reminder&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'daily-reminder']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>3b70ee41-d52e-4660-8539-b54935669e0d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>daily-reminder</value>
+      <webElementGuid>8920231f-ae2c-419d-8ec9-ad5566166478</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>font-semibold</value>
+      <webElementGuid>971bc8a6-5ed3-4c7f-989d-4bcee74116ad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>KPI Harian hari ini dan 13 hari kerja lain bulan ini belum diisi.</value>
+      <webElementGuid>0962f5bc-d8ae-4667-8dc3-9fe37e7872c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c95ce62593af577527d3e43a75e0c48d</value>
+      <webElementGuid>bfcd3769-ff0b-4bfb-8005-e69cb74a8064</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'daily-reminder']</value>
+      <webElementGuid>62cb73e9-4d23-4fb1-ba66-580b5e6f6ef4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'daily-reminder']</value>
+      <webElementGuid>b49842ca-9de0-43c2-a66d-faa2c98e9121</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'KPI Harian hari ini dan 13 hari kerja lain bulan ini belum diisi.' or . = 'KPI Harian hari ini dan 13 hari kerja lain bulan ini belum diisi.')]</value>
+      <webElementGuid>a49703a8-fe53-4e94-b996-33e3a08933d6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

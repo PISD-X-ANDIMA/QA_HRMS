@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>th_Tanggal</name>
+   <tag></tag>
+   <elementGuidId>82d126f7-4680-40e3-97fb-c1f7cb08483c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[aria-label=&quot;Hari&quot;] .bg-app[scope=&quot;col&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@aria-label = 'Hari']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bg-app ') and (@scope = 'col')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>th</value>
+      <webElementGuid>799a13d3-7628-4684-8480-cedae282da9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>scope</name>
+      <type>Main</type>
+      <value>col</value>
+      <webElementGuid>3276b3c0-2f5c-4126-ac2d-71955bc8a22b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-3 first:pl-4 py-3 text-[11px] font-semibold uppercase tracking-[0.04em] text-ink-3 sticky left-0 z-[1] transition-shadow group-data-[scrolled=true]:shadow-[8px_0_8px_-8px_rgba(15,35,66,0.18)] bg-app</value>
+      <webElementGuid>b6cf512b-371f-4949-a59b-ff9e5f692fc3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tanggal</value>
+      <webElementGuid>07d2051c-e2c0-48bd-a5be-42ca8ed60298</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9caba5122d76bad63549bfaf1b5ccef7</value>
+      <webElementGuid>34fc7249-bb2a-4ec1-9242-c93b7bbdcde2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Hari']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bg-app ') and (@scope = 'col')]</value>
+      <webElementGuid>d7f92eb9-52b1-4270-a772-f33aef4eee00</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@aria-label = 'Hari']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' bg-app ') and (@scope = 'col')]</value>
+      <webElementGuid>0e98f50d-df3b-4095-b7de-da177ce669f7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//th[(text() = 'Tanggal' or . = 'Tanggal')]</value>
+      <webElementGuid>c1c5e63e-d0cb-4f66-a708-2579e69b9b2c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

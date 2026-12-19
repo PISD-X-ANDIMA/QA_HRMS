@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td__1</name>
+   <tag></tag>
+   <elementGuidId>17b39cf6-2ff4-488d-97a0-4f783ded3f24</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[data-testid=&quot;row-8e1ac42b-885c-4587-aa46-10dae9ebc42e&quot;] [data-testid=&quot;cell-comments&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@data-testid = 'row-8e1ac42b-885c-4587-aa46-10dae9ebc42e']//*[@data-testid = 'cell-comments']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>ad26036d-63de-4169-a761-35d152fb9fba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-testid</name>
+      <type>Main</type>
+      <value>cell-comments</value>
+      <webElementGuid>8b290e18-7bc2-4d23-a280-8d23b66e7a18</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>px-3 first:pl-4 py-3 align-middle text-ink whitespace-normal</value>
+      <webElementGuid>3c6747f1-4d85-45ba-abb6-39a31cf7e15e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>—</value>
+      <webElementGuid>94d6d748-e4af-4cbf-b748-d08f9cd554ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8b5ce747a8ceaa1854362e256362854c</value>
+      <webElementGuid>52f729d0-f99b-42be-8bd6-d83f424de468</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'row-8e1ac42b-885c-4587-aa46-10dae9ebc42e']//*[@data-testid = 'cell-comments']</value>
+      <webElementGuid>70fd891b-dff8-4bdd-9d95-9f069663b428</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@data-testid = 'row-8e1ac42b-885c-4587-aa46-10dae9ebc42e']//*[@data-testid = 'cell-comments']</value>
+      <webElementGuid>fa6bd630-7046-4576-9b07-e257c0a021a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//td[(text() = '—' or . = '—')]</value>
+      <webElementGuid>df13294c-b215-4d3d-9228-2102e619bc63</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

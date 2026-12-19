@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-D4-008-005-Pemisahan-Riwayat-2-Buah-Akun-Positive</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Stella Olivia</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7b5a222a-ac07-4f35-a407-fb8b6443b39c</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bb1d4f0a-2a23-437d-9e52-b26305e8c78a</testCaseGuid>
+
+
+
+
+   <variable>
+      <defaultValue>'70'</defaultValue>
+      <description></description>
+      <id>c33b86fb-a1d3-4a27-bd59-607a2bd8a12f</id>
+      <masked>false</masked>
+      <name>skor1</name>
+   </variable>
+   <variable>
+      <defaultValue>'75'</defaultValue>
+      <description></description>
+      <id>ff1dbd41-3e3f-4581-8ea5-b2184721befa</id>
+      <masked>false</masked>
+      <name>skor2</name>
+   </variable>
+   <variable>
+      <defaultValue>'80'</defaultValue>
+      <description></description>
+      <id>e022176b-747c-4b53-ba4e-7912e4880d2d</id>
+      <masked>false</masked>
+      <name>skor3</name>
+   </variable>
+</TestCaseEntity>
